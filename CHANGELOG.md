@@ -1,5 +1,10 @@
 # Changelog — Bubie Pack
 
+## 1.4.2 (2026-12-03)
+Dá para continuar no mundo da 1.4.1.
+### Atualizado
+- **Just Reactors 1.2.1** para 1.21.1: corrige o redstone que podia ficar preso após recarregar o chunk, restringe a automação aos slots corretos, limita o vapor de reatores ativos ao calor disponível e reaplica o acabamento/SPINNING da turbina quando a estrutura muda. O teste do demo também ficou autossuficiente.
+
 ## 1.4.1 (2026-11-27)
 Dá para continuar no mundo da 1.4.0.
 ### Adicionado
