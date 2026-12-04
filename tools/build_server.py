@@ -51,7 +51,8 @@ for f in manifest['files']:
 
 def download(job):
     fid, name = job
-    data = get(f'https://edge.forgecdn.net/files/{fid[:4]}/{int(fid[4:])}/{urllib.parse.quote(name)}')
+    num = int(fid)
+    data = get(f'https://edge.forgecdn.net/files/{num // 1000}/{num % 1000}/{urllib.parse.quote(name)}')
     open(os.path.join(OUT, 'mods', name), 'wb').write(data)
     print('ok  ', name, flush=True)
 
