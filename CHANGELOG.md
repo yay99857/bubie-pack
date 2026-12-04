@@ -1,5 +1,10 @@
 # Changelog — Bubie Pack
 
+## 1.4.3 (2026-12-04)
+Dá para continuar no mundo da 1.4.2.
+### Atualizado
+- **Bubie 2.1.1**: corrige as cores dos quadradinhos dos outfits na aba *Outfits* (Papai Noel em vermelho/branco/dourado e Elfo em verde/vermelho/dourado) e reinicia a rotação da prévia 3D de frente ao trocar de outfit.
+
 ## 1.4.2 (2026-12-03)
 Dá para continuar no mundo da 1.4.1.
 ### Atualizados
