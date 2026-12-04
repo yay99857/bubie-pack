@@ -2,7 +2,9 @@
 
 ## 1.4.2 (2026-12-03)
 Dá para continuar no mundo da 1.4.1.
-### Atualizado
+### Atualizados
+- **Bubie 2.1.0**: roupas em 3D no editor *Editar meu Bubie* (primeiro set: **Natal**, com Papai Noel e Elfo), menus e botões que seguem a cor do casco do Bubie (com prévia ao vivo no editor) e limpeza do pixel de LED na carcaça.
+- **Voltaic Dynamics 1.7.3**: remove conflito da receita de cascalho → areia, corrige exploits em máquinas, geradores e cabos, adiciona checagem de permissões na chave, instaladores de nível e cabos, e corrige fogueira apagada/lava corrente no Gerador Termoelétrico.
 - **Just Reactors 1.2.1** para 1.21.1: corrige o redstone que podia ficar preso após recarregar o chunk, restringe a automação aos slots corretos, limita o vapor de reatores ativos ao calor disponível e reaplica o acabamento/SPINNING da turbina quando a estrutura muda. O teste do demo também ficou autossuficiente.
 
 ## 1.4.1 (2026-11-27)
