@@ -1,26 +1,25 @@
-# Bubie Pack - Tech, Magic & Robot Helpers
+# Bubie Pack — The Modpack Where Your Little Robots Work for You
 
-**A tech and magic kitchen-sink modpack for NeoForge 1.21.1, made to play with friends.**
+**The official showcase modpack for Bubie: cute CRT robot helpers in hoodies that chop, mine, farm, sort, build and dance — backed by Create, Mekanism, AE2, Ars Nouveau and 200+ tuned mods for NeoForge 1.21.1.**
 
-*🇧🇷 Versão em português mais abaixo.*
-
-Create, Mekanism, Applied Energistics 2, Ars Nouveau, Mystical Agriculture, Apotheosis and 200+ more mods, tuned to work well together: no duplicate ores, integrations between the power and storage systems, bigger villages, and a pack light enough to run on a modest PC.
-
-## 🤖 Bubie, your robot helper
+*🇧🇷 [Versão em português mais abaixo](#-bubie-pack--o-modpack-onde-seus-robozinhos-trabalham-por-você-português).*
 
 ![Bubies dressed up in the editor](https://media.forgecdn.net/attachments/2241/432/01-lineup-png.png)
 
-**Bubie**, a little CRT robot in a hoodie, is the third mod made for this pack. Give it a job and an area and it works on its own, then stores everything in your chest:
+## 🤖 Meet Bubie — the heart of this pack
 
-- **Lumberjack, Digger, Quarry, Farmer, Miner and Collector**, with the Bubie Clipboard to mark the area and the chest.
-- **Builder**: hand it a **Base Blueprint** and it raises the base block by block from its chest. Set a Lumberjack or a Quarry filling the same chest and they work as a team.
-- Built with the pack's own tech: crafted from **voltaic ingots**, its station runs on any FE cable, and a **Voltaic pocket accumulator** keeps it charged.
-- **Edit my Bubie**: casing, hoodie and screen-light colours, eyes and mouth.
-- A new quest chapter whose last quest gives you **a second Bubie**.
+**Bubie** is a tiny CRT monitor in a black hoodie that lives in your base and actually gets things done:
+
+- **Full of personality:** customize casing, hoodie and screen-glow colors, 18 eyes, 10 mouths and **3D Outfits** (Santa & Elf); drop a music disc in its **DJ** tab and it turns into a walking equalizer while nearby Bubies dance along.
+- **Does every chore:** **Lumberjack, Digger, Quarry, Farmer, Miner, Collector, Guard** and **Courier** (*Gather* or Copper Golem + Item Frame **Sort**), opening wooden doors, swapping worn tools and digging its own path when needed.
+- **Builds your bases:** pair it with **Base Blueprint** and Bubie raises whole buildings block by block from its chest while another Bubie keeps that chest supplied.
+- **Deeply integrated into the pack:** crafted with **Voltaic Dynamics**, charges from any FE cable or redstone, works with **Sophisticated Storage, Create, Mekanism, AE2** and **FTB Chunks/Teams**, and has its own quest chapter that rewards you with a **second Bubie**.
 
 ---
 
-## What's in the pack
+## What else is in the pack
+
+Everything around Bubie is tuned to play smoothly with friends — no duplicate ores, connected power and storage networks, bigger villages, **133 optional quests**, and light defaults for modest PCs.
 
 ### ⚙️ Tech and automation
 - **Create** with Copycats+, Design n' Decor, Dragons Plus, **Crafts & Additions** (Create power ↔ FE) and **Create: Enchantment Industry** (liquid experience and automatic enchanting)
@@ -144,25 +143,24 @@ Found a bug or crash? Leave a comment with the log (`latest.log` or the crash re
 ---
 ---
 
-# 🇧🇷 Bubie Pack - Tecnologia, Magia e Robôs Ajudantes (Português)
+# 🇧🇷 Bubie Pack — O Modpack Onde Seus Robozinhos Trabalham por Você (Português)
 
-**Kitchen-sink de tecnologia e magia para NeoForge 1.21.1, feito para jogar com os amigos.**
+**A vitrine oficial do Bubie: robozinhos CRT de moletom que cortam, mineram, colhem, organizam, constroem e dançam — acompanhados de Create, Mekanism, AE2, Ars Nouveau e 200+ mods ajustados para NeoForge 1.21.1.**
 
-Create, Mekanism, Applied Energistics 2, Ars Nouveau, Mystical Agriculture, Apotheosis e mais de 200 mods, ajustados para funcionar bem juntos: menos minério duplicado, integrações entre os sistemas de energia e armazenamento, vilas maiores e um pack leve o bastante para rodar em PC modesto.
+## 🤖 Conheça o Bubie — o coração do pack
 
-## 🤖 Bubie, o seu robô ajudante
+O **Bubie** é um robozinho de tela CRT e moletom preto que mora na sua base e faz o trabalho pesado com carisma:
 
-O **Bubie**, um robozinho de tela CRT e moletom, é o terceiro mod feito para o pack. Com uma tarefa e uma área, ele trabalha sozinho e guarda tudo no seu baú:
-
-- **Lenhador, Escavador, Pedreira, Fazendeiro, Minerador e Coletor**, com a Prancheta do Bubie para marcar a área e o baú.
-- **Construtor**: entregue uma **Planta de Base** e ele levanta a base bloco por bloco com o material do baú. Ponha um Lenhador ou uma Pedreira enchendo o mesmo baú e eles trabalham em equipe.
-- Feito com a tecnologia do pack: receita com **lingotes voltaicos**, estação que carrega por qualquer cabo de FE, e o **Acumulador de Bolso da Voltaic** mantém ele carregado.
-- **Editar meu Bubie**: cores do casco, do moletom e da luz da tela, olhos e boca.
-- Capítulo novo de quests, e a última dá **um segundo Bubie**.
+- **Cheio de personalidade:** personalize cores do casco, moletom e luz da tela, 18 olhos, 10 bocas e **roupas 3D** (Papai Noel e Elfo); coloque um disco na aba **DJ** e a tela vira um equalizador enquanto os Bubies por perto dançam junto.
+- **Faz todas as tarefas:** **Lenhador, Escavador, Pedreira, Fazendeiro, Minerador, Coletor, Guarda** e **Entregador** (*Coletar* ou *Organizar* estilo Copper Golem + Item Frame), abrindo portas de madeira, trocando ferramenta desgastada e cavando o próprio caminho.
+- **Constrói suas bases:** junto com o **Base Blueprint**, levanta construções inteiras bloco por bloco usando o baú enquanto outro Bubie abastece os materiais.
+- **Integrado ao pack inteiro:** receita com **Voltaic Dynamics**, carrega por qualquer cabo de FE ou redstone, conversa com **Sophisticated Storage, Create, Mekanism, AE2** e **FTB Chunks/Teams**, e tem um capítulo próprio de quests que dá um **segundo Bubie**.
 
 ---
 
-## O que tem no pack
+## O que mais tem no pack
+
+Tudo em volta do Bubie foi ajustado para jogar com amigos — sem minérios duplicados, energia e armazenamento integrados, vilas maiores, **133 quests opcionais** e padrões leves para PC modesto.
 
 ### ⚙️ Tecnologia e automação
 - **Create** com Copycats+, Design n' Decor, Dragons Plus, **Crafts & Additions** (energia do Create ↔ FE) e **Create: Enchantment Industry** (experiência líquida e encantamento automático)
