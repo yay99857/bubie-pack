@@ -1,5 +1,10 @@
 # Changelog — Bubie Pack
 
+## 1.4.4 (2026-12-05)
+Dá para continuar no mundo da 1.4.3.
+### Atualizado
+- **Bubie 2.2.0**: portas de madeira e pathfinding que desvia de fogo/lava/perigos, modo **Organizador** (*Sort*) no Courier (estilo Copper Golem + Item Frame), manutenção autônoma (recarga oportunista na Estação abaixo de 80%, troca automática de ferramenta desgastada e coleta de sobras de copa), item transportado na mão e gestos sociais quando ocioso, recarga autônoma de redstone→FE na Estação com vínculo automático, renomear dentro de *Editar meu Bubie*, backoff progressivo de pathfinding e correções no Lenhador e rastreador entre dimensões.
+
 ## 1.4.3 (2026-12-04)
 Dá para continuar no mundo da 1.4.2.
 ### Atualizado
