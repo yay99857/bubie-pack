@@ -1,5 +1,10 @@
 # Changelog — Bubie Pack
 
+## 1.4.5 (2026-12-05)
+Dá para continuar no mundo da 1.4.4.
+### Atualizado
+- **Bubie 2.2.1**: redesign 3D da **Estação do Bubie** (monitor CRT recuado com brilho, pad indutivo no topo, soquetes FE laterais, painel traseiro com ventoinha e antena de telemetria) e novo console portátil **Estação Sem Fio**, GUIs redesenhadas, **câmera ao vivo pelos olhos do Bubie** (`● AO VIVO`) e botão **`i`** com **inspetor somente leitura** (vida, energia, equipamento, chips e inventário).
+
 ## 1.4.4 (2026-12-05)
 Dá para continuar no mundo da 1.4.3.
 ### Atualizado
