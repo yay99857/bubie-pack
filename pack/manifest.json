@@ -11,7 +11,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Bubie Pack - Tech, Magic & Robot Helpers",
-  "version": "1.4.8",
+  "version": "1.4.9",
   "author": "yay1147",
   "overrides": "overrides",
   "files": [
@@ -1433,7 +1433,7 @@
     },
     {
       "projectID": 1818331,
-      "fileID": 10061641,
+      "fileID": 10066264,
       "required": true,
       "isLocked": false
     },

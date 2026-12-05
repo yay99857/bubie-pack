@@ -1,5 +1,14 @@
 # Changelog — Bubie Pack
 
+## 1.4.9 (2026-12-05)
+Dá para continuar no mundo da 1.4.8.
+### Novo
+- **Bubie 2.5.0**: nova profissão **Boneco**. Um Bubie trabalhando como Boneco pode apanhar de qualquer um, players inclusive, sem perder vida nem ser empurrado, e a aba Tarefa mostra o histórico de dano: a sequência atual (total, DPS, maior golpe) e cada golpe, com quem bateu e com o quê. Bom para testar armas e encantamentos.
+- **Chapéus de profissão**: cada Bubie usa o chapéu da sua profissão (palha no Fazendeiro, capacete de obra com lanterna no Minerador, cowboy no Rancheiro, gorro no Lenhador e outros). Uma roupa escolhida continua por cima, e o editor de aparência tem a opção de esconder o chapéu.
+- **Bubie 2.4.0**: o Bubie pega itens que estão bem na frente dele (antes ficava um bloco curto e desistia), e a Wireless Station tem um botão para pôr combustível na Station de longe.
+### Ajustado
+- A receita da **Wireless Station** usa lingote Voltaic no lugar de cobre, como as outras receitas do Bubie no pack.
+
 ## 1.4.8 (2026-12-05)
 Dá para continuar no mundo da 1.4.7.
 ### Ajustado

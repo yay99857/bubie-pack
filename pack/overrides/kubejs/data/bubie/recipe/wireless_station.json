@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "VGV",
+    "VKV"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:redstone_torch"
+    },
+    "V": {
+      "item": "voltaicdynamics:voltaic_ingot"
+    },
+    "G": {
+      "tag": "c:glass_panes"
+    },
+    "K": {
+      "item": "minecraft:compass"
+    }
+  },
+  "result": {
+    "id": "bubie:wireless_station",
+    "count": 1
+  }
+}
