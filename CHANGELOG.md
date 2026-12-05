@@ -1,5 +1,10 @@
 # Changelog — Bubie Pack
 
+## 1.4.6 (2026-12-05)
+Dá para continuar no mundo da 1.4.5.
+### Atualizado
+- **Bubie 2.3.0**: novo set de roupa **Maid** (empregada), tarefa **Fazendeiro** (tosquia ovelhas, ordenha vacas e coguvacas, reproduz animais com ração do baú e leva tudo para o baú, guardando tesoura/baldes/tigelas/ração), companheiro que **acende tochas no escuro** ao te seguir e botão **Entregar na Estação**, menu que abre na aba **Status** com Seguir/Ficar/Trabalhar a um clique e rótulos de aba que não se grudam mais.
+
 ## 1.4.5 (2026-12-05)
 Dá para continuar no mundo da 1.4.4.
 ### Atualizado
