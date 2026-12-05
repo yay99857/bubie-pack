@@ -1,5 +1,10 @@
 # Changelog — Bubie Pack
 
+## 1.4.8 (2026-12-05)
+Dá para continuar no mundo da 1.4.7.
+### Ajustado
+- **Bubie 2.3.2**: o ataque de player no Bubie é ignorado em silêncio, sem a mensagem na barra de ação da 2.3.1. Para pegar de volta continua sendo Shift com a mão vazia (o tooltip do item explica).
+
 ## 1.4.7 (2026-12-05)
 Dá para continuar no mundo da 1.4.6.
 ### Corrigido
