@@ -1,5 +1,10 @@
 # Changelog — Bubie Pack
 
+## 1.4.7 (2026-12-05)
+Dá para continuar no mundo da 1.4.6.
+### Corrigido
+- **Bubie 2.3.1**: player não faz mais dano no Bubie (espada, arco, tridente ou fogo posto por player) — era possível matá-lo sem querer. Para pegar de volta, agache com a mão vazia e clique nele. O tooltip do item agora explica. Os chapéus de profissão foram revertidos e ficam para uma próxima versão.
+
 ## 1.4.6 (2026-12-05)
 Dá para continuar no mundo da 1.4.5.
 ### Atualizado
