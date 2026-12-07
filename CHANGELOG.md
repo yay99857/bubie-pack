@@ -1,5 +1,16 @@
 # Changelog — Bubie Pack
 
+## 1.5.0 (2026-12-06)
+Dá para continuar no mundo da 1.4.9.
+### Novo
+- **Bubie 2.6.0: Mostrar no mundo, em 3D.** Na aba Área do Bubie, **Mostrar no mundo** leva a câmera para fora e gira em volta da área dele. Clique num baú ou numa Estação do Bubie para ser o baú ou a casa dele, **Shift + arrastar** no chão desenha a área de trabalho e a **rodinha do mouse** escolhe a profundidade da Pedreira ou do Escavador. O túnel do Minerador também se desenha assim.
+- **Aba Tarefa mais simples:** o Bubie aparece em 3D no topo e cada tarefa é uma imagem para clicar. Passe o mouse para ver o chapéu da tarefa nele antes de escolher.
+- **Ícone 3D no inventário:** o Bubie guardado aparece com as cores, a roupa, o chapéu e a ferramenta dele.
+- **Gestos:** o Bubie liga como uma TV antiga, comemora quando termina o trabalho, dá de ombros quando tem um problema e usa cada ferramenta do seu jeito.
+### Mudou
+- Um Bubie novo vem **sem tarefa**: só segue ou fica até você escolher uma. Os seus continuam com a tarefa que tinham.
+- O Bubie trabalhando só volta para carregar abaixo de 5% de bateria (acabou a hora de dormir).
+
 ## 1.4.9 (2026-12-05)
 Dá para continuar no mundo da 1.4.8.
 ### Novo
