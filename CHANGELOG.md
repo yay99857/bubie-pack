@@ -1,5 +1,12 @@
 # Changelog — Bubie Pack
 
+## 1.5.1 (2026-12-10)
+Dá para continuar no mundo da 1.5.0.
+### Atualizado
+- **Bubie 2.6.1.**
+- 46 mods atualizados para a versão mais recente: JEI, Ars Nouveau, Sodium, Sophisticated Backpacks/Storage/Core, FTB (Library, Chunks, Quests, Ultimine, XMod), Mystical Agriculture, ModernFix, Applied Flux, Supplementaries, Waystones e outros.
+- Moog's Structure Lib 4.1 com Moog's Voyager Structures 5.2 e Moog's End Structures 2.2.
+
 ## 1.5.0 (2026-12-06)
 Dá para continuar no mundo da 1.4.9.
 ### Novo
