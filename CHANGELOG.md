@@ -1,5 +1,10 @@
 # Changelog — Bubie Pack
 
+## 1.5.2 (2026-12-10)
+Dá para continuar no mundo da 1.5.1.
+### Novo
+- **Skuld 1.0.0**: console no estilo do CS2 para o Minecraft (só no cliente). Configura o jogo por comandos, roda scripts `.cfg`, tem binds, aliases e um HUD de variáveis.
+
 ## 1.5.1 (2026-12-10)
 Dá para continuar no mundo da 1.5.0.
 ### Atualizado
