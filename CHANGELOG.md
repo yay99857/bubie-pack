@@ -1,5 +1,10 @@
 # Changelog — Bubie Pack
 
+## 1.5.3 (2026-12-10)
+Dá para continuar no mundo da 1.5.2.
+### Atualizado
+- **Skuld 1.1.0**: autocompletar completo de comandos, novos navegadores `ents`, `items` e `blocks`, e correções da escala da GUI, do contador de FPS e do netgraph.
+
 ## 1.5.2 (2026-12-10)
 Dá para continuar no mundo da 1.5.1.
 ### Novo
