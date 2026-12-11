@@ -31,8 +31,15 @@ def get(pid):
             time.sleep(3 * (n + 1))
 
 
-def newest(d, allowed):
-    files = [x for x in d['versions'].get('1.21.1', []) if 'NeoForge' in x['versions'] and x['type'] in allowed]
+LOADERS = {'NeoForge', 'Forge', 'Fabric', 'Quilt'}
+
+
+def newest(d, allowed, current_id):
+    # Shaders e resource packs não têm loader: se o arquivo atual não tem, vale qualquer arquivo 1.21.1 sem loader.
+    cur = next((x for x in d['files'] if x['id'] == current_id), None)
+    agnostic = cur is not None and not LOADERS & set(cur['versions'])
+    files = [x for x in d['versions'].get('1.21.1', [])
+             if x['type'] in allowed and (not LOADERS & set(x['versions']) if agnostic else 'NeoForge' in x['versions'])]
     return max(files, key=lambda x: x['id']) if files else None
 
 
@@ -56,7 +63,7 @@ def main():
             continue
         if args.only and not any(o.lower() in d['title'].lower() for o in args.only):
             continue
-        new = newest(d, allowed)
+        new = newest(d, allowed, f['fileID'])
         if new and new['id'] > f['fileID']:
             updates.append((f, d['title'], names.get(str(f['fileID']), f['fileID']), new))
 
