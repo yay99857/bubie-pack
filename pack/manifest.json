@@ -11,7 +11,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Bubie Pack - Tech, Magic & Robot Helpers",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "author": "yay1147",
   "overrides": "overrides",
   "files": [
@@ -59,7 +59,7 @@
     },
     {
       "projectID": 363363,
-      "fileID": 10140706,
+      "fileID": 10188149,
       "required": true,
       "isLocked": false
     },
@@ -155,7 +155,7 @@
     },
     {
       "projectID": 287342,
-      "fileID": 9627555,
+      "fileID": 9917135,
       "required": true,
       "isLocked": false
     },
@@ -233,7 +233,7 @@
     },
     {
       "projectID": 324717,
-      "fileID": 8591319,
+      "fileID": 10124526,
       "required": true,
       "isLocked": false
     },
@@ -383,7 +383,7 @@
     },
     {
       "projectID": 388800,
-      "fileID": 6794589,
+      "fileID": 8849478,
       "required": true,
       "isLocked": false
     },
@@ -419,7 +419,7 @@
     },
     {
       "projectID": 236307,
-      "fileID": 9626576,
+      "fileID": 10084826,
       "required": true,
       "isLocked": false
     },
@@ -617,7 +617,7 @@
     },
     {
       "projectID": 530544,
-      "fileID": 7563411,
+      "fileID": 9101819,
       "required": true,
       "isLocked": false
     },
@@ -629,7 +629,7 @@
     },
     {
       "projectID": 416294,
-      "fileID": 8218748,
+      "fileID": 8463898,
       "required": true,
       "isLocked": false
     },
@@ -857,7 +857,7 @@
     },
     {
       "projectID": 412082,
-      "fileID": 10186791,
+      "fileID": 10211764,
       "required": true,
       "isLocked": false
     },
@@ -935,7 +935,7 @@
     },
     {
       "projectID": 416089,
-      "fileID": 8601207,
+      "fileID": 9350472,
       "required": true,
       "isLocked": false
     },
@@ -1151,7 +1151,7 @@
     },
     {
       "projectID": 1166930,
-      "fileID": 9895557,
+      "fileID": 10196808,
       "required": true,
       "isLocked": false
     },
@@ -1211,7 +1211,7 @@
     },
     {
       "projectID": 915902,
-      "fileID": 10119825,
+      "fileID": 10204692,
       "required": true,
       "isLocked": false
     },

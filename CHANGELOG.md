@@ -1,5 +1,11 @@
 # Changelog — Bubie Pack
 
+## 1.5.4 (2026-12-11)
+Dá para continuar no mundo da 1.5.3.
+### Atualizado
+- Euphoria Patches 1.11.7, Extreme Sound Muffler 4.07, Sophisticated Storage in Motion 0.10.40 e Supplementaries 4.1.6.
+- Jade 15.11.0, Titanium 4.0.57, Simple Voice Chat 2.6.27, GeOre 6.2.4, Polymorph 1.2.0, Rhino 2101.2.8 e Integrated Dynamics 1.39.1 (build 2463).
+
 ## 1.5.3 (2026-12-10)
 Dá para continuar no mundo da 1.5.2.
 ### Atualizado
