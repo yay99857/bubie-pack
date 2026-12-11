@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ars"
-	group: ""
+	group: "3704938C816645D2"
 	icon: { id: "ars_nouveau:novice_spell_book" }
 	id: "4412162570FD1664"
-	order_index: 9
+	order_index: 16
 	quest_links: [ ]
 	quests: [
 		{
@@ -80,6 +80,51 @@
 			rewards: [{ id: "79911D09463C91B7", type: "xp", xp: 30 }, { id: "1343A771FA9CD340", table_id: 7021696630307676103L, type: "random" }]
 			tasks: [{ id: "2094261410562C2B", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, type: "item" }]
 			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["29CE2FF08E00A038"]
+			id: "6EBBFB1C4F54A7BC"
+			rewards: [{ id: "15BD47867B773BD2", type: "xp", xp: 60 }, { id: "51ED9C756642793C", table_id: 7021696630307676103L, type: "random" }]
+			tasks: [{ count: 4L, id: "56CACF11FEF262BD", item: { count: 1, id: "ars_nouveau:magebloom_crop" }, type: "item" }, { id: "205D2548B222148D", item: { count: 1, id: "ars_nouveau:arcanist_robes" }, type: "item" }]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6EBBFB1C4F54A7BC"]
+			id: "7B9F2F6D7882CAB7"
+			optional: true
+			rewards: [{ id: "105178630FDC860B", type: "xp", xp: 30 }, { id: "54BD32C8D3F70CC8", table_id: 7021696630307676103L, type: "random" }]
+			tasks: [{ id: "4A43F68EBBB240D9", item: { count: 1, id: "ars_nouveau:ring_of_lesser_discount" }, type: "item" }]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2DE8ADEBEAADB02A"]
+			id: "16A2F337C6401DFD"
+			rewards: [{ id: "34156805F62A2BC1", type: "xp", xp: 250 }, { id: "19E8C73E82D50163", table_id: 7021696630307676103L, type: "random" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ id: "712AE4C7B326BEE3", item: { count: 1, id: "ars_nouveau:archmage_spell_book" }, type: "item" }]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C3C2AD614C7C1B0"]
+			id: "44C1C4C512D3FDAD"
+			optional: true
+			rewards: [{ id: "420DDA3F3791B922", type: "xp", xp: 120 }, { id: "596CAEC740277A40", table_id: 7021696630307676103L, type: "random" }]
+			tasks: [{ id: "7FED197613DF60A2", item: { count: 1, id: "ars_nouveau:storage_lectern" }, type: "item" }, { id: "7069BEAAE191DE0D", item: { count: 1, id: "ars_nouveau:drygmy_charm" }, type: "item" }]
+			x: 12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["44C1C4C512D3FDAD"]
+			id: "4A1C036E4F83AD81"
+			optional: true
+			rewards: [{ id: "5B61A0A17E134D24", type: "xp", xp: 30 }, { id: "145A936687F58A3C", table_id: 7021696630307676103L, type: "random" }]
+			tasks: [{ id: "38E9F63BB1F7639D", item: { count: 1, id: "ars_creo:starbuncle_wheel" }, type: "item" }, { id: "1A9AE92F86C4D46B", item: { count: 1, id: "arseng:cable_source_acceptor" }, type: "item" }]
+			x: 15.0d
 			y: 2.5d
 		}
 	]

@@ -1,12 +1,17 @@
 # Changelog — Bubie Pack
 
 ## 1.5.4 (2026-12-11)
-Dá para continuar no mundo da 1.5.3.
-### Atualizado
-- Euphoria Patches 1.11.7, Extreme Sound Muffler 4.07, Sophisticated Storage in Motion 0.10.40 e Supplementaries 4.1.6.
-- Jade 15.11.0, Titanium 4.0.57, Simple Voice Chat 2.6.27, GeOre 6.2.4, Polymorph 1.2.0, Rhino 2101.2.8 e Integrated Dynamics 1.39.1 (build 2463).
-### Corrigido
-- O jogo travava na abertura com "Failed to initialize the mod loading system and display": o Euphoria Patches esperava o shader Complementary Reimagined r5.10.1 e o pack trazia o r5.10. Agora o pack traz o r5.10.1.
+Safe to update from 1.5.3 (all 133 existing quests keep their progress).
+### New
+- Questbook expanded from 133 to 276 quests across 22 chapters (6 groups) and 14 reward tables.
+- 9 new chapters: Tips & Tricks, Just Reactors, Apotheosis, Logistics & Transport, Industrial Foregoing, Just Dire Things, Hostile Neural Networks, Productive Bees & Bumblezone, and Bounty Board.
+- Existing chapters expanded: FTB Ultimine, Create 6 logistics, AE2 addons, Powah tiers, Mekanism endgame, Bubie drives/wireless station/outfits, and all 8 Cataclysm bosses.
+- Default recommended RAM set to 6 GB (`recommendedRam: 6144`) in `manifest.json`.
+### Updated
+- Skuld 1.2.0 (`keybinds` command, searchable mod bind labels, holdable key/mouse binds).
+- 11 mod updates (Euphoria Patches, Supplementaries, Simple Voice Chat, Jade, Integrated Dynamics, GeOre, Polymorph, and others).
+### Fixed
+- Startup hang with Euphoria Patches by bundling Complementary Reimagined r5.10.1.
 
 ## 1.5.3 (2026-12-10)
 Dá para continuar no mundo da 1.5.2.

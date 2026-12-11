@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "primeiros_passos"
-	group: ""
+	group: "18B1CD647C8BCAA4"
 	icon: { id: "minecraft:iron_pickaxe" }
 	id: "3A0139776474BDA4"
 	order_index: 1
@@ -55,7 +55,7 @@
 			rewards: [{ id: "179062B70CA9E518", type: "xp", xp: 30 }, { id: "26F68E4B2EBBAF07", table_id: 2484515941836273124L, type: "random" }]
 			tasks: [{ id: "26322B7493FAA22E", item: { count: 1, id: "torchmaster:megatorch" }, type: "item" }]
 			x: -4.0d
-			y: 0.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["7DF066788A2A1F25"]
@@ -87,6 +87,40 @@
 			tasks: [{ id: "71F094E412C9BDEA", item: { count: 1, id: "baseblueprint:base_blueprint" }, type: "item" }]
 			x: 0.0d
 			y: -3.0d
+		}
+		{
+			dependencies: ["4BAB93ADF16059DB"]
+			id: "2BF26EC0436319CF"
+			rewards: [{ id: "13FF62A4ACD0EC5A", type: "xp", xp: 60 }, { id: "7DEA222B60884FB2", table_id: 2484515941836273124L, type: "random" }]
+			tasks: [{ id: "149B0C66FDA8D220", item: { count: 1, id: "naturescompass:naturescompass" }, type: "item" }, { id: "66A6EEB75ECD00F7", item: { count: 1, id: "explorerscompass:explorerscompass" }, type: "item" }]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["747A87616A37CDE3"]
+			id: "3059AB14B55F133D"
+			rewards: [{ id: "1084E849854A9459", type: "xp", xp: 60 }, { id: "25659B5F3359A9F0", table_id: 2484515941836273124L, type: "random" }]
+			tasks: [{ id: "1A26EB242D65C9DB", item: { count: 1, id: "cookingforblockheads:sink" }, type: "item" }, { id: "6735DAB9D4A27CA4", item: { count: 1, id: "cookingforblockheads:cooking_table" }, type: "item" }]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["382C587A7165A102", "1B9A3E0DE88A25FC"]
+			id: "12D05B0364210E6A"
+			optional: true
+			rewards: [{ id: "6C2BC335E1966C87", type: "xp", xp: 60 }, { id: "1BC8AB951FD102A3", table_id: 2484515941836273124L, type: "random" }]
+			tasks: [{ id: "6B975F072D52B22B", item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }, type: "item" }, { id: "2E632C4985F2055E", item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }, type: "item" }]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1B9A3E0DE88A25FC"]
+			id: "68D6530030B18309"
+			optional: true
+			rewards: [{ id: "10B3782CEE8390E9", type: "xp", xp: 30 }, { id: "3FB551E14ACABE9D", table_id: 2484515941836273124L, type: "random" }]
+			tasks: [{ id: "220DD82591D70772", item: { count: 1, id: "trashcans:item_trash_can" }, type: "item" }]
+			x: -2.0d
+			y: 3.5d
 		}
 	]
 }

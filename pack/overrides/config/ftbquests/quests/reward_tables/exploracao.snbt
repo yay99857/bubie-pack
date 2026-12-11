@@ -1,0 +1,18 @@
+{
+	icon: { id: "ftbquests:lootcrate" }
+	id: "5D2DF36DFC907394"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{ id: "5D70AFF064DCC07E", item: { count: 4, id: "minecraft:golden_apple" }, weight: 3.0f }
+		{ id: "3CE1181CDE72E1C3", item: { count: 8, id: "minecraft:ender_pearl" }, weight: 3.0f }
+		{ id: "56C35393F81CD92D", item: { count: 4, id: "waystones:warp_scroll" }, weight: 3.0f }
+		{ id: "378FD930E937A94F", item: { count: 24, id: "minecraft:experience_bottle" }, weight: 2.0f }
+		{ id: "4FF515F802EDDA1B", item: { count: 4, id: "minecraft:diamond" }, weight: 2.0f }
+		{ id: "35788FB40184E6F9", item: { count: 12, id: "minecraft:emerald" }, weight: 2.0f }
+		{ id: "452D3236A838C5B1", item: { count: 8, id: "minecraft:blaze_rod" }, weight: 2.0f }
+		{ id: "411BE3FD26F41344", item: { count: 2, id: "minecraft:netherite_scrap" }, weight: 1.0f }
+		{ id: "3AAF672923F83279", item: { count: 1, id: "minecraft:totem_of_undying" }, weight: 1.0f }
+		{ id: "14501EEF51F2B318", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, weight: 1.0f }
+	]
+}

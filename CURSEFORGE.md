@@ -19,7 +19,7 @@
 
 ## What else is in the pack
 
-Everything around Bubie is tuned to play smoothly with friends — no duplicate ores, connected power and storage networks, bigger villages, **133 optional quests**, and light defaults for modest PCs.
+Everything around Bubie is tuned to play smoothly with friends — no duplicate ores, connected power and storage networks, bigger villages, **276 optional quests**, and light defaults for modest PCs.
 
 ### ⚙️ Tech and automation
 - **Create** with Copycats+, Design n' Decor, Dragons Plus, **Crafts & Additions** (Create power ↔ FE) and **Create: Enchantment Industry** (liquid experience and automatic enchanting)
@@ -101,14 +101,15 @@ Everything around Bubie is tuned to play smoothly with friends — no duplicate 
 
 ## Quests
 
-**133 quests in 13 chapters**, in English and Portuguese (they follow your game language). They are optional: a guide, not a gate. No mod is locked behind them.
-Every quest gives XP, and almost all of them give items too: the big milestones give something for the next step (precision mechanisms, molecular assemblers, chemical tanks), and the smaller quests give a draw from the chapter's reward table (a stack of osmium, some silicon, an upgrade).
+**276 quests in 22 chapters (6 groups)**, in English and Portuguese (they follow your game language). They are optional: a guide, not a gate. No mod is locked behind them.
+Every quest gives XP (or XP levels at endgame), and almost all of them give items too: the big milestones give something for the next step (precision mechanisms, molecular assemblers, chemical tanks), and the smaller quests give a draw from one of the 14 themed reward tables.
 
-- **Welcome** and **First Steps**: commands, teams, voice chat, waystones, backpacks and Create.
-- **Power: Getting Started**: which generator to build first (Furnator, water wheel + Alternator, Thermo Generator), batteries, cables and Flux Networks.
-- **Mekanism**: double ores, then 3x, 4x and 5x, the hydrogen jetpack and the Digital Miner.
-- **Storage** and **AE2: Autocrafting**: from drawers to your first ME network, Crafting CPU, patterns and the wireless terminal.
-- **Create: Automation**, **Mystical Agriculture**, **Ars Nouveau**, **Voltaic Dynamics**, **Bubie** and **Final Goal** (Cataclysm bosses + mastering all six pillars).
+- **Getting Started & Tips**: Welcome, First Steps and Tips & Tricks (commands, teams, voice chat, FTB Ultimine, compasses, Easy Villagers, gadgets and building tools).
+- **Pack Originals**: **Voltaic Dynamics**, **Bubie** (including HDD/SSD, Wireless Station and 3D Outfits) and **Just Reactors** (multiblock reactors, turbines, heat exchanger and battery).
+- **Tech & Power**: **Power: Starter to Nitro** (Powah tiers + Reactor, Flux Networks), **Mekanism** (2x to 5x, Ethylene, Induction Matrix, QIO, MekaSuit), **Create** (including Create 6 logistics and Enchantment Industry), **Industrial Foregoing** and **Just Dire Things**.
+- **Storage & Logistics**: **Storage & Basic AE2**, **AE2: Autocrafting & Addons** (ExtendedAE, AdvancedAE, MEGA Cells, ME Requester, Infinity Booster) and **Logistics & Transport** (Pipez, LaserIO, Modular Routers, Integrated Dynamics, DimStorage, Compact Machines).
+- **Magic, Enchanting & Resources**: **Apotheosis** (World Tiers, Gems, Apothic Enchanting & Spawners), **Ars Nouveau**, **Mystical Agriculture**, **Hostile Neural Networks** and **Productive Bees & Bumblezone**.
+- **Exploration, Bounties & Endgame**: **Bounty Board** (vanilla mobs, dimensions and bosses) and **Final Goal & Cataclysm** (all 8 Cataclysm bosses + mastering the six pillars).
 
 ---
 
@@ -160,7 +161,7 @@ O **Bubie** é um robozinho de tela CRT e moletom preto que mora na sua base e f
 
 ## O que mais tem no pack
 
-Tudo em volta do Bubie foi ajustado para jogar com amigos — sem minérios duplicados, energia e armazenamento integrados, vilas maiores, **133 quests opcionais** e padrões leves para PC modesto.
+Tudo em volta do Bubie foi ajustado para jogar com amigos — sem minérios duplicados, energia e armazenamento integrados, vilas maiores, **276 quests opcionais** e padrões leves para PC modesto.
 
 ### ⚙️ Tecnologia e automação
 - **Create** com Copycats+, Design n' Decor, Dragons Plus, **Crafts & Additions** (energia do Create ↔ FE) e **Create: Enchantment Industry** (experiência líquida e encantamento automático)
@@ -242,14 +243,15 @@ Tudo em volta do Bubie foi ajustado para jogar com amigos — sem minérios dupl
 
 ## Quests
 
-**133 quests em 13 capítulos**, em português e inglês (o idioma segue o do jogo). Elas são opcionais: servem de guia, nenhum mod fica travado.
-Toda quest dá XP, e quase todas dão itens também: os marcos grandes dão algo para o próximo passo (precision mechanisms, molecular assemblers, tanques químicos), e as quests menores dão um sorteio da tabela do capítulo (um pack de ósmio, um pouco de silício, um upgrade).
+**276 quests em 22 capítulos (6 grupos)**, em português e inglês (o idioma segue o do jogo). Elas são opcionais: servem de guia, nenhum mod fica travado.
+Toda quest dá XP (ou níveis de XP no endgame), e quase todas dão itens também: os marcos grandes dão algo para o próximo passo (precision mechanisms, molecular assemblers, tanques químicos), e as quests menores dão um sorteio de uma das 14 tabelas de recompensa temáticas.
 
-- **Bem-vindo** e **Primeiros Passos**: comandos, times, chat de voz, waystones, mochila e Create.
-- **Energia: o Começo**: qual gerador fazer primeiro (Furnator, roda d'água + Alternator, Thermo Generator), baterias, cabos e Flux Networks.
-- **Mekanism**: minérios em dobro, depois 3x, 4x e 5x, jetpack a hidrogênio e Digital Miner.
-- **Armazenamento** e **AE2: Autocrafting**: das gavetas até a primeira rede ME, Crafting CPU, padrões e terminal sem fio.
-- **Create: Automação**, **Mystical Agriculture**, **Ars Nouveau**, **Voltaic Dynamics**, **Bubie** e **Objetivo Final** (chefes do Cataclysm + domínio dos seis pilares).
+- **Começo & Dicas**: Bem-vindo, Primeiros Passos e Dicas & Utilidades (comandos, times, chat de voz, FTB Ultimine, bússolas, Easy Villagers, gadgets e construção).
+- **Exclusivos do Pack**: **Voltaic Dynamics**, **Bubie** (incluindo HD/SSD, Estação Sem Fio e Roupas 3D) e **Just Reactors** (reatores multibloco, turbinas, trocador de calor e bateria).
+- **Tecnologia & Energia**: **Energia: do Começo ao Nitro** (tiers do Powah + Reator, Flux Networks), **Mekanism** (2x a 5x, Etileno, Induction Matrix, QIO, MekaSuit), **Create** (incluindo logística do Create 6 e Enchantment Industry), **Industrial Foregoing** e **Just Dire Things**.
+- **Armazenamento & Logística**: **Armazenamento & AE2 Básico**, **AE2: Autocrafting & Addons** (ExtendedAE, AdvancedAE, MEGA Cells, ME Requester, Infinity Booster) e **Logística & Transporte** (Pipez, LaserIO, Modular Routers, Integrated Dynamics, DimStorage, Compact Machines).
+- **Magia, Encantamentos & Recursos**: **Apotheosis** (World Tiers, Gemas, Encantamento Apótico e Spawners), **Ars Nouveau**, **Mystical Agriculture**, **Hostile Neural Networks** e **Productive Bees & Bumblezone**.
+- **Exploração, Caçadas & Endgame**: **Quadro de Caçadas** (mobs, dimensões e chefes vanilla) e **Objetivo Final & Cataclysm** (todos os 8 chefes do Cataclysm + domínio dos seis pilares).
 
 ---
 

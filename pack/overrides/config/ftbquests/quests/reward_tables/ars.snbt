@@ -2,7 +2,7 @@
 	icon: { id: "ftbquests:lootcrate" }
 	id: "617213E1FA0BDFC7"
 	loot_size: 1
-	order_index: 6
+	order_index: 8
 	rewards: [
 		{ id: "62F7E47842D40C1C", item: { count: 8, id: "ars_nouveau:source_gem" }, weight: 3.0f }
 		{ id: "5D81CC105C43760D", item: { count: 8, id: "ars_nouveau:sourceberry_bush" }, weight: 2.0f }

@@ -1,0 +1,87 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "logistica"
+	group: "63B4340B36F22245"
+	icon: { id: "laserio:laser_node" }
+	id: "65A02A7EC49A94F5"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "35415F8DCCAAC9E8"
+			rewards: [{ id: "3396A5CF26E7AA79", type: "xp", xp: 30 }]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{ id: "12382393A6C6648C", type: "checkmark" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35415F8DCCAAC9E8"]
+			id: "10E19096A9FFC1DA"
+			rewards: [{ id: "2E1BF1BAF28B6EDA", type: "xp", xp: 60 }, { id: "2FAC673D76498BAA", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ count: 8L, id: "5A41CB78F2F6B664", item: { count: 1, id: "pipez:item_pipe" }, type: "item" }, { count: 8L, id: "109C9BEF5CA3EF47", item: { count: 1, id: "pipez:fluid_pipe" }, type: "item" }, { count: 2L, id: "4E03FAF800A7A256", item: { count: 1, id: "pipez:basic_upgrade" }, type: "item" }]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["35415F8DCCAAC9E8"]
+			id: "3108D94478E7BE1F"
+			rewards: [{ id: "7C1206A147F5E9B5", type: "xp", xp: 60 }, { id: "70372100453DD9D3", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ count: 2L, id: "111FACDD80E41593", item: { count: 1, id: "laserio:laser_node" }, type: "item" }, { id: "5B1D08957DD703E2", item: { count: 1, id: "laserio:laser_wrench" }, type: "item" }]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3108D94478E7BE1F"]
+			id: "59B2CB2CF2DCDD9B"
+			rewards: [{ id: "13BC111C6069BFD0", type: "xp", xp: 120 }, { id: "443FDF18FA4C4FF3", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ count: 2L, id: "409C31B7F1BA5305", item: { count: 1, id: "laserio:card_item" }, type: "item" }, { id: "1522162775DEBC5D", item: { count: 1, id: "laserio:card_fluid" }, type: "item" }, { id: "5FF54E32BA7E0B7E", item: { count: 1, id: "laserio:card_energy" }, type: "item" }, { id: "23D5EAE85AD0B3B4", item: { count: 1, id: "laserio:overclocker_card" }, type: "item" }]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["35415F8DCCAAC9E8"]
+			id: "36DB0952D5CB588E"
+			rewards: [{ id: "137A30F878986E21", type: "xp", xp: 120 }, { id: "36C81299BC13FD94", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "7D94DCB2C5741194", item: { count: 1, id: "modularrouters:modular_router" }, type: "item" }, { id: "18942D2ADDC9085D", item: { count: 1, id: "modularrouters:puller_module_1" }, type: "item" }, { id: "634142086DBF0D3B", item: { count: 1, id: "modularrouters:sender_module_1" }, type: "item" }, { id: "6BDCF872791A3AFE", item: { count: 1, id: "modularrouters:vacuum_module" }, type: "item" }]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["35415F8DCCAAC9E8"]
+			id: "4D75F3603B3F4EEB"
+			rewards: [{ id: "717B379B302C6F5E", type: "xp", xp: 60 }, { id: "54DCDEE9FA4EE4C8", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "273BB0C92C914308", item: { count: 1, id: "integrateddynamics:squeezer" }, type: "item" }, { id: "7EFC56BBFFA44BFD", item: { count: 1, id: "integrateddynamics:drying_basin" }, type: "item" }, { count: 8L, id: "1BDF377924AB712A", item: { count: 1, id: "integrateddynamics:cable" }, type: "item" }]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4D75F3603B3F4EEB"]
+			id: "6CCE40CA7DC53ACC"
+			rewards: [{ id: "1058A7F51682C309", type: "xp", xp: 120 }, { id: "4502DF315CA8890B", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "331682DD59D47DBC", item: { count: 1, id: "integratedtunnels:part_interface_item" }, type: "item" }, { id: "6DCEFA4B85D04C3F", item: { count: 1, id: "integratedtunnels:part_importer_item" }, type: "item" }, { id: "15A03B30B70A4ED6", item: { count: 1, id: "integratedtunnels:part_exporter_item" }, type: "item" }, { id: "1F23EF29C670FEEE", item: { count: 1, id: "integratedterminals:part_terminal_storage" }, type: "item" }]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["35415F8DCCAAC9E8"]
+			id: "78F0066B1D8D14EA"
+			optional: true
+			rewards: [{ id: "1C79375608C8974D", type: "xp", xp: 60 }, { id: "1C714CB12678C8AF", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "16DC26E5E0A96EB4", item: { count: 1, id: "dimstorage:dimensional_chest" }, type: "item" }, { id: "16EEB201641EF065", item: { count: 1, id: "dimstorage:dimensional_tank" }, type: "item" }]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["35415F8DCCAAC9E8"]
+			id: "45EEF6CA9F3C6FF3"
+			optional: true
+			rewards: [{ id: "5BE44583CA5B0060", type: "xp", xp: 120 }, { id: "1499B6D7D3AAC8FF", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "6621632DF142C154", item: { count: 1, id: "compactmachines:personal_shrinking_device" }, type: "item" }, { id: "62907B835C4A9826", item: { count: 1, id: "compactmachines:new_machine" }, type: "item" }]
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+}

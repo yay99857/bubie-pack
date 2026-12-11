@@ -2,7 +2,7 @@
 	icon: { id: "ftbquests:lootcrate" }
 	id: "3762B6C16AF14BB1"
 	loot_size: 1
-	order_index: 2
+	order_index: 3
 	rewards: [
 		{ id: "43B20C983FA21DE5", item: { count: 16, id: "alltheores:osmium_ingot" }, weight: 3.0f }
 		{ id: "5D0927DC46FF9525", item: { count: 16, id: "alltheores:raw_osmium" }, weight: 3.0f }

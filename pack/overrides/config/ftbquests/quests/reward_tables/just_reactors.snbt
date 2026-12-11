@@ -1,0 +1,18 @@
+{
+	icon: { id: "ftbquests:lootcrate" }
+	id: "3F82A003092DF540"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ id: "33981C71153097D5", item: { count: 16, id: "justreactors:graphite_ingot" }, weight: 3.0f }
+		{ id: "42919D31DEEF9A0B", item: { count: 8, id: "alltheores:uranium_ingot" }, weight: 3.0f }
+		{ id: "113FD15723CD1582", item: { count: 8, id: "justreactors:reactor_casing" }, weight: 3.0f }
+		{ id: "40D1DC55D360561D", item: { count: 8, id: "justreactors:reactor_glass" }, weight: 2.0f }
+		{ id: "5A2697041BC5E763", item: { count: 8, id: "justreactors:turbine_casing" }, weight: 2.0f }
+		{ id: "675D889A4273D8FB", item: { count: 4, id: "justreactors:cyanite_ingot" }, weight: 2.0f }
+		{ id: "756B20A2FB9B0564", item: { count: 8, id: "justreactors:heat_exchanger_casing" }, weight: 2.0f }
+		{ id: "64276F1457FC90B0", item: { count: 8, id: "justreactors:battery_casing" }, weight: 2.0f }
+		{ id: "1EE02FC20BA27B8D", item: { count: 2, id: "justreactors:blutonium_ingot" }, weight: 1.0f }
+		{ id: "14E8926D3207D776", item: { count: 1, id: "justreactors:battery_cell" }, weight: 1.0f }
+	]
+}

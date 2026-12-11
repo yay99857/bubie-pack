@@ -2,11 +2,14 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "energia"
-	group: ""
+	group: "15855BC8570BDC78"
 	icon: { id: "powah:furnator_starter" }
 	id: "1F16640FEC7CF3F0"
-	order_index: 2
-	quest_links: [ ]
+	order_index: 6
+	quest_links: [
+		{ id: "1D01A4AF408CB783", linked_quest: "19BAB846C53AAF69", x: 2.5d, y: -4.0d }
+		{ id: "76BC1B658AF37327", linked_quest: "26C5493D51EFD40D", x: 5.0d, y: 2.5d }
+	]
 	quests: [
 		{
 			id: "3F9731AAA5BA5B34"
@@ -37,6 +40,7 @@
 		{
 			dependencies: ["3F9731AAA5BA5B34"]
 			id: "1E555D3B5D830A66"
+			optional: true
 			rewards: [{ id: "1BCBF177CFFD56DE", type: "xp", xp: 30 }, { id: "238F89E5D5AD7EB0", item: { count: 4, id: "minecraft:coal_block" }, type: "item" }]
 			tasks: [{ id: "2E4CB9331A3B86AF", item: { count: 1, id: "voltaicdynamics:combustion_generator" }, type: "item" }]
 			x: -5.0d
@@ -62,6 +66,7 @@
 		{
 			dependencies: ["3F9731AAA5BA5B34"]
 			id: "251D0388AA912FF0"
+			optional: true
 			rewards: [{ id: "75EFE058461B625D", type: "xp", xp: 30 }, { id: "1CB9956474748619", table_id: 5893456324706363546L, type: "random" }]
 			tasks: [{ id: "70775BA01799A163", item: { count: 1, id: "powah:solar_panel_starter" }, type: "item" }, { id: "38A8A45D5F079180", item: { count: 1, id: "mekanismgenerators:solar_generator" }, type: "item" }]
 			x: 0.0d
@@ -70,6 +75,7 @@
 		{
 			dependencies: ["3F9731AAA5BA5B34"]
 			id: "5FFC4911DC0AB777"
+			optional: true
 			rewards: [{ id: "3C91AE02110C7FA0", type: "xp", xp: 30 }, { id: "7672BBF97D05BBB6", table_id: 5893456324706363546L, type: "random" }]
 			tasks: [{ id: "72D035DD434E3870", item: { count: 1, id: "mekanismgenerators:heat_generator" }, type: "item" }]
 			x: 2.5d
@@ -139,6 +145,59 @@
 			tasks: [{ id: "15DC93273A993E54", item: { count: 1, id: "fluxnetworks:flux_plug" }, type: "item" }, { id: "5A51F8529B0F17BC", item: { count: 1, id: "fluxnetworks:flux_point" }, type: "item" }]
 			x: -2.5d
 			y: 5.0d
+		}
+		{
+			dependencies: ["5FFC4911DC0AB777"]
+			id: "2E48C89D1C4C2F11"
+			optional: true
+			rewards: [{ id: "692E41B3DD7CDE98", type: "xp", xp: 60 }, { id: "14094A7F2AFDCEDA", table_id: 5893456324706363546L, type: "random" }]
+			tasks: [{ id: "776D55D049A8A76D", item: { count: 1, id: "mekanismgenerators:wind_generator" }, type: "item" }]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19EB5170BEF0B8CD"]
+			id: "37F128CE46E584CF"
+			rewards: [{ id: "68FB2330DAAECCBF", type: "xp", xp: 120 }, { id: "5336F5B79B8BFBA9", table_id: 7380505764747196357L, type: "random" }]
+			tasks: [{ count: 4L, id: "35C54F76BB861FF6", item: { count: 1, id: "powah:crystal_blazing" }, type: "item" }, { count: 4L, id: "764049A6CD7EA480", item: { count: 1, id: "powah:crystal_niotic" }, type: "item" }]
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["37F128CE46E584CF"]
+			id: "7B1726F57CDA8690"
+			rewards: [{ id: "754E81E9F6ACCCBA", type: "xp", xp: 250 }, { id: "4595116773B72A18", table_id: 7380505764747196357L, type: "random" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ count: 2L, id: "4A00CEE81370DB70", item: { count: 1, id: "powah:crystal_spirited" }, type: "item" }, { count: 4L, id: "51CD1AC3496BCED0", item: { count: 1, id: "powah:crystal_nitro" }, type: "item" }]
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["59D681E3DDE81753"]
+			id: "2F1A48B91B5C0C57"
+			rewards: [{ id: "7FADE4B9438BC7C0", type: "xp", xp: 120 }, { id: "7A73BD17B3E2AE5B", table_id: 7380505764747196357L, type: "random" }]
+			tasks: [{ count: 36L, id: "66B38E1B54D0F1F5", item: { count: 1, id: "powah:reactor_starter" }, type: "item" }]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["538A77B7CC540B71"]
+			id: "1F4DFF9E6BD94A3A"
+			optional: true
+			rewards: [{ id: "7990F99E82CBCBA7", type: "xp", xp: 30 }, { id: "6A603A3AA6D50717", table_id: 7380505764747196357L, type: "random" }]
+			tasks: [{ id: "4AC35348FE780EA0", item: { count: 1, id: "powah:ender_cell_starter" }, type: "item" }, { id: "34DE4A9CE0D7780E", item: { count: 1, id: "powah:ender_gate_starter" }, type: "item" }]
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4259D7492D3DD4F4"]
+			id: "73B15C7BCFD3045B"
+			optional: true
+			rewards: [{ id: "7DA4DC9F7BD752C5", type: "xp", xp: 30 }, { id: "7701739FE9B71A74", table_id: 5893456324706363546L, type: "random" }]
+			tasks: [{ id: "5C3C4F9F569E98B2", item: { count: 1, id: "energymeter:meter" }, type: "item" }]
+			x: -5.0d
+			y: 2.5d
 		}
 	]
 }

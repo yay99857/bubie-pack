@@ -2,7 +2,7 @@
 	icon: { id: "ftbquests:lootcrate" }
 	id: "754B6DD54D86EF33"
 	loot_size: 1
-	order_index: 5
+	order_index: 7
 	rewards: [
 		{ id: "54122C82986A57CE", item: { count: 32, id: "mysticalagriculture:inferium_essence" }, weight: 3.0f }
 		{ id: "132AA55010F86E8F", item: { count: 8, id: "mysticalagriculture:prosperity_shard" }, weight: 3.0f }

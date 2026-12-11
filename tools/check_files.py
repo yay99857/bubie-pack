@@ -17,7 +17,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OWN = {1818331: 'Bubie', 1809423: 'Voltaic Dynamics', 1809447: 'Base Blueprint',
-       1833932: 'Just Reactors'}
+       1833932: 'Just Reactors', 1860001: 'Skuld'}
 
 
 def get(url):
@@ -42,6 +42,18 @@ def previous_files():
     return {f['fileID'] for f in json.loads(old.stdout)['files']}
 
 
+def is_approved_curse_tools(pid, fid):
+    """Fallback quando o cache do cfwidget.com ainda não atualizou um arquivo recém-aprovado."""
+    try:
+        data = get(f'https://api.curse.tools/v1/cf/mods/{pid}/files?gameVersion=1.21.1&pageSize=20').get('data', [])
+        found = next((x for x in data if x.get('id') == fid), None)
+        if found and found.get('fileStatus') == 4 and found.get('isAvailable'):
+            return found.get('fileName')
+    except Exception:  # noqa: BLE001
+        pass
+    return None
+
+
 manifest = json.load(open(os.path.join(ROOT, 'pack', 'manifest.json'), encoding='utf-8'))
 before = previous_files()
 check = [f for f in manifest['files'] if f['projectID'] in OWN or f['fileID'] not in before]
@@ -54,8 +66,12 @@ for f in check:
     if f['fileID'] in files:
         print(f"  ok   {name}: {files[f['fileID']]['name']}")
     else:
-        print(f"  FALTA {name}: arquivo {f['fileID']} não está público (em revisão ou recusado)")
-        missing.append(f)
+        ct_name = is_approved_curse_tools(f['projectID'], f['fileID'])
+        if ct_name:
+            print(f"  ok   {name}: {ct_name} (via curse.tools)")
+        else:
+            print(f"  FALTA {name}: arquivo {f['fileID']} não está público (em revisão ou recusado)")
+            missing.append(f)
 if missing:
     print('Não publique ainda: espere o CurseForge aprovar os arquivos acima.'
           ' (Para pular esta conferência: SKIP_FILE_CHECK=1)')

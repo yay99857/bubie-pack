@@ -2,7 +2,7 @@
 	icon: { id: "ftbquests:lootcrate" }
 	id: "5D5D4FF3EDE6B45D"
 	loot_size: 1
-	order_index: 7
+	order_index: 9
 	rewards: [
 		{ id: "32643803D03EF575", item: { count: 8, id: "voltaicdynamics:voltaic_ingot" }, weight: 3.0f }
 		{ id: "1DF86C95B6361B32", item: { count: 16, id: "voltaicdynamics:voltaic_cable" }, weight: 3.0f }

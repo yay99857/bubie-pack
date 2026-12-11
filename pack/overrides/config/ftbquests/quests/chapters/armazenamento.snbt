@@ -2,11 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "armazenamento"
-	group: ""
+	group: "63B4340B36F22245"
 	icon: { id: "ae2:terminal" }
 	id: "242C1BB43F17F851"
-	order_index: 4
-	quest_links: [ ]
+	order_index: 12
+	quest_links: [
+		{ id: "290E0952D41A7516", linked_quest: "3F9731AAA5BA5B34", x: 5.0d, y: 0.5d }
+	]
 	quests: [
 		{
 			id: "354B18086A2D7B82"
@@ -24,6 +26,15 @@
 			tasks: [{ id: "1416563F93FA9C7E", item: { count: 1, id: "functionalstorage:storage_controller" }, type: "item" }]
 			x: 2.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["42B57BBC3E09CC08"]
+			id: "265982661EDBF455"
+			optional: true
+			rewards: [{ id: "24567CE47FDF18D0", type: "xp", xp: 60 }, { id: "5F497988A296FF7E", table_id: 7418672453065512805L, type: "random" }]
+			tasks: [{ id: "46B3DDB9C1CAEEA5", item: { count: 1, id: "functionalstorage:compacting_drawer" }, type: "item" }, { id: "39E5D37EF71CAC05", item: { count: 1, id: "functionalstorage:void_upgrade" }, type: "item" }, { id: "6B884215195835B9", item: { count: 1, id: "functionalstorage:linking_tool" }, type: "item" }]
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["354B18086A2D7B82"]
@@ -69,11 +80,37 @@
 		}
 		{
 			dependencies: ["3A31F520128A4250"]
+			id: "68FDF1175D6C59F3"
+			rewards: [{ id: "5CC7CBD0BAC81D07", type: "xp", xp: 60 }, { id: "30381687D62DF040", table_id: 7418672453065512805L, type: "random" }]
+			tasks: [{ id: "54F086CE2CA4D7BC", item: { count: 1, id: "ae2:crafting_terminal" }, type: "item" }]
+			x: 10.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3A31F520128A4250"]
+			id: "76906889721BDDC0"
+			rewards: [{ id: "51A135F57744F850", type: "xp", xp: 60 }, { id: "6904F016573CC21E", table_id: 7418672453065512805L, type: "random" }]
+			tasks: [{ id: "639B670F4AAF0807", item: { count: 1, id: "ae2:energy_cell" }, type: "item" }]
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3A31F520128A4250"]
 			id: "12D3BC843DD9ABC5"
+			optional: true
 			rewards: [{ id: "4F009E2D2F26C159", type: "xp", xp: 30 }, { id: "652585BD8EE81A6D", table_id: 7418672453065512805L, type: "random" }]
 			tasks: [{ id: "3F487DF907D7227A", item: { count: 1, id: "appmek:chemical_storage_cell_1k" }, type: "item" }]
 			x: 12.5d
 			y: 3.0d
+		}
+		{
+			dependencies: ["3A31F520128A4250"]
+			id: "253C2F8070A39C4F"
+			optional: true
+			rewards: [{ id: "6004A8458DDFA7BA", type: "xp", xp: 60 }, { id: "1B7060A216EBBF6B", table_id: 7418672453065512805L, type: "random" }]
+			tasks: [{ id: "158E34F164F5DCDF", item: { count: 1, id: "appflux:fe_1k_cell" }, type: "item" }, { id: "716FE1D061C1F1F9", item: { count: 1, id: "arseng:source_storage_cell_1k" }, type: "item" }]
+			x: 12.5d
+			y: 5.5d
 		}
 	]
 }

@@ -1,290 +1,900 @@
 {
+	chapter.122A8601699CC963.chapter_subtitle: ["Abelhas de recursos e a dimensão da colmeia"]
+	chapter.122A8601699CC963.title: "&6Productive Bees \\& Bumblezone"
+	chapter.13222E168B7DF251.chapter_subtitle: ["Guia rápido de comandos, time e atalhos"]
 	chapter.13222E168B7DF251.title: "&bBem-vindo ao Bubie Pack"
-	chapter.1F16640FEC7CF3F0.title: "&eEnergia: o Começo"
-	chapter.242C1BB43F17F851.title: "&9Armazenamento"
+	chapter.198A992ECC0B633B.chapter_subtitle: ["Caçadas, dimensões e chefes vanilla + estruturas"]
+	chapter.198A992ECC0B633B.title: "&cQuadro de Caçadas"
+	chapter.1B92C97A50B195DB.chapter_subtitle: ["Farm de drops de mobs sem mobs nem lag"]
+	chapter.1B92C97A50B195DB.title: "&cHostile Neural Networks"
+	chapter.1F16640FEC7CF3F0.chapter_subtitle: ["Powah, Create FE, Flux Networks e Mekanism"]
+	chapter.1F16640FEC7CF3F0.title: "&eEnergia: do Começo ao Nitro"
+	chapter.242C1BB43F17F851.chapter_subtitle: ["Gavetas e sua primeira rede digital ME"]
+	chapter.242C1BB43F17F851.title: "&9Armazenamento \\& AE2 Básico"
+	chapter.246DB48BA1B8F6A5.chapter_subtitle: ["Ósmio, aço e processamento 2x → 3x"]
 	chapter.246DB48BA1B8F6A5.title: "&dMekanism: Minérios em Dobro"
+	chapter.2A1928FF061C76BA.chapter_subtitle: ["Reatores, turbinas a vapor e baterias multibloco"]
+	chapter.2A1928FF061C76BA.title: "&aJust Reactors"
+	chapter.340A000BEF9E934D.chapter_subtitle: ["Fábricas, Etileno, 4x/5x, QIO e MekaSuit"]
 	chapter.340A000BEF9E934D.title: "&dMekanism: Avançado"
+	chapter.3A0139776474BDA4.chapter_subtitle: ["Base, ferramentas, comida e sobrevivência"]
 	chapter.3A0139776474BDA4.title: "&aPrimeiros Passos"
-	chapter.3D3DA9CC07FFAF31.title: "&9AE2: Autocrafting"
+	chapter.3D3DA9CC07FFAF31.chapter_subtitle: ["CPUs, ExtendedAE, AdvancedAE, MEGA Cells e Requester"]
+	chapter.3D3DA9CC07FFAF31.title: "&9AE2: Autocrafting \\& Addons"
+	chapter.3EF0AACD00A00C36.chapter_subtitle: ["World Tiers, Gemas, Encantamento Apótico e Spawners"]
+	chapter.3EF0AACD00A00C36.title: "&5Apotheosis"
+	chapter.4412162570FD1664.chapter_subtitle: ["Feitiços customizados, Source, familiares e pontes"]
 	chapter.4412162570FD1664.title: "&5Ars Nouveau"
-	chapter.4E036F98450D7CD0.title: "&6Create: Automação"
-	chapter.5A93EDE765A7D586.title: "&6Objetivo Final"
+	chapter.453CD76350F81BF6.chapter_subtitle: ["Gadgets, QoL, construção e segredos do pack"]
+	chapter.453CD76350F81BF6.title: "&eDicas \\& Utilidades"
+	chapter.461ABAB45C81746F.chapter_subtitle: ["Goos, ferramentas evolutivas, automação e Time Wand"]
+	chapter.461ABAB45C81746F.title: "&3Just Dire Things"
+	chapter.4E036F98450D7CD0.chapter_subtitle: ["Engrenagens, vapor, Create 6 e Enchantment Industry"]
+	chapter.4E036F98450D7CD0.title: "&6Create: Automação \\& Logística"
+	chapter.4F243FCC83A58DE5.chapter_subtitle: ["Plástico, fazendas, mobs e Laser Drill"]
+	chapter.4F243FCC83A58DE5.title: "&bIndustrial Foregoing"
+	chapter.5A93EDE765A7D586.chapter_subtitle: ["Todos os 8 chefes do Cataclysm e os pilares do pack"]
+	chapter.5A93EDE765A7D586.title: "&6Objetivo Final \\& Cataclysm"
+	chapter.6568E61EB0324E2C.chapter_subtitle: ["Tecnologia compacta com FE feita para o pack"]
 	chapter.6568E61EB0324E2C.title: "&bVoltaic Dynamics"
+	chapter.65A02A7EC49A94F5.chapter_subtitle: ["Pipez, LaserIO, Modular Routers, Integrated Dynamics e DimStorage"]
+	chapter.65A02A7EC49A94F5.title: "&3Logística \\& Transporte"
+	chapter.6629E7EA29C21E7A.chapter_subtitle: ["Seus robozinhos ajudantes em moletom"]
 	chapter.6629E7EA29C21E7A.title: "&eBubie"
+	chapter.6CF3D48FE0991369.chapter_subtitle: ["Plante minérios, essências e recursos infinitos"]
 	chapter.6CF3D48FE0991369.title: "&2Mystical Agriculture"
+	chapter_group.15855BC8570BDC78.title: "Tecnologia \\& Energia"
+	chapter_group.16351D13CC8CFAD4.title: "Exploração, Caçadas \\& Endgame"
+	chapter_group.18B1CD647C8BCAA4.title: "Começo \\& Dicas"
+	chapter_group.3704938C816645D2.title: "Magia, Encantamentos \\& Recursos"
+	chapter_group.3EFCC700C367A5F5.title: "Exclusivos do Pack"
+	chapter_group.63B4340B36F22245.title: "Armazenamento \\& Logística"
 	file.0000000000000001.title: "Bubie Pack"
-	quest.1051DF3A54C380A4.quest_desc: ["O &eElectric Motor&r (Crafts & Additions) faz o contrário do Alternator: usa FE para gerar rotação, sem rodas."]
+	quest.1051DF3A54C380A4.quest_desc: ["O &eElectric Motor&r (Crafts \\& Additions) faz o contrário do Alternator: usa FE para gerar rotação, sem rodas."]
+	quest.1051DF3A54C380A4.quest_subtitle: "FE → Rotação"
 	quest.1051DF3A54C380A4.title: "Motor elétrico"
-	quest.11037745952DD9D7.quest_desc: ["Encoste um &ePattern Provider&r num &eMolecular Assembler&r e coloque os padrões de crafting no Provider.", "Agora peça qualquer item no terminal: a rede fabrica sozinha."]
+	quest.10E19096A9FFC1DA.quest_desc: ["Os canos do &ePipez&r são baratos e funcionam para itens, fluidos, energia e gases.", "Coloque um &ePipe Upgrade&r na face que puxa (clique direito no conector) para liberar filtros, redstone e muito mais velocidade!"]
+	quest.10E19096A9FFC1DA.quest_subtitle: "Rápido e direto"
+	quest.10E19096A9FFC1DA.title: "Pipez \\& Upgrades"
+	quest.11037745952DD9D7.quest_desc: ["Encoste um &ePattern Provider&r num &eMolecular Assembler&r e coloque os padrões de crafting no Provider.", "Agora peça qualquer item no terminal: a rede fabrica sozinha!"]
+	quest.11037745952DD9D7.quest_subtitle: "Crafting sob demanda"
 	quest.11037745952DD9D7.title: "&aRecomendado:&r Molecular Assembler"
-	quest.1180BD99A9BD2DC7.quest_desc: ["Cada chefe do Cataclysm tem uma arena própria. Crie um &eOlho&r (Eye of Flame, Monstrous, Mech, Void, Abyss, Desert, Curse ou Storm) e jogue-o no ar para localizar a estrutura."]
+	quest.117ED68938EE35C1.quest_desc: ["Ao explorar baús de masmorras e acampamentos (ou enfrentar &eMimics&r), você encontra &eArtifacts&r equipáveis nos slots Curios.", "De visão noturna e pulo duplo a bife infinito — sempre vale abrir os baús de estruturas (com &eLootr&r, cada jogador tem seu próprio loot!)."]
+	quest.117ED68938EE35C1.quest_subtitle: "Relíquias equipáveis"
+	quest.117ED68938EE35C1.title: "Artifacts"
+	quest.1180BD99A9BD2DC7.quest_desc: ["Cada um dos &e8 chefes do Cataclysm&r tem sua própria arena. Crie um &eOlho&r (Flame, Monstrous, Mech, Curse, Void, Abyss, Desert ou Storm) e jogue-o no ar para localizar a estrutura!"]
+	quest.1180BD99A9BD2DC7.quest_subtitle: "Localize as 8 arenas"
 	quest.1180BD99A9BD2DC7.title: "Olhos do Cataclysm"
-	quest.11A702D7FD79EC60.quest_desc: ["O Inscriber usa as prensas para fazer os processadores. O Charger carrega o quartzo de certus."]
+	quest.11A702D7FD79EC60.quest_desc: ["O Inscriber usa as prensas para fazer os processadores. O Charger carrega o quartzo de certus.", "&aDica:&r coloque 4 blocos de Certus + Redstone + Nether Quartz na água com Certus carregado para fazer &eFluix Crystal&r!"]
+	quest.11A702D7FD79EC60.quest_subtitle: "Fabricação de chips AE2"
 	quest.11A702D7FD79EC60.title: "Inscriber e Charger"
-	quest.125BA7281C89648E.quest_desc: ["Um feitiço é uma &eforma&r (Projectile, Touch, Self) mais &eefeitos&r (Break, Harm...).", "Abra o livro, monte &eProjectile + Break&r e você tem uma picareta à distância."]
+	quest.125BA7281C89648E.quest_desc: ["Um feitiço é uma &eforma&r (Projectile, Touch, Self) mais &eefeitos&r (Break, Harm, Light...).", "Abra o livro (&bC&r), monte &eProjectile + Break&r e você tem uma picareta à distância!"]
+	quest.125BA7281C89648E.quest_subtitle: "Forma + Efeito + Aumentos"
 	quest.125BA7281C89648E.title: "Seu primeiro feitiço"
-	quest.12D3BC843DD9ABC5.quest_desc: ["Com o &eApplied Mekanistics&r, células químicas guardam gases e químicos do Mekanism na mesma rede."]
+	quest.126A8F1A8DDF47C3.quest_desc: ["Você derrotou os quatro grandes desafios vanilla (&eWither&r, &dEnder Dragon&r, &3Warden&r e &bElder Guardian&r)!", "Agora você está mais do que pronto para encarar os &68 Chefes do Cataclysm&r no capítulo Objetivo Final!"]
+	quest.126A8F1A8DDF47C3.quest_subtitle: "4 chefes vanilla derrotados"
+	quest.126A8F1A8DDF47C3.title: "&6Caçador Lendário"
+	quest.12D05B0364210E6A.quest_desc: ["Upgrades transformam sua mochila: &eMagnet Upgrade&r puxa itens do chão e &eFeeding Upgrade&r come automaticamente quando você sente fome.", "Nos baús, o &eStorage Controller&r do Sophisticated Storage permite conectar vários baús juntos (inclusive num Storage Bus do AE2)."]
+	quest.12D05B0364210E6A.quest_subtitle: "Ímã e autoalimentação"
+	quest.12D05B0364210E6A.title: "Upgrades de Mochila \\& Baús"
+	quest.12D3BC843DD9ABC5.quest_desc: ["Com o &eApplied Mekanistics&r, células químicas guardam gases e químicos do Mekanism na mesma rede ME."]
+	quest.12D3BC843DD9ABC5.quest_subtitle: "Applied Mekanistics"
 	quest.12D3BC843DD9ABC5.title: "Químicos no AE2"
 	quest.12FA44E8F4855D49.quest_desc: ["A &eVoltaic Dynamics&r é tecnologia compacta com FE, feita para o Bubie Pack. Tudo começa no &eLingote Voltaico&r.", "Para começar sem máquina: &eferro + cobre + redstone&r na mesa dá pó voltaico; derreta na fornalha.", "Depois, a Fundidora de Ligas e o Pulverizador rendem bem mais."]
+	quest.12FA44E8F4855D49.quest_subtitle: "Material base"
 	quest.12FA44E8F4855D49.title: "Lingote Voltaico"
-	quest.1346E595987721F1.quest_desc: ["Quase tudo no começo pede ferro. Os minérios do pack vêm em veias pequenas e espalhadas: explore cavernas e o deepslate."]
+	quest.1346E595987721F1.quest_desc: ["Quase tudo no começo pede ferro. Os minérios do pack vêm em veias pequenas e espalhadas (All the Ores): explore cavernas, o deepslate e os &egeodos do GeOre&r."]
+	quest.1346E595987721F1.quest_subtitle: "Início do progresso"
 	quest.1346E595987721F1.title: "Ferro, o começo de tudo"
-	quest.137E1685FCAA8688.quest_desc: ["A &eImbuement Chamber&r usa source para transformar itens: source gems e as &eessências&r dos elementos."]
+	quest.137E1685FCAA8688.quest_desc: ["A &eImbuement Chamber&r usa source para transformar itens: source gems e as &eessências&r dos elementos (com pedestais em volta!)."]
+	quest.137E1685FCAA8688.quest_subtitle: "Infusão de essências"
 	quest.137E1685FCAA8688.title: "Imbuement Chamber"
+	quest.13E2014017707DC7.quest_desc: ["No subsolo existem geodos raros de &eferro, ouro, diamante, esmeralda, quartzo e até ancient debris&r, no estilo dos geodos de ametista.", "Os blocos &eBudding&r crescem cristais infinitamente! Use Cardboard Box do Mekanism ou mecanismos para automatizar a colheita."]
+	quest.13E2014017707DC7.quest_subtitle: "Cristais renováveis de minério"
+	quest.13E2014017707DC7.title: "GeOre: Geodos de Minérios"
 	quest.142BCC4E2C02779F.quest_desc: ["O &eminério de prosperidade&r dá fragmentos, usados em quase todas as sementes de recurso."]
+	quest.142BCC4E2C02779F.quest_subtitle: "Base das sementes"
 	quest.142BCC4E2C02779F.title: "Fragmentos de prosperidade"
-	quest.156C19716D490497.quest_desc: ["Leva energia entre geradores, acumuladores e máquinas, inclusive de outros mods (Mekanism, AE2, Powah...)."]
+	quest.148AD006659F3C0B.quest_desc: ["Quer muito mais energia? Troque a Saída de Energia por &ePortas de Refrigerante&r (clique direito alterna Entrada / Saída).", "Alimente com &eÁgua&r (ex.: Sink do Cooking for Blockheads) para ferver em &eVapor&r direto para a Turbina — ou use &eRefrigerante&r para o Trocador de Calor!"]
+	quest.148AD006659F3C0B.quest_subtitle: "Modo resfriado a fluido"
+	quest.148AD006659F3C0B.title: "Reator Ativo (Vapor)"
+	quest.14E73404B65FEA14.quest_desc: ["Jogue uma &eEnder Pearl&r diretamente numa colmeia (Bee Nest ou Beehive) para ser teleportado para &6The Bumblezone&r — uma dimensão inteira dentro de uma colmeia gigante!", "&aDica:&r para sair, cave até o fundo ou suba até o teto da dimensão. Cuidado para não irritar as abelhas!"]
+	quest.14E73404B65FEA14.quest_subtitle: "Jogue Ender Pearl na colmeia!"
+	quest.14E73404B65FEA14.title: "Entrando no Bumblezone"
+	quest.14FBEF090106E0E9.quest_desc: ["A &ePrediction Matrix&r é o consumível usado pela Simulation Chamber em cada simulação. Fácil de automatizar no AE2!"]
+	quest.14FBEF090106E0E9.quest_subtitle: "Combustível das simulações"
+	quest.14FBEF090106E0E9.title: "Prediction Matrix"
+	quest.150DDCB9838462A3.quest_desc: ["Milhares de variações de blocos para deixar a base bonita:", "&eChipped&r: mesas temáticas (Mason, Carpenter, Glassblower...) criam variações de blocos vanilla.", "&eRechiseled&r: cinzel portátil com texturas conectadas.", "&eFramedBlocks&r e &eCamol&r: rampas, escadas e blocos camufláveis com qualquer textura!"]
+	quest.150DDCB9838462A3.quest_subtitle: "Estética da base"
+	quest.150DDCB9838462A3.title: "Decoração: Chipped, Rechiseled \\& Framed"
+	quest.156C19716D490497.quest_desc: ["Leva energia entre geradores, acumuladores e máquinas, inclusive de outros mods (Mekanism, AE2, Powah, Just Reactors...)."]
+	quest.156C19716D490497.quest_subtitle: "Compatível com todo FE"
 	quest.156C19716D490497.title: "Cabo Voltaico"
-	quest.156C8D7D02C8E974.quest_desc: ["A primeira máquina do Mekanism: mistura metais com carvão, redstone e outros. Precisa de energia."]
+	quest.156C8D7D02C8E974.quest_desc: ["A primeira máquina do Mekanism: mistura metais com carvão, redstone e outros. Precisa de energia.", "&aDica:&r passe carvão, redstone ou diamante na Enrichment Chamber depois para render &e8x mais&r no Infuser!"]
+	quest.156C8D7D02C8E974.quest_subtitle: "Primeira máquina"
 	quest.156C8D7D02C8E974.title: "Metallurgic Infuser"
-	quest.15A708F09E7ABE21.quest_desc: ["As sementes de recurso são feitas no &eInfusion Altar&r com 8 &epedestais&r em volta. Ative com redstone."]
+	quest.15A708F09E7ABE21.quest_desc: ["As sementes de recurso são feitas no &eInfusion Altar&r com 8 &epedestais&r em volta. Ative com um pulso de redstone."]
+	quest.15A708F09E7ABE21.quest_subtitle: "Forja de sementes"
 	quest.15A708F09E7ABE21.title: "Altar de infusão"
+	quest.15B1C3D5CAF134C5.quest_desc: ["O &eME Wireless Connector&r transmite &e32 canais sem fio&r entre dois pontos da base sem puxar cabos.", "O &eCrystal Assembler&r e o &eCircuit Slicer&r aceleram em massa a produção de chips e cristais Entro!"]
+	quest.15B1C3D5CAF134C5.quest_subtitle: "32 canais sem fio"
+	quest.15B1C3D5CAF134C5.title: "ExtendedAE: Sem Fio \\& Crystal Assembler"
+	quest.1602FE7CB2792A73.quest_desc: ["Use o &eEye of Void&r nas ilhas externas do &dThe End&r para achar a &dRuined Citadel&r.", "Derrote o &dEnder Guardian&r e obtenha a &eGauntlet of Guard&r!"]
+	quest.1602FE7CB2792A73.quest_subtitle: "Ruined Citadel (End)"
+	quest.1602FE7CB2792A73.title: "Ender Guardian"
 	quest.1638C3E96FAF8E46.quest_desc: ["Com a &ePlanta de Base&r, o Bubie constrói para você: configure a planta (forma, tamanho, material), leve o Bubie até o lugar e clique nele com ela. Ou olhe para o lugar e aperte &eConstruir com Bubie&r no menu da planta.", "Ele levanta a base bloco por bloco, pegando o material no baú dele. Se acabar, espera: ponha um &eLenhador&r ou uma &ePedreira&r enchendo o mesmo baú e eles trabalham em equipe."]
+	quest.1638C3E96FAF8E46.quest_subtitle: "Levanta bases bloco a bloco"
 	quest.1638C3E96FAF8E46.title: "Bubie Construtor"
-	quest.1668F5E182CA8F52.quest_desc: ["Monte um bloco de &eCrafting Units&r com pelo menos um &eCrafting Storage&r: essa é a CPU que faz os pedidos.", "Mais storage = pedidos maiores. &eCo-Processing Units&r (aceleradores) fazem vários passos ao mesmo tempo."]
+	quest.1668F5E182CA8F52.quest_desc: ["Monte um bloco retangular de &eCrafting Units&r com pelo menos um &eCrafting Storage&r: essa é a CPU que faz os pedidos.", "Mais storage = pedidos maiores. &eCo-Processing Units&r (aceleradores) fazem vários passos ao mesmo tempo."]
+	quest.1668F5E182CA8F52.quest_subtitle: "Cérebro do autocrafting"
 	quest.1668F5E182CA8F52.title: "Crafting CPU"
-	quest.183F691BD3A16BF7.quest_desc: ["Separa água em &ehidrogênio&r e &eoxigênio&r. O oxigênio vai para a Purification Chamber; o hidrogênio é combustível."]
+	quest.16A2F337C6401DFD.quest_desc: ["O topo do Ars Nouveau: o &eArchmage Spell Book&r libera todos os glifos de Tier 3 (como Orbit, Blink, Lingering e Explosion de alto poder)!"]
+	quest.16A2F337C6401DFD.quest_subtitle: "Tier 3 de feitiços"
+	quest.16A2F337C6401DFD.title: "Livro de Arquimago"
+	quest.16A8A42F22675EAE.quest_desc: ["Desencantamento 100% automático: coloque itens encantados (ex.: de farm de mobs ou Apotheosis) + livros comuns e ele separa cada encantamento em um livro novo!"]
+	quest.16A8A42F22675EAE.quest_subtitle: "Desencanta automaticamente"
+	quest.16A8A42F22675EAE.title: "Enchantment Extractor"
+	quest.170F5BF267797251.quest_desc: ["Na &eAugmenting Table&r você troca um afixo específico sem perder os outros ou melhora os valores até o máximo, usando &eSigil of Enhancement&r.", "A &eGodforged Pearl&r (feita com materiais míticos) é a chave para forjar o topo absoluto de equipamento — essencial antes dos chefes do Cataclysm!"]
+	quest.170F5BF267797251.quest_subtitle: "Refino fino de afixos"
+	quest.170F5BF267797251.title: "Augmenting Table \\& Godforged Pearl"
+	quest.179F0B1405C08315.quest_desc: ["O &eTrocador de Calor&r multibloco esfria &eRefrigerante Quente&r do reator de volta em Refrigerante frio (circuito fechado) enquanto ferve Água em Vapor.", "Monte uma caixa com &eCarcaça&r nas arestas, &eVidro&r, &eControlador&r, &ePortas de Fluido&r (clique direito alterna os 3 modos) e &eTubos&r dentro."]
+	quest.179F0B1405C08315.quest_subtitle: "Circuito fechado de refrigerante"
+	quest.179F0B1405C08315.title: "Trocador de Calor"
+	quest.180DCE924296BB4C.quest_desc: ["Atravesse o portal do &cNether&r e cace &e12 Blazes&r nas fortalezas redesenhadas pelos YUNG's!"]
+	quest.180DCE924296BB4C.quest_subtitle: "Dimensão + 12 Blazes"
+	quest.180DCE924296BB4C.title: "Rumo ao Nether"
+	quest.183F691BD3A16BF7.quest_desc: ["Separa água em &ehidrogênio&r e &eoxigênio&r. O oxigênio vai para a Purification Chamber; o hidrogênio abastece o Jetpack e o PRC (Etileno)."]
+	quest.183F691BD3A16BF7.quest_subtitle: "Água → H₂ + O₂"
 	quest.183F691BD3A16BF7.title: "Electrolytic Separator"
 	quest.18A800CAE7AEBE45.quest_desc: ["Dê uma &earma&r ao Bubie e escolha &eGuarda&r: ele enfrenta os monstros que entram na área (ou em volta da Estação), junta o que eles largam e fica de vigia à noite.", "Ele deixa os &ecreepers&r em paz: acertar um de perto só faz ele explodir na sua base."]
+	quest.18A800CAE7AEBE45.quest_subtitle: "Vigia da base"
 	quest.18A800CAE7AEBE45.title: "Bubie Guarda"
-	quest.193C81A87B09C363.quest_desc: ["Plante as &esementes de inferium&r para colher mais essência. Em terra de inferium, rendem um pouco mais."]
+	quest.190D6504B31C4757.quest_desc: ["Na &eGem Cutting Table&r, combine duas gemas idênticas + Gem Dust + materiais de raridade para subir a pureza da gema até &6Perfect&r!", "Use a &eSigil of Socketing&r na Smithing Table para abrir mais encaixes (até 3 ou 4) em armas e armaduras, e encaixe as gemas lá mesmo!"]
+	quest.190D6504B31C4757.quest_subtitle: "Gemas perfeitas e soquetes"
+	quest.190D6504B31C4757.title: "Gem Cutting \\& Socketing"
+	quest.193C81A87B09C363.quest_desc: ["Plante as &esementes de inferium&r para colher mais essência. Em terra de inferium (ou superior), rendem bem mais essência por colheita!"]
+	quest.193C81A87B09C363.quest_subtitle: "Essência renovável"
 	quest.193C81A87B09C363.title: "Sementes de inferium"
+	quest.198EEA011BF8EC6B.quest_desc: ["Os combustíveis do Just Dire Things (Primal Coal até Eclipse Ember) queimam por muito tempo. Guarde-os no &eFuel Canister&r ou gere FE no &eSimple Generator&r!"]
+	quest.198EEA011BF8EC6B.quest_subtitle: "Combustíveis superdensos"
+	quest.198EEA011BF8EC6B.title: "Gerador \\& Fuel Canister"
+	quest.199F2711A8A012F3.quest_desc: ["Qualquer Spawner do mundo pode ser coletado com &eSilk Touch&r e modificado clicando nele com itens (veja a lista completa no EMI clicando com &bU&r num Spawner!):", "", "&eAçúcar:&r diminui tempo mínimo | &eRelógio:&r diminui tempo máximo | &eFermented Spider Eye:&r mais mobs por onda.", "&eComparador:&r liga/desliga por redstone | &eLanterna da Alma:&r ignora luz | &eChorus Fruit:&r remove IA (mobs ficam parados!).", "&eNether Star:&r ignora presença de jogador | &eOvo de Dragão:&r ignora todas as condições!", "Clique com &eQuartz&r na mão secundária para inverter qualquer modificador!"]
+	quest.199F2711A8A012F3.quest_subtitle: "Spawners customizáveis"
+	quest.199F2711A8A012F3.title: "Apothic Spawners"
 	quest.19BAB846C53AAF69.quest_desc: ["A liga de andesito é a base do &eCreate&r: eixos, engrenagens, prensas.", "Ela também é o caminho para energia sem combustível no capítulo de Energia."]
+	quest.19BAB846C53AAF69.quest_subtitle: "Porta para o Create"
 	quest.19BAB846C53AAF69.title: "Create: liga de andesito"
 	quest.19E85018FA057E39.quest_desc: ["A primeira semente de recurso que vale a pena: ferro infinito sem minerar."]
+	quest.19E85018FA057E39.quest_subtitle: "Recursos plantáveis"
 	quest.19E85018FA057E39.title: "&aRecomendado:&r Sementes de ferro"
-	quest.19EB5170BEF0B8CD.quest_desc: ["Ferro + ouro no Orb = &eaço energizado&r, o material do nível Basic do Powah."]
+	quest.19EB5170BEF0B8CD.quest_desc: ["Ferro + ouro no Orb = &eaço energizado&r, o material do nível &eHardened&r do Powah."]
+	quest.19EB5170BEF0B8CD.quest_subtitle: "Tier: Hardened"
 	quest.19EB5170BEF0B8CD.title: "Aço energizado"
-	quest.1A26A55C666787FB.quest_desc: ["4 essências de um nível viram 1 do próximo: inferium → prudentium → tertium → imperium → supremium.", "Sementes melhores pedem essências melhores."]
+	quest.1A26A55C666787FB.quest_desc: ["4 essências de um nível viram 1 do próximo: &aInferium&r → &2Prudentium&r → &6Tertium&r → &bImperium&r → &cSupremium&r.", "Sementes melhores pedem essências melhores."]
+	quest.1A26A55C666787FB.quest_subtitle: "Escada de tiers"
 	quest.1A26A55C666787FB.title: "Essências melhores"
 	quest.1A6A4BA5FA810B28.quest_desc: ["Com uma roda d'água girando, a prensa transforma lingotes em chapas automaticamente."]
+	quest.1A6A4BA5FA810B28.quest_subtitle: "Chapas de metal"
 	quest.1A6A4BA5FA810B28.title: "Prensa mecânica"
-	quest.1B2B1B42332B19F0.quest_desc: ["O &eSmart Cable&r mostra os canais usados com luzes. O &eDense Cable&r leva 32 canais num cabo só."]
+	quest.1AA3AA47CE5138B1.quest_desc: ["Use o &eEye of Desert&r no deserto para localizar a &eCursed Pyramid&r e desperte o chefe com o &eNecklace of the Desert&r.", "Derrote o &eAncient Remnant&r e leve o &eRemnant Skull&r!"]
+	quest.1AA3AA47CE5138B1.quest_subtitle: "Cursed Pyramid (Deserto)"
+	quest.1AA3AA47CE5138B1.title: "Ancient Remnant"
+	quest.1B2B1B42332B19F0.quest_desc: ["O &eSmart Cable&r mostra os canais usados com luzes. O &eDense Cable&r leva 32 canais num cabo só.", "&aDica:&r use o &eAE2 Network Analyser&r para inspecionar canais e energia de toda a sua rede!"]
+	quest.1B2B1B42332B19F0.quest_subtitle: "8 e 32 canais"
 	quest.1B2B1B42332B19F0.title: "Cabos inteligentes"
 	quest.1B6A690704ABED89.quest_desc: ["O ósmio é o metal principal do &eMekanism&r. Ele aparece no deepslate (minério do ATO).", "Qualquer lingote de ósmio serve."]
+	quest.1B6A690704ABED89.quest_subtitle: "Metal base do Mekanism"
 	quest.1B6A690704ABED89.title: "Ósmio"
-	quest.1B9A3E0DE88A25FC.quest_desc: ["Os baús do &eSophisticated Storage&r aceitam upgrades de tamanho e de automação. Comece por um baú de madeira e melhore com o tempo."]
+	quest.1B9A3E0DE88A25FC.quest_desc: ["Os baús do &eSophisticated Storage&r aceitam upgrades de tamanho e de automação. Comece por um baú de madeira e melhore com o tempo sem quebrar."]
+	quest.1B9A3E0DE88A25FC.quest_subtitle: "Sophisticated Storage"
 	quest.1B9A3E0DE88A25FC.title: "Organizando os baús"
 	quest.1BA710707F5D7AFB.quest_desc: ["A &eMega Torch&r impede que monstros nasçam num raio grande. Coloque uma no meio da base."]
+	quest.1BA710707F5D7AFB.quest_subtitle: "Bloqueia spawns hostis"
 	quest.1BA710707F5D7AFB.title: "Base sem mobs"
+	quest.1BD6D8D07618A893.quest_desc: ["O &eStasis Chamber&r congela qualquer mob em cima dele — até um &eWither&r!", "Coloque um &eFluid Laser Base&r com &ePurple Lens&r acima do Wither congelado para extrair &eEther Gas&r e fabricar o &eSupreme Machine Frame&r!"]
+	quest.1BD6D8D07618A893.quest_subtitle: "Tier Supreme"
+	quest.1BD6D8D07618A893.title: "Stasis Chamber \\& Ether Gas"
+	quest.1D01D8D31A38A609.quest_desc: ["A &eMob Slaughter Factory&r converte mobs em &eLiquid Meat&r (para o Meat Feeder) e &ePink Slime&r — essencial para o &eAdvanced Machine Frame&r!"]
+	quest.1D01D8D31A38A609.quest_subtitle: "Desbloqueia tier Advanced"
+	quest.1D01D8D31A38A609.title: "Pink Slime \\& Liquid Meat"
+	quest.1D6F538D593C14F7.quest_desc: ["Você derrotou &etodos os 8 chefes do L_Ender's Cataclysm&r — uma conquista digna dos maiores aventureiros do servidor!"]
+	quest.1D6F538D593C14F7.quest_subtitle: "Todos os 8 chefes derrotados!"
+	quest.1D6F538D593C14F7.title: "&6Lenda do Cataclysm"
+	quest.1DADB7E619ED182F.quest_desc: ["Para um reator passivo (gera FE direto): coloque uma &eSaída de Energia&r (Power Tap) e ao menos uma &ePorta de Acesso&r (para entrar Urânio e sair Cianita).", "Conecte cabos de FE (Voltaic, Pipez, Mekanism ou Flux) na Saída de Energia e ligue o reator no Controlador!"]
+	quest.1DADB7E619ED182F.quest_subtitle: "Reator passivo (FE direto)"
+	quest.1DADB7E619ED182F.title: "Portas de Energia e Acesso"
+	quest.1E0EB2DD18C1452D.quest_desc: ["&eJust Reactors&r é o mod de energia multibloco feito para o Bubie Pack.", "O &eUrânio&r vem do minério do All the Ores (camadas baixas / deepslate).", "O &eGrafite&r sai derretendo &ecarvão ou carvão vegetal&r numa fornalha!"]
+	quest.1E0EB2DD18C1452D.quest_subtitle: "Combustível e moderador"
+	quest.1E0EB2DD18C1452D.title: "Urânio \\& Grafite"
 	quest.1E555D3B5D830A66.quest_desc: ["O gerador da &eVoltaic Dynamics&r também queima combustível e é bem compacto. Veja mais no capítulo Voltaic Dynamics."]
+	quest.1E555D3B5D830A66.quest_subtitle: "Voltaic Dynamics"
 	quest.1E555D3B5D830A66.title: "Alternativa: Gerador a Combustão"
-	quest.1EAD54CDB628DDD9.quest_desc: ["Enfrente a &eNetherite Monstrosity&r na Soul Blacksmith (Nether) e colete o &eMonstrous Horn&r."]
+	quest.1EAD54CDB628DDD9.quest_desc: ["Use o &eEye of Monstrous&r no Nether para achar a &eSoul Blacksmith&r.", "Enfrente a &eNetherite Monstrosity&r e colete o &eMonstrous Horn&r!"]
+	quest.1EAD54CDB628DDD9.quest_subtitle: "Soul Blacksmith (Nether)"
 	quest.1EAD54CDB628DDD9.title: "Netherite Monstrosity"
-	quest.1F74B35C479EAD11.quest_desc: ["Ao morrer, seus itens ficam guardados num &etúmulo&r (GraveStone Mod) no local da morte.", "Use &e/back&r para voltar até ele e quebre o túmulo para recuperar tudo."]
+	quest.1F3F70E1E507BD57.quest_desc: ["Voe com FE construindo jetpacks de vários níveis (madeira até esmeralda/netherite).", "&cLembrete:&r o carregamento sem fio do Flux Controller é desativado para jetpacks neste pack — leve um &eAcumulador de Bolso&r da Voltaic ou bateria do Powah para recarregar no inventário!"]
+	quest.1F3F70E1E507BD57.quest_subtitle: "Voo com FE"
+	quest.1F3F70E1E507BD57.title: "Iron Jetpacks"
+	quest.1F4DFF9E6BD94A3A.quest_desc: ["A &eEnder Cell&r guarda energia na nuvem por canais; o &eEnder Gate&r encaixa direto num bloco sem ocupar espaço de cabo!", "Clique com Energy Cells ou baterias dentro da GUI da Ender Cell para somar capacidade ao canal."]
+	quest.1F4DFF9E6BD94A3A.quest_subtitle: "Rede sem fio compacta"
+	quest.1F4DFF9E6BD94A3A.title: "Ender Cell \\& Ender Gate"
+	quest.1F74B35C479EAD11.quest_desc: ["Ao morrer, seus itens ficam guardados num &etúmulo&r (GraveStone Mod) no local da morte.", "Use &a/back&r para voltar até ele e quebre o túmulo para recuperar tudo."]
+	quest.1F74B35C479EAD11.quest_subtitle: "Túmulos seguros"
 	quest.1F74B35C479EAD11.title: "Se você morrer"
 	quest.1F821E81CC0F86D1.quest_desc: ["Na aba &eDJ&r do menu, o Bubie toca o &edisco de música&r do slot da aba (de qualquer mod) e links de &e.mp3/.ogg&r, Dropbox, Google Drive ou Audius, para todo mundo por perto.", "A tela vira um equalizador, ele dança, e os Bubies em volta dançam junto. Dá para pular música e ajustar o volume."]
+	quest.1F821E81CC0F86D1.quest_subtitle: "Jukebox ambulante"
 	quest.1F821E81CC0F86D1.title: "Bubie DJ"
 	quest.201109993506AF6B.quest_desc: ["Faça um de cada. Eles aparecem em quase todas as peças do AE2."]
+	quest.201109993506AF6B.quest_subtitle: "Lógica, Cálculo e Engenharia"
 	quest.201109993506AF6B.title: "Processadores"
-	quest.20FBCC4BD6FC3A56.quest_desc: ["O &eDigital Miner&r minera só os minérios que você filtrar, num raio grande, sem cavar o mapa. Gasta bastante energia."]
+	quest.208B69A97D366FCC.quest_desc: ["Desafios opcionais de combate e exploração pelo mundo do Bubie Pack (com &eTerralith&r, &eYUNG's&r, &eDungeon Crawl&r, &eCreeper/Enderman Overhaul&r e &eLootr&r).", "Complete no seu ritmo — cada caçada dá XP e um sorteio de exploração!"]
+	quest.208B69A97D366FCC.quest_subtitle: "Combate e exploração"
+	quest.208B69A97D366FCC.title: "&cQuadro de Caçadas"
+	quest.20F17AF96CF4A78B.quest_desc: ["&bShift + clique&r numa Estação do Bubie para vincular o aparelho.", "Clique direito em qualquer lugar para ver onde estão os Bubies daquela estação, o que estão fazendo e até &eabastecer o combustível à distância&r!"]
+	quest.20F17AF96CF4A78B.quest_subtitle: "Rastreie e abasteça de longe"
+	quest.20F17AF96CF4A78B.title: "Estação Sem Fio"
+	quest.20FBCC4BD6FC3A56.quest_desc: ["O &eDigital Miner&r minera só os minérios que você filtrar (ex.: tag &ec:ores&r), num raio grande, sem destruir a paisagem. Gasta bastante energia."]
+	quest.20FBCC4BD6FC3A56.quest_subtitle: "Mineração seletiva por filtro"
 	quest.20FBCC4BD6FC3A56.title: "Digital Miner"
+	quest.2152A7C7E4E43E27.quest_desc: ["Monte o &eAwakening Altar&r com 4 &eAwakening Pedestals&r e 4 &eEssence Vessels&r (cheios de essências elementais de fogo, água, terra e ar) para despertar o &6Awakened Supremium&r!"]
+	quest.2152A7C7E4E43E27.quest_subtitle: "Altar do Despertar"
+	quest.2152A7C7E4E43E27.title: "Awakened Supremium"
 	quest.21D4089E77310943.quest_desc: ["Na aba &eStatus&r do menu, &e✎ Editar meu Bubie&r troca a cor do casco, do moletom e da luz da tela, os olhos e a boca.", "Todo mundo no servidor vê o seu visual."]
+	quest.21D4089E77310943.quest_subtitle: "Cores, olhos e boca"
 	quest.21D4089E77310943.title: "Editar meu Bubie"
-	quest.21E8A2282FF4DEE6.quest_desc: ["Os &eTier Installers&r transformam uma máquina comum numa Factory, que processa vários itens ao mesmo tempo, sem quebrar nada."]
+	quest.21E8A2282FF4DEE6.quest_desc: ["Os &eTier Installers&r transformam uma máquina comum numa &eFactory&r (3, 5, 7 ou 9 slots paralelos!) sem quebrar nada."]
+	quest.21E8A2282FF4DEE6.quest_subtitle: "Máquinas em paralelo"
 	quest.21E8A2282FF4DEE6.title: "Tier Installers"
 	quest.221BE67451111B3A.quest_desc: ["Cada máquina tem 2 espaços de melhoria: &eVelocidade&r (mais rápida, gasta mais) e &eEficiência&r (gasta menos)."]
+	quest.221BE67451111B3A.quest_subtitle: "Velocidade e Eficiência"
 	quest.221BE67451111B3A.title: "Melhorias"
-	quest.227FD052DA952DC0.quest_desc: ["Novos &eglifos&r (peças de feitiço) são feitos na &eScribe's Table&r. Comece pelos básicos: Projectile, Touch, Break e Harm."]
+	quest.221F0E67B5477920.quest_desc: ["Quer drops de Ender Pearl, Blaze Rod, Wither Skull ou Ghast Tear sem construir uma mob farm barulhenta?", "Clique direito num mob segurando um &eBlank Data Model&r, coloque o modelo no &eDeep Learner&r no inventário e mate alguns daquele mob até atingir o tier &aBasic&r!"]
+	quest.221F0E67B5477920.quest_subtitle: "Treine modelos de mobs"
+	quest.221F0E67B5477920.title: "Deep Learner \\& Data Model"
+	quest.225AE438D22BFC03.quest_desc: ["Coloque qualquer ferramenta, arma ou armadura (até de outros mods!) na &eReforging Table&r com materiais de raridade + Gem Dust para rolar afixos novos!", "A &eSimple Reforging Table&r vai até Raro; a &eReforging Table&r completa chega até &6Mítico&r!"]
+	quest.225AE438D22BFC03.quest_subtitle: "Crie gear Épico e Mítico"
+	quest.225AE438D22BFC03.title: "Reforging Table"
+	quest.227FD052DA952DC0.quest_desc: ["Novos &eglifos&r (peças de feitiço) são feitos na &eScribe's Table&r. Clique direito no glifo pronto para aprendê-lo."]
+	quest.227FD052DA952DC0.quest_subtitle: "Aprenda novos glifos"
 	quest.227FD052DA952DC0.title: "Mesa do escriba"
-	quest.23E2CB5D9315B1D5.quest_desc: ["Abra o mapa do &eFTB Chunks&r (a tecla está em Opções → Controles) e clique em &aClaimed Chunks&r.", "Clique e arraste para proteger chunks. &eShift + clique&r mantém o chunk carregado, para as máquinas continuarem rodando quando você estiver longe."]
+	quest.231CBFAA38A7B955.quest_desc: ["Teste suas armas contra as hordas clássicas da noite: derrote &e25 Zumbis&r e &e25 Esqueletos&r."]
+	quest.231CBFAA38A7B955.quest_subtitle: "25 Zumbis + 25 Esqueletos"
+	quest.231CBFAA38A7B955.title: "Limpeza Noturna"
+	quest.233BE2A44C94DF77.quest_desc: ["&eEndshelves&r (End) e &eDeepshelves&r (Deep Dark) levam sua mesa ao nível máximo (Eterna 80–100!), liberando encantamentos absurdamente fortes acima do limite vanilla!"]
+	quest.233BE2A44C94DF77.quest_subtitle: "Encantamento endgame"
+	quest.233BE2A44C94DF77.title: "Endshelf \\& Deepshelf"
+	quest.234AA65D169E0C1B.quest_desc: ["Use o &eEye of Storm&r no oceano para localizar a &bAcropolis&r e invoque &bScylla&r com a tempestade.", "Derrote &bScylla&r para conquistar a &eEssence of the Storm&r (e forjar &eCeraunus&r)!"]
+	quest.234AA65D169E0C1B.quest_subtitle: "Acropolis (Oceano)"
+	quest.234AA65D169E0C1B.title: "Scylla"
+	quest.2361C36F593D93DE.quest_desc: ["&eDreadful Dirt&r gera monstros rapidamente no escuro; &eFans&r empurram tudo para um &eMob Masher&r (que aceita upgrades de Looting e Beheading) e um &eAbsorption Hopper&r coleta itens e XP!"]
+	quest.2361C36F593D93DE.quest_subtitle: "Mob Grinding Utils"
+	quest.2361C36F593D93DE.title: "Farm de Mobs: Mob Masher"
+	quest.23A8B7758CFC0F76.quest_desc: ["No &eProductive Bees&r, abelhas produzem quase qualquer recurso do pack!", "Comece fazendo &eWood/Stone/Sand Nests&r e clicando com &eHoney Treat&r para atrair abelhas solitárias, e capture-as com &eBee Cages&r."]
+	quest.23A8B7758CFC0F76.quest_subtitle: "Atrair e capturar abelhas"
+	quest.23A8B7758CFC0F76.title: "Ninhos, Gaiolas \\& Honey Treat"
+	quest.23A9B875E7742DA8.quest_desc: ["A &eHoney Compass&r aponta para estruturas raras do Bumblezone (como o Throne Pillar da Queen Bee!).", "A &eCrystalline Flower&r consome blocos/XP para encantar itens escolhendo os encantamentos exatos que você quer!"]
+	quest.23A9B875E7742DA8.quest_subtitle: "Exploração e encantamento de mel"
+	quest.23A9B875E7742DA8.title: "Bússola de Mel \\& Flor Cristalina"
+	quest.23E2CB5D9315B1D5.quest_desc: ["Abra o mapa do &eFTB Chunks&r (a tecla está em Opções → Controles) e clique em &aClaimed Chunks&r.", "Clique e arraste para proteger chunks. &bShift + clique&r mantém o chunk carregado, para as máquinas continuarem rodando quando você estiver longe."]
+	quest.23E2CB5D9315B1D5.quest_subtitle: "Claim e chunk loading"
 	quest.23E2CB5D9315B1D5.title: "Proteger a base"
 	quest.251D0388AA912FF0.quest_desc: ["Os painéis solares funcionam sozinhos durante o dia. Bom complemento, mas de noite não geram nada.", "O &eSolar Panel (Starter)&r do Powah é o mais barato; o &eSolar Generator&r do Mekanism rende um pouco mais."]
+	quest.251D0388AA912FF0.quest_subtitle: "Energia diurna passiva"
 	quest.251D0388AA912FF0.title: "Energia solar"
-	quest.265BA22A1C811A9E.quest_desc: ["Queima &elava&r (e outros combustíveis líquidos) a 80 FE/t, alimentado por canos: ninguém precisa abastecer."]
+	quest.253C2F8070A39C4F.quest_desc: ["O pack inclui dois addons especiais de armazenamento no AE2:", "&eApplied Flux&r: células de FE armazenam energia dentro da rede (e o &eInduction Card&r alimenta máquinas direto pelo Pattern Provider!).", "&eArs Énergistique&r: células de Source guardam a magia do Ars Nouveau na rede ME!"]
+	quest.253C2F8070A39C4F.quest_subtitle: "Applied Flux \\& Ars Énergistique"
+	quest.253C2F8070A39C4F.title: "FE \\& Source dentro do AE2"
+	quest.265982661EDBF455.quest_desc: ["A &eCompacting Drawer&r converte automaticamente blocos ↔ lingotes ↔ pepitas sem precisar craftar.", "O &eVoid Upgrade&r descarta o excesso quando a gaveta enche (essencial para farms infinitas!)."]
+	quest.265982661EDBF455.quest_subtitle: "Blocos ↔ lingotes ↔ pepitas"
+	quest.265982661EDBF455.title: "Gaveta Compactadora \\& Void"
+	quest.265BA22A1C811A9E.quest_desc: ["Queima &elava&r (e outros combustíveis líquidos) a &e80 FE/t&r, alimentado por canos: ninguém precisa abastecer."]
+	quest.265BA22A1C811A9E.quest_subtitle: "80 FE/t com lava"
 	quest.265BA22A1C811A9E.title: "Gerador a Fluido"
+	quest.2660B2A79BFE8855.quest_desc: ["Bateria multibloco escalável do Mekanism: carcaça de &eInduction Casing&r, duas &eInduction Ports&r (entrada/saída com Configurator) e &eCells + Providers&r dentro (capacidade e vazão)."]
+	quest.2660B2A79BFE8855.quest_subtitle: "Bateria multibloco Mekanism"
+	quest.2660B2A79BFE8855.title: "Induction Matrix"
 	quest.26C5493D51EFD40D.quest_desc: ["A carcaça de aço é a base de quase todas as máquinas do Mekanism."]
+	quest.26C5493D51EFD40D.quest_subtitle: "Chassi padrão"
 	quest.26C5493D51EFD40D.title: "Steel Casing"
 	quest.26ECFB2F495D2777.quest_desc: ["Ósmio + redstone no Infuser = liga infundida; com ela, faça os circuitos básicos."]
+	quest.26ECFB2F495D2777.quest_subtitle: "Tier 1 de circuitos"
 	quest.26ECFB2F495D2777.title: "Circuito básico"
-	quest.275216252CEC1832.quest_desc: ["Ferro + carvão no Infuser = &eaço&r. Você vai precisar de muito."]
+	quest.275216252CEC1832.quest_desc: ["Ferro + carvão no Infuser = ferro enriquecido; passe com carvão de novo e derreta = &eaço&r. Você vai precisar de muito."]
+	quest.275216252CEC1832.quest_subtitle: "Base das máquinas"
 	quest.275216252CEC1832.title: "Aço"
 	quest.276D690EE1DAE18E.quest_desc: ["Guarda &e1.000.000 FE&r e mantém a carga quando quebrado. Só empurra energia para máquinas e cabos, nunca para outras baterias."]
+	quest.276D690EE1DAE18E.quest_subtitle: "1M FE portátil"
 	quest.276D690EE1DAE18E.title: "Acumulador"
+	quest.27B0DDC16D889999.quest_desc: ["&eMystical Agradditions&r vai um passo além com &5Insanium&r (sementes de Nether Star e Dragon Egg com Crux embaixo!).", "E os &eWitherproof Blocks / Glass&r seguram explosões de Wither sem arranhão!"]
+	quest.27B0DDC16D889999.quest_subtitle: "Tier 6 + jaula anti-Wither"
+	quest.27B0DDC16D889999.title: "Insanium \\& Blocos Anti-Wither"
 	quest.28A272F76CF103BE.quest_desc: ["Pegue as 4 prensas no meteorito: lógica, cálculo, engenharia e silício."]
+	quest.28A272F76CF103BE.quest_subtitle: "4 moldes essenciais"
 	quest.28A272F76CF103BE.title: "As prensas"
-	quest.28C5C27E21CC8E40.quest_desc: ["Carrega o que você segura e veste, direto do inventário."]
+	quest.28C5C27E21CC8E40.quest_desc: ["Carrega o que você segura e veste direto do inventário — perfeito para jetpacks e também recarrega o Bubie sem se gastar!"]
+	quest.28C5C27E21CC8E40.quest_subtitle: "Carregador de inventário"
 	quest.28C5C27E21CC8E40.title: "Acumulador de Bolso"
-	quest.29CE2FF08E00A038.quest_desc: ["O &eEnchanting Apparatus&r em cima de um &eArcane Core&r, com &epedestais&r em volta, faz os itens mágicos mais fortes."]
+	quest.29CE2FF08E00A038.quest_desc: ["O &eEnchanting Apparatus&r em cima de um &eArcane Core&r, com &epedestais&r em volta e um Source Jar por perto, faz os itens mágicos mais fortes."]
+	quest.29CE2FF08E00A038.quest_subtitle: "Mesa ritual de crafting"
 	quest.29CE2FF08E00A038.title: "Enchanting Apparatus"
-	quest.2B249C362A72D173.quest_desc: ["O &eSimple Voice Chat&r está instalado: quem está perto ouve você.", "Aperte &eV&r para abrir o menu e configurar microfone e volume. Por padrão, o push-to-talk fica no &eCaps Lock&r.", "", "&7Em servidor dedicado, o dono precisa liberar a porta UDP 24454."]
+	quest.2ADB63BEFC6A62AA.quest_desc: ["O &eMob Crusher&r elimina mobs na área coletando loot e &eEssence&r (XP líquido).", "O &eMob Duplicator&r usa Essence + uma &eMob Imprisonment Tool&r para clonar qualquer mob capturado!"]
+	quest.2ADB63BEFC6A62AA.quest_subtitle: "Farm e clonagem de mobs"
+	quest.2ADB63BEFC6A62AA.title: "Mob Crusher \\& Duplicator"
+	quest.2B249C362A72D173.quest_desc: ["O &eSimple Voice Chat&r está instalado: quem está perto ouve você.", "Aperte &bV&r para abrir o menu e configurar microfone e volume. Por padrão, o push-to-talk fica no &bCaps Lock&r.", "", "&7Em servidor dedicado, o dono precisa liberar a porta UDP 24454."]
+	quest.2B249C362A72D173.quest_subtitle: "Tecla V / Caps Lock"
 	quest.2B249C362A72D173.title: "Chat de voz"
-	quest.2B568231DA49478D.quest_desc: ["O &eAE2&r guarda tudo digitalmente. Para começar, ache um meteorito com a bússola: dentro dele estão as prensas do Inscriber."]
+	quest.2B568231DA49478D.quest_desc: ["O &eAE2&r guarda tudo digitalmente. Para começar, ache um meteorito com a bússola: dentro dele estão as prensas do Inscriber e cristais &eFlawless Budding Certus&r."]
+	quest.2B568231DA49478D.quest_subtitle: "Caça ao meteorito"
 	quest.2B568231DA49478D.title: "Applied Energistics 2"
+	quest.2BA0B8630F77A614.quest_desc: ["No &eJust Dire Things&r, blocos de &eGoo&r transformam blocos comuns colocados encostados neles em minérios especiais!", "Comece com &ePrimogel Goo&r + bloco de ferro para criar &eFerricore&r (alimente a Goo com açúcar/redstone quando ela ficar sem carga)."]
+	quest.2BA0B8630F77A614.quest_subtitle: "Tier 1: Ferricore"
+	quest.2BA0B8630F77A614.title: "Primogel Goo \\& Ferricore"
+	quest.2BF26EC0436319CF.quest_desc: ["A &eNature's Compass&r localiza qualquer bioma (inclusive os novos do &eTerralith&r).", "A &eExplorer's Compass&r encontra estruturas (vilas, fortalezas, masmorras dos YUNG's e muito mais)."]
+	quest.2BF26EC0436319CF.quest_subtitle: "Ache biomas e estruturas"
+	quest.2BF26EC0436319CF.title: "Bússolas de Exploração"
+	quest.2C18150A981E7034.quest_desc: ["&eGeneralized Nether Predictions&r dão quartzo, glowstone, lágrimas de ghast e muito XP!"]
+	quest.2C18150A981E7034.quest_subtitle: "Subproduto do Nether"
+	quest.2C18150A981E7034.title: "Nether Prediction"
 	quest.2C5B86ABAEBA2976.quest_desc: ["Um pack para jogar com os amigos: tecnologia, magia, exploração e automação, sem pressa.", "", "As quests são &aopcionais&r: nenhum mod está travado atrás delas. Elas servem de guia, principalmente no começo."]
+	quest.2C5B86ABAEBA2976.quest_subtitle: "Comece por aqui"
 	quest.2C5B86ABAEBA2976.title: "&bBem-vindo ao Bubie Pack!"
-	quest.2C7301DAEEFA4125.quest_desc: ["Derrote &eIgnis&r na Burning Arena (Nether) e forje o &eIgnitium Ingot&r com as cinzas."]
+	quest.2C7301DAEEFA4125.quest_desc: ["Use o &eEye of Flame&r no Nether para encontrar a &eBurning Arena&r. Derrote um Ignited Revenant para obter Burning Ashes e acenda o Altar of Fire.", "Derrote &eIgnis&r e forje o &eIgnitium Ingot&r com as cinzas!"]
+	quest.2C7301DAEEFA4125.quest_subtitle: "Burning Arena (Nether)"
 	quest.2C7301DAEEFA4125.title: "Ignis"
-	quest.2C967157F94A35F7.quest_desc: ["O &eBubie&r é um robozinho ajudante: segue você, carrega itens e, com uma tarefa e uma área, junta recursos sozinho e guarda num baú.", "No Bubie Pack ele é feito com &elingotes voltaicos&r (capítulo Voltaic Dynamics), vidro, redstone e lã preta. Clique no chão com ele para ligar; clique direito nele abre o menu.", "&eShift + clique&r com a mão vazia guarda o Bubie no inventário, com tudo o que ele carrega.", "Ele é um robô: funciona com &eredstone&r (um pó = 5 minutos de trabalho) ou uma bateria com FE no slot de combustível. Carvão não serve."]
+	quest.2C967157F94A35F7.quest_desc: ["O &eBubie&r é um robozinho ajudante: segue você, carrega itens e, com uma tarefa e uma área, junta recursos sozinho e guarda num baú.", "No Bubie Pack ele é feito com &elingotes voltaicos&r (capítulo Voltaic Dynamics), vidro, redstone e lã preta. Clique no chão com ele para ligar; clique direito nele abre o menu.", "{@pagebreak}", "&bShift + clique&r com a mão vazia guarda o Bubie no inventário, com tudo o que ele carrega.", "Ele é um robô: funciona com &eredstone&r (um pó = 5 minutos de trabalho) ou uma bateria com FE no slot de combustível. &cCarvão não serve.&r"]
+	quest.2C967157F94A35F7.quest_subtitle: "O coração do pack"
 	quest.2C967157F94A35F7.title: "Seu Bubie"
 	quest.2DE8ADEBEAADB02A.quest_desc: ["O &eApprentice Spell Book&r guarda feitiços maiores e libera glifos de nível 2."]
+	quest.2DE8ADEBEAADB02A.quest_subtitle: "Tier 2 de feitiços"
 	quest.2DE8ADEBEAADB02A.title: "Livro de aprendiz"
-	quest.2F461FA2B097AF7A.quest_desc: ["Hora de testar tudo o que você automatizou e encantou.", "Cace os grandes chefes do &eL_Ender's Cataclysm&r e domine os seis pilares do Bubie Pack (Create, Mekanism, AE2, Ars Nouveau, Voltaic e Bubie)."]
+	quest.2E48C89D1C4C2F11.quest_desc: ["O &eWind Generator&r do Mekanism gera energia de graça com o vento. Quanto mais alto (&eY elevado&r) e com céu livre, mais FE/t produz!"]
+	quest.2E48C89D1C4C2F11.quest_subtitle: "Mais alto = mais FE/t"
+	quest.2E48C89D1C4C2F11.title: "Wind Generator"
+	quest.2F1A48B91B5C0C57.quest_desc: ["Faça &e36 blocos&r do Powah Reactor (de qualquer tier) e clique no chão: ele monta sozinho um reator &e3x4x3&r!", "Queima &eUraninite&r e melhora muito se você alimentar também com carvão, redstone, água e gelo seco/gelo azul."]
+	quest.2F1A48B91B5C0C57.quest_subtitle: "Multibloco 3x4x3 automático"
+	quest.2F1A48B91B5C0C57.title: "Powah Reactor"
+	quest.2F461FA2B097AF7A.quest_desc: ["Hora de testar tudo o que você automatizou, encantou com &eApotheosis&r e alimentou com seus reatores.", "Cace os &e8 grandes chefes do L_Ender's Cataclysm&r e domine os seis pilares do Bubie Pack (Create, Mekanism, AE2, Ars Nouveau, Voltaic e Bubie)."]
+	quest.2F461FA2B097AF7A.quest_subtitle: "O teste definitivo"
 	quest.2F461FA2B097AF7A.title: "&6O Desafio Final"
+	quest.2F9AAD561E2EB48B.quest_desc: ["Encontre a Stronghold (redesenhada pelos YUNG's!), entre no &dThe End&r e derrote a &dEnder Dragon&r na ilha reformulada!"]
+	quest.2F9AAD561E2EB48B.quest_subtitle: "Chefe do End"
+	quest.2F9AAD561E2EB48B.title: "&dO Fim: Ender Dragon"
+	quest.30580CEED6017AAC.quest_desc: ["Deixe um bloco de &eTime Crystal&r absorver energia no Overworld, Nether e End para cultivar &eTime Crystals&r.", "A &eTime Wand&r acelera máquinas com FE + Time Fluid (a prima recarregável do Time in a Bottle!)."]
+	quest.30580CEED6017AAC.quest_subtitle: "Aceleração recarregável"
+	quest.30580CEED6017AAC.title: "Time Crystal \\& Time Wand"
+	quest.3059AB14B55F133D.quest_desc: ["A &eCooking Table&r do Cooking for Blockheads lê todos os baús e geladeiras encostados para cozinhar com um clique.", "&aDica de ouro:&r a &eSink&r (pia) fornece &eágua infinita&r para canos — perfeita para alimentar Thermo Generators, reatores e máquinas!"]
+	quest.3059AB14B55F133D.quest_subtitle: "Sink = água infinita"
+	quest.3059AB14B55F133D.title: "Cozinha e Água Infinita"
+	quest.308B91702AD440E9.quest_desc: ["Quer manter sempre 64 circuitos, vidro ou ligas prontos no estoque? O &eME Requester&r dispara autocrafts automaticamente sempre que um item cai abaixo do mínimo!"]
+	quest.308B91702AD440E9.quest_subtitle: "Mantém estoque automático"
+	quest.308B91702AD440E9.title: "ME Requester"
 	quest.30A419C152F7CB19.quest_desc: ["O &eMillstone&r mói itens. Um &eEncased Fan&r soprando através de água &elava&r itens; através de lava, &efunde&r; através de fogo de alma, &eassombra&r."]
+	quest.30A419C152F7CB19.quest_subtitle: "Lavagem e assombração"
 	quest.30A419C152F7CB19.title: "Moer e lavar"
+	quest.3108D94478E7BE1F.quest_desc: ["Coloque &eLaser Nodes&r encostados nas máquinas e ligue-os com a &eLaser Wrench&r (até 8 blocos sem fios no meio!).", "Um único lado do bloco pode receber e enviar itens, fluidos, FE e químicos ao mesmo tempo."]
+	quest.3108D94478E7BE1F.quest_subtitle: "Tudo por uma única face"
+	quest.3108D94478E7BE1F.title: "LaserIO: Nós e Chave"
+	quest.314A60F88FCE1A08.quest_desc: ["Ligue dois &eChain Conveyors&r com correntes para criar teleféricos de pacotes pela fábrica — que também carregam rotação!", "Os &ePackage Frogports&r pegam e enviam pacotes conforme o endereço configurado."]
+	quest.314A60F88FCE1A08.quest_subtitle: "Correio aéreo de fábrica"
+	quest.314A60F88FCE1A08.title: "Chain Conveyor \\& Frogport"
 	quest.318E5CD7D7963849.quest_desc: ["No Bubie Pack, o &eMinerador&r, o &eConstrutor&r, o &eEntregador&r e o &eGuarda&r só trabalham com um &echip de programa&r instalado.", "Ele sai da &eFundidora de Ligas&r da Voltaic: 2 ligas galvânicas, 1 diamante e 4 redstone."]
+	quest.318E5CD7D7963849.quest_subtitle: "Libera tarefas avançadas"
 	quest.318E5CD7D7963849.title: "Chip de programa"
-	quest.31FA9D28A1B7BF76.quest_desc: ["As sementes do Mystical Agriculture precisam de plantio no mundo: use o &eBubie Fazendeiro&r, o &eMechanical Harvester&r do Create ou o &eIndustrial Foregoing&r.", "Os &eBotany Pots&r continuam ótimos para plantações comuns, árvores e ingredientes do Farmer's Delight."]
+	quest.31BE34121ED7967D.quest_desc: ["Coloque o Data Model (tier Basic ou superior) + Prediction Matrices + energia FE na &eSimulation Chamber&r.", "Ela treina o modelo sozinha até &6Self-Aware&r (99.5% de acerto!) enquanto gera &eGeneralized Predictions&r e &eMob Predictions&r!"]
+	quest.31BE34121ED7967D.quest_subtitle: "Simula abates com FE"
+	quest.31BE34121ED7967D.title: "&aRecomendado:&r Simulation Chamber"
+	quest.31FA9D28A1B7BF76.quest_desc: ["As sementes do Mystical Agriculture precisam de plantio no mundo: use o &eBubie Fazendeiro&r, o &eMechanical Harvester&r do Create ou o &eHydroponic Bed&r do Industrial Foregoing.", "Os &eBotany Pots&r continuam ótimos para plantações comuns, árvores e ingredientes do Farmer's Delight."]
+	quest.31FA9D28A1B7BF76.quest_subtitle: "Bubie, Create ou IF"
 	quest.31FA9D28A1B7BF76.title: "Fazenda automática"
-	quest.3457838A848F2CC7.quest_desc: ["No &ePattern Encoding Terminal&r você grava receitas em &eBlank Patterns&r. Use o EMI para preencher a receita com um clique."]
+	quest.3457838A848F2CC7.quest_desc: ["No &ePattern Encoding Terminal&r você grava receitas em &eBlank Patterns&r. Use o EMI para preencher a receita com um clique (e o &ePolymorphic Energistics&r resolve receitas conflitantes!)."]
+	quest.3457838A848F2CC7.quest_subtitle: "Gravação de receitas"
 	quest.3457838A848F2CC7.title: "Padrões"
-	quest.34892D6C1C6DAFE3.quest_desc: ["As &esource gems&r saem de ametista na &eImbuement Chamber&r."]
+	quest.34892D6C1C6DAFE3.quest_desc: ["As &esource gems&r saem de ametista ou lápis-lazúli na &eImbuement Chamber&r (funciona até sem Source por perto, só demora um pouco mais!)."]
+	quest.34892D6C1C6DAFE3.quest_subtitle: "Recurso mágico base"
 	quest.34892D6C1C6DAFE3.title: "Source gems"
-	quest.354B18086A2D7B82.quest_desc: ["As gavetas do &eFunctional Storage&r guardam muitas unidades de um item só. Ótimas para minérios e blocos."]
+	quest.35415F8DCCAAC9E8.quest_desc: ["O Bubie Pack tem várias opções de logística — escolha a ferramenta certa para cada problema:", "", "&ePipez / Cabos Voltaic:&r simples, baratos e sem lag para conectar máquinas.", "&eLaserIO:&r move itens, fluidos, energia e químicos pela &emesma face&r de um bloco com filtros precisos.", "&eModular Routers:&r transfere itens sem fio a curta/média distância, aspira drops e automatiza blocos no mundo.", "&eIntegrated Dynamics:&r transferência ultrarrápida (até 2 bilhões/tick!) e lógica avançada.", "&eDimStorage \\& Compact Machines:&r baús/tanques interdimensionais e salas de máquinas sem lag visual."]
+	quest.35415F8DCCAAC9E8.quest_subtitle: "Guia comparativo"
+	quest.35415F8DCCAAC9E8.title: "&3Qual cabo usar?"
+	quest.354B18086A2D7B82.quest_desc: ["As gavetas do &eFunctional Storage&r guardam milhares de unidades de um item só. Ótimas para minérios, pedra e itens de farm."]
+	quest.354B18086A2D7B82.quest_subtitle: "Functional Storage"
 	quest.354B18086A2D7B82.title: "Gavetas"
-	quest.36057E15D36413C6.quest_desc: ["A célula de &e4k&r guarda 4 vezes mais que a de 1k. Os tipos diferentes de item também ocupam espaço."]
+	quest.35F77F4EF8B5A36F.quest_desc: ["Troque com a &eBee Queen&r para conseguir &eRoyal Jelly&r (poção incrível de regeneração + absorção!) e forje a &eStinger Spear&r ou o &eHoney Crystal Shield&r!"]
+	quest.35F77F4EF8B5A36F.quest_subtitle: "Presentes da Bee Queen"
+	quest.35F77F4EF8B5A36F.title: "Geleia Real \\& Equipamentos"
+	quest.36057E15D36413C6.quest_desc: ["A célula de &e4k&r guarda 4 vezes mais que a de 1k. Os 63 tipos diferentes de item por célula também ocupam bytes — use gavetas para itens em massa!"]
+	quest.36057E15D36413C6.quest_subtitle: "Escala de células"
 	quest.36057E15D36413C6.title: "Mais espaço"
-	quest.382C587A7165A102.quest_desc: ["A mochila do &eSophisticated Backpacks&r guarda bastante coisa e aceita upgrades (coletar itens, autoalimentação, filtros...)."]
+	quest.367B5B991BD9E50A.quest_desc: ["Desça até uma &3Ancient City&r (use a Explorer's Compass!) e enfrente o &3Warden&r — o mob mais forte do Minecraft vanilla!"]
+	quest.367B5B991BD9E50A.quest_subtitle: "Terror do Deep Dark"
+	quest.367B5B991BD9E50A.title: "&3O Warden"
+	quest.36DB0952D5CB588E.quest_desc: ["O &eModular Router&r executa até 9 módulos em sequência: &ePuller&r puxa, &eSender&r envia à distância (até entre dimensões no Mk3!), &eVacuum&r aspira itens do chão.", "Excelente para bases limpas sem nenhum cabo aparente!"]
+	quest.36DB0952D5CB588E.quest_subtitle: "Logística sem fio limpa"
+	quest.36DB0952D5CB588E.title: "Modular Routers"
+	quest.378D8F0B05989115.quest_desc: ["Monte trilhos (&eTrain Tracks&r) e estações (&eTrain Station&r) para transportar itens, fluidos e amigos entre bases distantes — trens funcionam até em chunks descarregados!"]
+	quest.378D8F0B05989115.quest_subtitle: "Transporte de longa distância"
+	quest.378D8F0B05989115.title: "Trens do Create"
+	quest.37BA493F6A50F977.quest_desc: ["A armadura definitiva do Mekanism: absorve dano com FE e aceita dezenas de módulos (visão noturna, voo, teleporte, alimentação).", "&cLembrete:&r como o Flux não carrega a MekaSuit neste pack, carregue baterias de reserva ou o &eAcumulador de Bolso&r!"]
+	quest.37BA493F6A50F977.quest_subtitle: "Armadura modular endgame"
+	quest.37BA493F6A50F977.title: "MekaSuit"
+	quest.37F128CE46E584CF.quest_desc: ["Suba na escada do Powah no Energizing Orb: &eBlaze Rods&r viram &eBlazing Crystal&r; &eDiamantes&r viram &eNiotic Crystal&r.", "&aDica:&r um &eBlazing Crystal Block&r embaixo do Thermo Generator gera muito mais calor que lava!"]
+	quest.37F128CE46E584CF.quest_subtitle: "Tiers: Blazing \\& Niotic"
+	quest.37F128CE46E584CF.title: "Blazing \\& Niotic"
+	quest.382C587A7165A102.quest_desc: ["A mochila do &eSophisticated Backpacks&r guarda bastante coisa e aceita upgrades (coletar itens, autoalimentação, ímã, filtros...).", "Pode ser equipada no slot de costas (Curios) e aberta com atalho!"]
+	quest.382C587A7165A102.quest_subtitle: "Armazenamento portátil"
 	quest.382C587A7165A102.title: "Mochila"
-	quest.3A31F520128A4250.quest_desc: ["O mínimo: &eME Drive&r + &eTerminal&r + &eEnergy Acceptor&r ligados por cabos, e uma célula de 1k no drive.", "Sem Controller, a rede aceita até 8 dispositivos: mais que suficiente para começar."]
+	quest.398BC9D80E302E37.quest_desc: ["A &eReaction Chamber&r do AdvancedAE fabrica &eFluix&r, &eCertus&r e &eQuantum Alloy&r em lote com energia — muito mais limpo que jogar itens numa poça d'água!"]
+	quest.398BC9D80E302E37.quest_subtitle: "Adeus poças de água"
+	quest.398BC9D80E302E37.title: "AdvancedAE: Reaction Chamber"
+	quest.3A31F520128A4250.quest_desc: ["O mínimo: &eME Drive&r + &eTerminal&r + &eEnergy Acceptor&r ligados por cabos, e uma célula de 1k no drive.", "Sem Controller, a rede aceita até &e8 dispositivos (canais)&r: mais que suficiente para começar."]
+	quest.3A31F520128A4250.quest_subtitle: "Armazenamento digital"
 	quest.3A31F520128A4250.title: "&aSua primeira rede ME"
-	quest.3A9B55D7CB53D3D6.quest_desc: ["Faz &eLingote Voltaico&r e &eLiga Galvânica&r direto dos lingotes ou dos pós, rendendo mais que à mão."]
+	quest.3A9B55D7CB53D3D6.quest_desc: ["Faz &eLingote Voltaico&r e &eLiga Galvânica&r direto dos lingotes ou dos pós, rendendo mais que à mão. Também fabrica os chips do &eBubie&r!"]
+	quest.3A9B55D7CB53D3D6.quest_subtitle: "Ligas e chips do Bubie"
 	quest.3A9B55D7CB53D3D6.title: "Fundidora de Ligas"
 	quest.3AEF3FB0E9F18305.quest_desc: ["Misture cobre e zinco num &eBasin&r com um &eMechanical Mixer&r em cima e um &eBlaze Burner&r embaixo.", "O Blaze Burner vazio é carregado clicando num blaze com ele."]
+	quest.3AEF3FB0E9F18305.quest_subtitle: "Era do Latão"
 	quest.3AEF3FB0E9F18305.title: "Latão"
-	quest.3BC06D93E6105408.quest_desc: ["Passe o mouse em qualquer item e aperte &eR&r para ver como fazer e &eU&r para ver onde é usado.", "", "Clique com o botão direito numa receita e escolha &eárvore de receitas&r (recipe tree) para ver tudo que falta até a matéria-prima.", "Itens favoritos ficam fixados na lateral: arraste um item para a coluna da esquerda."]
+	quest.3B06DF23195FB190.quest_desc: ["Localize uma &eFortaleza do Nether&r e derrote &e15 Wither Skeletons&r em busca das cabeças para o Wither."]
+	quest.3B06DF23195FB190.quest_subtitle: "Estrutura + 15 Wither Skeletons"
+	quest.3B06DF23195FB190.title: "Fortaleza do Nether"
+	quest.3B36B541B9CA06CA.quest_desc: ["Na aba &eRoupas&r do editor do Bubie você encontra visuais 3D completos (Papai Noel, Elfo, Empregada) e a opção de usar o chapéu da profissão por cima!"]
+	quest.3B36B541B9CA06CA.quest_subtitle: "Papai Noel, Elfo e Empregada"
+	quest.3B36B541B9CA06CA.title: "Roupas 3D (Outfits)"
+	quest.3BC06D93E6105408.quest_desc: ["Passe o mouse em qualquer item e aperte &bR&r para ver como fazer e &bU&r para ver onde é usado.", "", "Clique com o botão direito numa receita e escolha &eárvore de receitas&r (recipe tree) para ver tudo que falta até a matéria-prima.", "Itens favoritos ficam fixados na lateral: arraste um item para a coluna da esquerda."]
+	quest.3BC06D93E6105408.quest_subtitle: "Atalhos R e U"
 	quest.3BC06D93E6105408.title: "Ver receitas: EMI"
-	quest.3C3C2AD614C7C1B0.quest_desc: ["O &eStarbuncle&r carrega itens entre baús; o &eWixie&r faz crafting e poções para você. Use os amuletos (charms) para invocá-los."]
+	quest.3BF0FA032A76597D.quest_desc: ["O reator transforma Urânio gasto em &eCianita&r.", "O &eReprocessador de Cianita&r converte &e2 Cianita + 1.000 mB de Água + 20.000 FE&r em &e1 Barra de Blutônio&r — que volta para o reator como combustível!"]
+	quest.3BF0FA032A76597D.quest_subtitle: "Reciclagem de combustível"
+	quest.3BF0FA032A76597D.title: "Reprocessador de Cianita"
+	quest.3BFB2F1431DB69D9.quest_desc: ["&eHellshelves&r (Nether) elevam &aEterna&r e &cQuanta&r; &eSeashelves&r (Oceano) elevam &aEterna&r e &dArcana&r.", "Passe-as pela mesa de encantamento (Infusion) para evoluí-las para &eInfused&r e destravar Eterna até 60+!"]
+	quest.3BFB2F1431DB69D9.quest_subtitle: "Quebrando o teto vanilla"
+	quest.3BFB2F1431DB69D9.title: "Hellshelf \\& Seashelf"
+	quest.3C3C2AD614C7C1B0.quest_desc: ["O &eStarbuncle&r carrega itens entre baús; o &eWixie&r faz crafting e poções; o &eDrygmy&r gera loot de mobs pacíficos/hostis sem matá-los; o &eWhirlisprig&r duplica plantas!"]
+	quest.3C3C2AD614C7C1B0.quest_subtitle: "Automação mágica viva"
 	quest.3C3C2AD614C7C1B0.title: "Ajudantes"
-	quest.3D12F03AC008E724.quest_desc: ["Clique direito gira a máquina; com Shift, pega o bloco com o conteúdo dentro."]
+	quest.3D12F03AC008E724.quest_desc: ["Clique direito gira a máquina; com &bShift&r, pega o bloco com o conteúdo dentro."]
+	quest.3D12F03AC008E724.quest_subtitle: "Gira e recolhe máquinas"
 	quest.3D12F03AC008E724.title: "Chave Voltaica"
 	quest.3D8AC49B4698398D.quest_desc: ["Padrões de &eprocessamento&r servem para máquinas: o Pattern Provider manda os ingredientes para a máquina encostada nele", "e o resultado volta para a rede por uma &eInterface&r ou pelo próprio Provider."]
+	quest.3D8AC49B4698398D.quest_subtitle: "Receitas em máquinas"
 	quest.3D8AC49B4698398D.title: "Autocrafting com máquinas"
-	quest.3E1358836CD07D20.quest_desc: ["Shift + clique com o Configurator muda os lados de entrada e saída das máquinas."]
+	quest.3DCF0E3EA193B4C8.quest_desc: ["Guarde várias ferramentas num único cinto (slot Curios) e troque entre elas num menu radial (tecla &bR&r configurável).", "Combine com &eBelt Pouches&r na bigorna para aumentar os espaços."]
+	quest.3DCF0E3EA193B4C8.quest_subtitle: "Menu radial de ferramentas"
+	quest.3DCF0E3EA193B4C8.title: "Tool Belt"
+	quest.3E1358836CD07D20.quest_desc: ["&bShift + clique&r com o Configurator muda os lados de entrada/saída de cabos e tubos. Com &bShift + scroll&r, alterne entre itens, fluidos, energia, químicos e rotação."]
+	quest.3E1358836CD07D20.quest_subtitle: "Chave universal Mekanism"
 	quest.3E1358836CD07D20.title: "Configurator"
-	quest.3F9731AAA5BA5B34.quest_desc: ["Quase toda a tecnologia do pack usa &eFE&r (energia). Recomendação para o começo:", "", "&a1.&r &eFurnator (Starter)&r do Powah: queima carvão ou qualquer combustível. É o mais barato.", "&a2.&r &eRoda d'água + Alternator&r (Create): energia infinita, sem combustível.", "&a3.&r &ePainéis solares&r: complemento de dia.", "&a4.&r &eThermo Generator&r do Powah: o melhor do começo ao meio do jogo.", "", "Guarde a energia numa &ebateria&r e leve até as máquinas com &ecabos&r."]
+	quest.3E2DE4A19B241F2F.quest_desc: ["A &eAdvanced Beehive&r guarda até 3 abelhas (ou &e5 abelhas&r se você colocar uma &eExpansion Box&r em cima!) e aceita 4 upgrades.", "Coloque o bloco de alimentação (veja no EMI) em frente à entrada da colmeia!"]
+	quest.3E2DE4A19B241F2F.quest_subtitle: "Casa de 5 abelhas"
+	quest.3E2DE4A19B241F2F.title: "&aRecomendado:&r Colmeia Avançada \\& Expansão"
+	quest.3F9731AAA5BA5B34.quest_desc: ["Quase toda a tecnologia do pack usa &eFE&r (energia). Recomendação para o começo:", "", "&a1.&r &eFurnator (Starter)&r do Powah: queima carvão ou qualquer combustível. É o mais barato.", "&a2.&r &eRoda d'água + Alternator&r (Create) ou &eWind Generator&r (Mekanism): energia infinita, sem combustível.", "&a3.&r &eThermo Generator&r do Powah: o melhor do começo ao meio do jogo.", "&a4.&r &ePowah Reactor&r e &eJust Reactors&r: energia massiva para o mid/late game.", "", "Guarde a energia numa &ebateria&r e leve até as máquinas com &ecabos&r."]
+	quest.3F9731AAA5BA5B34.quest_subtitle: "Guia de geração de FE"
 	quest.3F9731AAA5BA5B34.title: "Energia: por onde começar?"
+	quest.3FA4977BC7641D04.quest_desc: ["O &eInfinity Booster Card&r no Wireless Access Point dá alcance infinito na dimensão; o &eDimension Card&r libera acesso à sua rede ME de &equalquer dimensão&r!"]
+	quest.3FA4977BC7641D04.quest_subtitle: "AE2 sem limite de distância"
+	quest.3FA4977BC7641D04.title: "Alcance Infinito \\& Dimensões"
 	quest.41D2702567D17922.quest_desc: ["Quatro slots de chip: &eVelocidade&r, &eArmazenamento&r (+9 espaços), &eAlcance&r (áreas maiores), &eÍmã&r, &eFundição&r (minério sai em barra) e &eEficiência&r.", "No pack, os chips saem da &eFundidora de Ligas&r da Voltaic: 2 ligas galvânicas, 4 redstone e a peça do chip (açúcar, bússola, funil...). Veja no EMI.", "Clique no Bubie com o chip para instalar."]
+	quest.41D2702567D17922.quest_subtitle: "Até 4 chips por Bubie"
 	quest.41D2702567D17922.title: "Chips de melhoria"
-	quest.4259D7492D3DD4F4.quest_desc: ["O &eEnergy Pipe&r do Pipez é barato e transporta bastante. Use a chave (Pipe Wrench) para escolher os lados que puxam ou empurram.", "O &eUniversal Cable&r do Mekanism é a alternativa."]
+	quest.4259D7492D3DD4F4.quest_desc: ["O &eEnergy Pipe&r do Pipez é barato e transporta bastante. Use a chave (Pipe Wrench) para escolher os lados que puxam ou empurram.", "O &eUniversal Cable&r do Mekanism e o &eCabo Voltaico&r são ótimas alternativas."]
+	quest.4259D7492D3DD4F4.quest_subtitle: "Distribuição de FE"
 	quest.4259D7492D3DD4F4.title: "Cabos"
-	quest.42B57BBC3E09CC08.quest_desc: ["Junta todas as gavetas encostadas: você coloca e tira itens de todas pelo controlador."]
+	quest.42B57BBC3E09CC08.quest_desc: ["Junta todas as gavetas vinculadas (use a &eLinking Tool&r): você coloca e tira itens de todas pelo controlador.", "Depois, basta encostar um &eStorage Bus&r do AE2 nele para ver tudo na rede digital!"]
+	quest.42B57BBC3E09CC08.quest_subtitle: "Central das gavetas"
 	quest.42B57BBC3E09CC08.title: "Storage Controller"
-	quest.430D5635C7C17AD5.quest_desc: ["&eDobra os minérios&r: cada minério vira 2 pós, que você funde em 2 lingotes.", "Coloque-a entre a mineração e a fornalha."]
+	quest.42E8E3332A7B106F.quest_desc: ["Combine o &eSensor de Redstone da Bateria&r com a &ePorta de Redstone do Reator&r para desligar o reator automaticamente quando a bateria passar de 80% e religar abaixo de 20% — zero desperdício de Urânio!"]
+	quest.42E8E3332A7B106F.quest_subtitle: "Liga/desliga automático"
+	quest.42E8E3332A7B106F.title: "Automação por Redstone"
+	quest.430D5635C7C17AD5.quest_desc: ["&eDobra os minérios&r (ou 3 minérios brutos → 4 pós) e também enriquece carvão/redstone/diamante para o Infuser render 8x mais!", "Coloque-a entre a mineração e a fornalha."]
+	quest.430D5635C7C17AD5.quest_subtitle: "2x minérios + enriquecimento"
 	quest.430D5635C7C17AD5.title: "&aRecomendado:&r Enrichment Chamber"
+	quest.436F791B813652B2.quest_desc: ["O &eSimulator Upgrade&r é obrigatório em servidor: as abelhas &enão saem da colmeia&r (zero lag e nunca se perdem!) — basta colocar uma &eFeeding Slab&r com o item/bloco de alimentação na frente!", "Combine com &eProductivity&r e &eSpeed Upgrades&r para multiplicação absurda de favos."]
+	quest.436F791B813652B2.quest_subtitle: "Zero lag + mais favos"
+	quest.436F791B813652B2.title: "Upgrades: Simulator \\& Produtividade"
+	quest.43A26711F0E78905.quest_desc: ["O &eApothic Enchanting&r muda completamente a mesa de encantamento com 3 atributos:", "", "&aEterna&r: aumenta o nível máximo de encantamento (estantes normais chegam a 30; estantes especiais passam de 100!).", "&cQuanta&r: aleatoriedade (pode dar encantamentos muito maiores ou menores — controle com Rectification!).", "&dArcana&r: aumenta a raridade e a quantidade de encantamentos simultâneos.", "{@pagebreak}", "Alguns itens e estantes avançadas precisam de &eInfusion Enchanting&r: coloque a estante comum na mesa de encantamento com os valores exatos de Eterna/Quanta/Arcana pedidos no EMI!"]
+	quest.43A26711F0E78905.quest_subtitle: "Como funciona a mesa nova"
+	quest.43A26711F0E78905.title: "Encantamento: Eterna, Quanta e Arcana"
+	quest.44C1C4C512D3FDAD.quest_desc: ["O &eStorage Lectern&r com Bookwyrms vira um sistema de armazenamento mágico pesquisável ligado aos seus baús — ótimo no começo antes do AE2!", "E o &eDrygmy Charm&r coleta drops até de chefes engaiolados em Containment Jars!"]
+	quest.44C1C4C512D3FDAD.quest_subtitle: "Estoque mágico e farm pacífica"
+	quest.44C1C4C512D3FDAD.title: "Storage Lectern \\& Drygmy"
 	quest.4596AD77CEC3CDE8.quest_desc: ["Crie um time com &a/ftbteams party create <nome>&r e convide os amigos.", "O time compartilha o progresso das quests e as áreas protegidas."]
+	quest.4596AD77CEC3CDE8.quest_subtitle: "Progresso compartilhado"
 	quest.4596AD77CEC3CDE8.title: "Jogando em time"
+	quest.45B5ADBA07D8289A.quest_desc: ["O pack traz &eXaero's Minimap&r e &eWorld Map&r (&bM&r abre o mapa, &bB&r cria waypoints).", "Em &eOpções → Controles&r, o &eControlling&r permite pesquisar atalhos por nome ou tecla para resolver conflitos rápido.", "Para não lotar o inventário com manuais de mods, combine todos eles num &eAkashic Tome&r!"]
+	quest.45B5ADBA07D8289A.quest_subtitle: "Xaero, Controlling e Tomo"
+	quest.45B5ADBA07D8289A.title: "Mapa, Atalhos e Guias"
+	quest.45EEF6CA9F3C6FF3.quest_desc: ["Esconda fábricas inteiras dentro de um único bloco! Use o &ePersonal Shrinking Device&r para entrar na sala interna da &eCompact Machine&r e passe itens/energia pelos túneis nas paredes."]
+	quest.45EEF6CA9F3C6FF3.quest_subtitle: "Fábrica inteira em 1 bloco"
+	quest.45EEF6CA9F3C6FF3.title: "Compact Machines"
 	quest.46D4CA3717AE041D.quest_desc: ["Guarda fluido e não perde nada ao ser quebrado; o ícone mostra o quanto está cheio."]
+	quest.46D4CA3717AE041D.quest_subtitle: "Tanque portátil"
 	quest.46D4CA3717AE041D.title: "Tanque de Fluidos"
 	quest.478ED541DEA63974.quest_desc: ["A &eEnergy Cell (Starter)&r guarda a energia que sobra. Ponha entre o gerador e as máquinas."]
+	quest.478ED541DEA63974.quest_subtitle: "Reserva de energia"
 	quest.478ED541DEA63974.title: "&aRecomendado:&r Bateria"
-	quest.47A2F1A8F3F82B77.quest_desc: ["&e/sethome&r e &e/home&r: uma casa por jogador.", "&e/spawn&r: volta para o spawn.", "&e/back&r: volta para onde você morreu ou de onde teleportou.", "&e/rtp&r: teleporte aleatório (recarga de 10 minutos).", "&e/tpa <jogador>&r: pede para teleportar até um amigo."]
+	quest.47A2F1A8F3F82B77.quest_desc: ["&a/sethome&r e &a/home&r: uma casa por jogador.", "&a/spawn&r: volta para o spawn.", "&a/back&r: volta para onde você morreu ou de onde teleportou.", "&a/rtp&r: teleporte aleatório (recarga de 10 minutos).", "&a/tpa <jogador>&r: pede para teleportar até um amigo."]
+	quest.47A2F1A8F3F82B77.quest_subtitle: "/home, /rtp, /back"
 	quest.47A2F1A8F3F82B77.title: "Comandos úteis"
+	quest.47E9190AC97BE65C.quest_desc: ["Para energia limpa e simples, o &eJust Reactors&r é o caminho principal do pack.", "Mas a &eFission Reactor&r do Mekanism produz &ePolônio&r e &ePlutônio&r, que alimentam o &eSPS&r para gerar &eAntimatéria&r e liberar a MekaSuit e o QIO!", "&cAtenção:&r nunca deixe o reator de fissão do Mekanism ficar sem água ou ele derrete e libera radiação!"]
+	quest.47E9190AC97BE65C.quest_subtitle: "Polônio e Antimatéria"
+	quest.47E9190AC97BE65C.title: "Fissão \\& SPS (Antimatéria)"
 	quest.48ABCD25B85E97C6.quest_desc: ["Derrete qualquer receita de fornalha com energia, &eduas vezes mais rápido&r. Aceita melhorias."]
+	quest.48ABCD25B85E97C6.quest_subtitle: "2x mais rápida"
 	quest.48ABCD25B85E97C6.title: "Fornalha Elétrica"
+	quest.4925D0B7C1D5EF05.quest_desc: ["Use a &eBreeding Chamber&r para cruzar espécies, a &eIncubator&r para chocar ovos/crescer filhotes rápido e o &eGene Indexer&r para combinar genes de &aVery High Productivity&r, &aMetaturnal&r e &aAny Weather&r!"]
+	quest.4925D0B7C1D5EF05.quest_subtitle: "Abelhas 24/7 superprodutivas"
+	quest.4925D0B7C1D5EF05.title: "Incubadora \\& Genética"
 	quest.499E4FB045BF927D.quest_desc: ["A &eChemical Injection Chamber&r com cloreto de hidrogênio tira &e4 lingotes&r por minério.", "O cloreto de hidrogênio vem do &eChemical Infuser&r (hidrogênio + cloro). O cloro sai da salmoura no Electrolytic Separator."]
+	quest.499E4FB045BF927D.quest_subtitle: "Processamento 4x"
 	quest.499E4FB045BF927D.title: "4x: Chemical Injection"
-	quest.4AFCAF9DC6196B4B.quest_desc: ["Guarda &e8.000.000 FE&r e passa 10.000 FE/t."]
+	quest.4A1C036E4F83AD81.quest_desc: ["&eArs Creo&r: coloque um Starbuncle na &eStarbuncle Wheel&r para gerar rotação contínua do Create!", "&eArs Énergistique&r: ligue o &eME Source Acceptor&r para guardar e distribuir Source pela sua rede AE2!"]
+	quest.4A1C036E4F83AD81.quest_subtitle: "Ars + Create + AE2"
+	quest.4A1C036E4F83AD81.title: "Pontes: Ars Creo \\& Ars Énergistique"
+	quest.4A5C990CC19C1708.quest_desc: ["O topo das Goos: &eShadowpulse Goo&r cria &eEclipse Alloy&r (de Netherite) — o tier mais forte do mod, com voo criativo na armadura e mineração em área!"]
+	quest.4A5C990CC19C1708.quest_subtitle: "Tier 4: Eclipse Alloy"
+	quest.4A5C990CC19C1708.title: "Shadowpulse Goo \\& Eclipse Alloy"
+	quest.4AFCAF9DC6196B4B.quest_desc: ["Guarda &e8.000.000 FE&r e passa &e10.000 FE/t&r."]
+	quest.4AFCAF9DC6196B4B.quest_subtitle: "8M FE / 10k FE/t"
 	quest.4AFCAF9DC6196B4B.title: "Acumulador Avançado"
-	quest.4B7B69D8021B7C8E.quest_desc: ["Com um &eWireless Access Point&r ligado à rede, o &eWireless Terminal&r acessa tudo de longe. Carregue-o no Charger."]
+	quest.4B7B69D8021B7C8E.quest_desc: ["Com um &eWireless Access Point&r ligado à rede, o &eWireless Terminal&r acessa tudo de longe. Carregue-o no Charger.", "Dá para combinar vários terminais num único &eWireless Universal Terminal&r!"]
+	quest.4B7B69D8021B7C8E.quest_subtitle: "Acesso remoto à rede"
 	quest.4B7B69D8021B7C8E.title: "Terminal sem fio"
 	quest.4BAB93ADF16059DB.quest_desc: ["Ative toda waystone que encontrar nas vilas. Depois dá para viajar entre elas.", "Fazer a sua própria waystone na base é uma das melhores coisas do começo."]
+	quest.4BAB93ADF16059DB.quest_subtitle: "Viagem rápida"
 	quest.4BAB93ADF16059DB.title: "Waystones"
 	quest.4C1841346F9E484A.quest_desc: ["O topo do processamento: &eChemical Dissolution Chamber&r (ácido sulfúrico) → &eChemical Washer&r → &eChemical Crystallizer&r.", "Resultado: &e5 lingotes&r por minério."]
+	quest.4C1841346F9E484A.quest_subtitle: "Processamento 5x"
 	quest.4C1841346F9E484A.title: "5x: Dissolution"
-	quest.4D95D207050A26CE.quest_desc: ["Com o &eController&r, a rede deixa de ter o limite de 8 dispositivos: cada lado dele leva 32 canais.", "Ele não pode encostar em outro Controller fora do mesmo bloco multibloco."]
+	quest.4C2CBBBF01FA6D34.quest_desc: ["Alimente o &eLoot Fabricator&r com as &eMob Predictions&r e escolha exatamente qual drop do mob você quer fabricar — até &eNether Stars&r de modelos do Wither!"]
+	quest.4C2CBBBF01FA6D34.quest_subtitle: "Escolha o drop exato"
+	quest.4C2CBBBF01FA6D34.title: "Loot Fabricator"
+	quest.4CCC5C8ECC576F8F.quest_desc: ["Um laser de mineração a FE que aceita upgrades na &eModification Table&r: 3x3, Fortune III, Silk Touch, Ímã, Void de pedra e até tochas automáticas!"]
+	quest.4CCC5C8ECC576F8F.quest_subtitle: "Laser de mineração 3x3"
+	quest.4CCC5C8ECC576F8F.title: "Mining Gadgets"
+	quest.4D0AA5B0FCBBAB88.quest_desc: ["As &eMEGA Cells&r levam o armazenamento até milhões de bytes (1M, 4M, 16M+).", "A &eBulk Item Cell&r guarda uma quantidade &epraticamente infinita&r de um único tipo de item — como uma gaveta dentro do ME Drive!"]
+	quest.4D0AA5B0FCBBAB88.quest_subtitle: "Milhões de bytes e célula infinita"
+	quest.4D0AA5B0FCBBAB88.title: "MEGA Cells \\& Bulk Cell"
+	quest.4D75F3603B3F4EEB.quest_desc: ["Colha &eMenril&r (árvores azuladas), esmague no &eSqueezer&r (pulando em cima!) e seque na &eDrying Basin&r para fazer &eLogic Cables&r.", "A base de um sistema de automação ultrarrápido e totalmente programável."]
+	quest.4D75F3603B3F4EEB.quest_subtitle: "Menril e cabos lógicos"
+	quest.4D75F3603B3F4EEB.title: "Integrated Dynamics"
+	quest.4D95D207050A26CE.quest_desc: ["Com o &eController&r, a rede deixa de ter o limite de 8 dispositivos: cada lado dele leva &e32 canais&r.", "Ele não pode encostar em outro Controller fora do mesmo bloco multibloco (máximo 7x7x7, nunca mais de 3 vizinhos por bloco)."]
+	quest.4D95D207050A26CE.quest_subtitle: "32 canais por face"
 	quest.4D95D207050A26CE.title: "ME Controller"
 	quest.4DB519F8B6D31F5A.quest_desc: ["O cubo de energia do &eMekanism&r guarda mais e pode carregar itens. Precisa de aço (veja o capítulo do Mekanism)."]
+	quest.4DB519F8B6D31F5A.quest_subtitle: "Bateria e carregador Mekanism"
 	quest.4DB519F8B6D31F5A.title: "Energy Cube"
-	quest.4F133CC357D5E9F2.quest_desc: ["Com aço energizado dá para fazer a &eEnergy Cell (Basic)&r, que guarda bem mais."]
+	quest.4E9DE60DFD55A99D.quest_desc: ["Junte na bigorna com um item encantado para extrair encantamentos para livros:", "&eTome of Scrapping&r: tira metade dos encantamentos e destrói o item.", "&eTome of Extraction&r (infundido na mesa!): extrai &etodos&r os encantamentos e &amantém o item intacto&r!"]
+	quest.4E9DE60DFD55A99D.quest_subtitle: "Extraia encantamentos"
+	quest.4E9DE60DFD55A99D.title: "Tomos de Desencantamento"
+	quest.4F133CC357D5E9F2.quest_desc: ["Com aço energizado e capacitores melhores você desbloqueia a &eEnergy Cell (Basic)&r e níveis acima."]
+	quest.4F133CC357D5E9F2.quest_subtitle: "Mais capacidade"
 	quest.4F133CC357D5E9F2.title: "Bateria maior"
-	quest.50566971057157E8.quest_desc: ["Energia de graça com &elado quente e lado frio&r: lava, fogo ou magma de um lado; gelo, neve ou água do outro. Até 100 FE/t.", "Os blocos se desgastam devagar (a lava esfria, o gelo derrete): troque de vez em quando."]
+	quest.4F495AEF6F4E3D39.quest_desc: ["O &eFactory Gauge&r monitora o estoque da rede e dispara receitas automáticas em máquinas ou crafters quando algum item cai abaixo do limite — autocrafting 100% Create!"]
+	quest.4F495AEF6F4E3D39.quest_subtitle: "Autocrafting nativo do Create"
+	quest.4F495AEF6F4E3D39.title: "Factory Gauge"
+	quest.5041FBAEC9BED429.quest_desc: ["Guarda o tempo que você passa jogando enquanto estiver no inventário.", "Clique direito numa máquina, fornalha ou plantação para acelerá-la até &e256x&r gastando o tempo acumulado!"]
+	quest.5041FBAEC9BED429.quest_subtitle: "Acelere máquinas em até 256x"
+	quest.5041FBAEC9BED429.title: "Time in a Bottle"
+	quest.50566971057157E8.quest_desc: ["Energia de graça com &elado quente e lado frio&r: lava, fogo ou magma de um lado; gelo, neve ou água do outro. Até &e100 FE/t&r.", "Os blocos se desgastam devagar (a lava esfria, o gelo derrete): troque de vez em quando."]
+	quest.50566971057157E8.quest_subtitle: "Até 100 FE/t passivo"
 	quest.50566971057157E8.title: "Gerador Termoelétrico"
-	quest.50FFADA15252DD2E.quest_desc: ["Coloque-o em cima de uma fonte de calor (lava, magma) e alimente com água.", "Rende bem mais que o Furnator e não gasta combustível: é o melhor gerador do começo ao meio do jogo."]
+	quest.50FA51066DB2C0BA.quest_desc: ["O &eApotheosis&r transforma o combate, o loot e os encantamentos do Minecraft!", "Aperte &bCtrl + T&r para abrir a tela de &eWorld Tiers&r: &7Haven&r → &aFrontier&r → &9Ascent&r → &5Summit&r → &6Pinnacle&r.", "{@pagebreak}", "Subir o World Tier torna os mobs mais fortes, mas libera equipamentos de raridade maior (Épico/Mítico), gemas melhores e limites mais altos na mesa de encantamento!", "Chefes invasores aparecem de tempos em tempos com um aviso no chat e um raio de luz — derrote-os para saquear equipamentos com afixos e gemas."]
+	quest.50FA51066DB2C0BA.quest_subtitle: "Aperte Ctrl+T para World Tiers"
+	quest.50FA51066DB2C0BA.title: "&5World Tiers \\& Invasores"
+	quest.50FFADA15252DD2E.quest_desc: ["Coloque-o em cima de uma fonte de calor (lava, magma ou &eBlazing Crystal Block&r para máximo rendimento!) e alimente com água.", "&aDica:&r ligue uma &eSink&r (Cooking for Blockheads) com um Fluid Pipe para água infinita. Não gasta combustível e rende muito!"]
+	quest.50FFADA15252DD2E.quest_subtitle: "Calor + água = FE infinito"
 	quest.50FFADA15252DD2E.title: "Thermo Generator"
-	quest.51675D313F1C29C2.quest_desc: ["A casa do Bubie: guarda 27 pilhas e &erecarrega&r o Bubie com &eFE de qualquer cabo&r (Powah, Mekanism, Flux Networks, Voltaic) ou com carvão.", "Marque com &eShift + clique&r da Prancheta. Com casa, ele volta sozinho para carregar e descansa à noite: ligue a estação na energia e ele nunca para.", "Receita do pack: lingotes voltaicos e um &eAcumulador Básico&r da Voltaic. Um &eAcumulador de Bolso&r (ou tablet do Mekanism) no slot de combustível do Bubie também o recarrega, sem se gastar.", "Para ele trabalhar com você longe, carregue o chunk pelo FTB Chunks."]
+	quest.51675D313F1C29C2.quest_desc: ["A casa do Bubie: guarda 27 pilhas e &erecarrega&r o Bubie com &eFE de qualquer cabo&r (Powah, Mekanism, Flux Networks, Voltaic) ou com carvão.", "Marque com &bShift + clique&r da Prancheta. Com casa, ele volta sozinho para carregar e descansa à noite: ligue a estação na energia e ele nunca para.", "{@pagebreak}", "Receita do pack: lingotes voltaicos e um &eAcumulador Básico&r da Voltaic. Um &eAcumulador de Bolso&r (ou tablet do Mekanism) no slot de combustível do Bubie também o recarrega, sem se gastar.", "Para ele trabalhar com você longe, carregue o chunk pelo FTB Chunks."]
+	quest.51675D313F1C29C2.quest_subtitle: "Casa e carregador FE"
 	quest.51675D313F1C29C2.title: "Estação do Bubie"
-	quest.538A77B7CC540B71.quest_desc: ["Leva energia sem fio entre &eFlux Plugs&r (entrada) e &eFlux Points&r (saída), até entre dimensões.", "O pó de flux sai de redstone esmagada entre bedrock e obsidiana: veja como no EMI.", "", "&cNo Bubie Pack&r, o carregamento sem fio do Flux Controller &cnão carrega jetpacks nem a MekaSuit&r. Leve energia de reserva quando for longe!"]
+	quest.52680E07B28782BF.quest_desc: ["Este capítulo reúne mods úteis de qualidade de vida, exploração, construção e utilidades que já estão no Bubie Pack.", "Tudo aqui é &aopcional&r — pegue o que combinar com seu estilo de jogo!"]
+	quest.52680E07B28782BF.quest_subtitle: "Ferramentas que salvam tempo"
+	quest.52680E07B28782BF.title: "&eTesouros Escondidos do Pack"
+	quest.528919E421293ABD.quest_desc: ["A &eMechanical Fusion Anvil&r combina os troféus dos chefes em armas e armaduras lendárias (The Incinerator, W.A.S.W., Ignitium Armor, Cursium Armor, Ceraunus...)."]
+	quest.528919E421293ABD.quest_subtitle: "Armas e armaduras míticas"
+	quest.528919E421293ABD.title: "Forja Mítica do Cataclysm"
+	quest.538A77B7CC540B71.quest_desc: ["Leva energia sem fio entre &eFlux Plugs&r (entrada) e &eFlux Points&r (saída), até entre dimensões.", "O pó de flux sai de redstone esmagada entre bedrock e obsidiana (clique esquerdo na obsidiana sobre redstone e bedrock).", "", "&cNo Bubie Pack&r, o carregamento sem fio do Flux Controller &cnão carrega jetpacks nem a MekaSuit&r. Leve energia de reserva quando for longe!"]
+	quest.538A77B7CC540B71.quest_subtitle: "Energia sem fio interdimensional"
 	quest.538A77B7CC540B71.title: "Flux Networks"
-	quest.5470183DC0646A6A.quest_desc: ["O &eGas-Burning Generator&r queima hidrogênio (ou etileno). Funciona, mas o separador gasta mais energia do que o hidrogênio devolve: use etileno para lucrar."]
-	quest.5470183DC0646A6A.title: "Energia de hidrogênio"
+	quest.543BA408AD27A209.quest_desc: ["&eVoidshimmer Goo&r transforma blocos de diamante em &eCelestigem&r: ferramentas e armaduras alimentadas por FE (nunca quebram!)."]
+	quest.543BA408AD27A209.quest_subtitle: "Tier 3: Celestigem"
+	quest.543BA408AD27A209.title: "Voidshimmer Goo \\& Celestigem"
+	quest.5470183DC0646A6A.quest_desc: ["O &eGas-Burning Generator&r queima hidrogênio ou &eetileno&r.", "Com hidrogênio o separador gasta mais do que devolve — mas com &eEtileno&r (do PRC abaixo) gera milhares de FE/t facilmente!"]
+	quest.5470183DC0646A6A.quest_subtitle: "Melhor com etileno"
+	quest.5470183DC0646A6A.title: "Energia de etileno"
+	quest.549797A0B0EF95CF.quest_desc: ["Abra dois portais azuis/laranjas para atravessar sua base instantaneamente — funciona até entre dimensões na versão avançada!"]
+	quest.549797A0B0EF95CF.quest_subtitle: "Portais instantâneos"
+	quest.549797A0B0EF95CF.title: "Portal Gun"
+	quest.553E8F4B85161AC6.quest_desc: ["Empilhe &eGrowth Accelerators&r embaixo da terra arada! Cada bloco acelera as plantas acima dele — tiers maiores alcançam mais blocos de altura (até 60 blocos no Awakened Supremium!)."]
+	quest.553E8F4B85161AC6.quest_subtitle: "Acelere fazendas passivamente"
+	quest.553E8F4B85161AC6.title: "Growth Accelerators"
+	quest.5559F536AC9D699E.quest_desc: ["A &eDissolution Chamber&r mistura itens e fluidos para criar upgrades e os &eMachine Frames&r mais altos (Simple → Advanced → Supreme)."]
+	quest.5559F536AC9D699E.quest_subtitle: "Fábrica de peças"
+	quest.5559F536AC9D699E.title: "Dissolution Chamber \\& Frames"
 	quest.5602B457C5ED18E2.quest_desc: ["Com os troféus do Cataclysm e os seis pilares completos, você zerou o &eBubie Pack&r!", "Pegue seu Bubie comemorativo e aproveite a base com os amigos."]
+	quest.5602B457C5ED18E2.quest_subtitle: "100% Bubie Pack!"
 	quest.5602B457C5ED18E2.title: "&6Mestre do Bubie Pack"
+	quest.560DEFCED45B0DF5.quest_desc: ["O &eQIO&r armazena bilhões de itens sem canais, com acesso sem fio de qualquer dimensão pelo &ePortable QIO Dashboard&r!"]
+	quest.560DEFCED45B0DF5.quest_subtitle: "Armazenamento interdimensional"
+	quest.560DEFCED45B0DF5.title: "QIO: Armazenamento Quântico"
+	quest.5695809D980C9476.quest_desc: ["Invoque e derrote o &eWither&r (dica: use &eWitherproof Blocks&r do Mystical Agriculture ou &eStasis Chamber&r do Industrial Foregoing para segurança!)."]
+	quest.5695809D980C9476.quest_subtitle: "Chefe clássico"
+	quest.5695809D980C9476.title: "&8O Wither"
 	quest.57FC937AADD4C3F8.quest_desc: ["Gerador do Powah que queima combustível. Simples e barato.", "Coloque carvão e ligue um cabo ou uma bateria do lado."]
+	quest.57FC937AADD4C3F8.quest_subtitle: "Primeiro gerador a carvão"
 	quest.57FC937AADD4C3F8.title: "&aRecomendado:&r Furnator"
+	quest.58554220BD793071.quest_desc: ["&eGeneralized Overworld Predictions&r podem virar XP ou materiais comuns do Overworld (ferro, pólvora, teia, slime...)."]
+	quest.58554220BD793071.quest_subtitle: "Subproduto do Overworld"
+	quest.58554220BD793071.title: "Overworld Prediction"
+	quest.5878B4E189ABC92B.quest_desc: ["Precisa de uma mesa de trabalho no meio da caverna? A &eCrafting Table on a Stick&r abre a grade 3x3 direto na mão (também há bigorna, cortador de pedra e mesa de ferraria)."]
+	quest.5878B4E189ABC92B.quest_subtitle: "Mesa portátil"
+	quest.5878B4E189ABC92B.title: "Crafting on a Stick"
 	quest.589C57CB9E6FA31F.quest_desc: ["Uma fornalha elétrica, rápida e sem combustível. Ligue logo depois da Enrichment Chamber."]
+	quest.589C57CB9E6FA31F.quest_subtitle: "Fornalha elétrica"
 	quest.589C57CB9E6FA31F.title: "Energized Smelter"
-	quest.59D681E3DDE81753.quest_desc: ["O Orb, com &eEnergizing Rods&r em volta, &eenergiza&r itens. É assim que se avança de nível no Powah."]
+	quest.5902BAAEDACCD6F5.quest_desc: ["A &eTurbina a Vapor&r multibloco (mínimo &e5x4x5&r) gera energia massiva a partir do vapor do reator.", "Monte a carcaça com &eControlador&r, &ePorta de Fluido&r (entrada de vapor + saída de água condensada) e &eSaída de Energia&r."]
+	quest.5902BAAEDACCD6F5.quest_subtitle: "Geração massiva de FE"
+	quest.5902BAAEDACCD6F5.title: "Turbina a Vapor"
+	quest.59B2CB2CF2DCDD9B.quest_desc: ["Cada &eLaser Node&r aceita até 9 cartões por face: &eItem&r, &eFluid&r, &eEnergy&r, &eChemical&r e &eRedstone&r — separados por 16 canais de cor.", "&eNode/Card Overclockers&r aumentam a taxa até um pack por tick!"]
+	quest.59B2CB2CF2DCDD9B.quest_subtitle: "16 canais e filtros finos"
+	quest.59B2CB2CF2DCDD9B.title: "LaserIO: Cartões \\& Overclockers"
+	quest.59C7D48E3AAC867D.quest_desc: ["Ferramenta elétrica multifunção do Mekanism: substitui picareta, pá, machado e enxada, com modos de velocidade e vein-mine próprios (&bShift + clique direito&r)."]
+	quest.59C7D48E3AAC867D.quest_subtitle: "Multi-ferramenta a FE"
+	quest.59C7D48E3AAC867D.title: "Atomic Disassembler"
+	quest.59D681E3DDE81753.quest_desc: ["O Orb, com &eEnergizing Rods&r em volta, &eenergiza&r itens. É assim que se avança de nível no Powah.", "Quanto maior o tier das Rods, mais rápido o Orb energiza!"]
+	quest.59D681E3DDE81753.quest_subtitle: "Upgrade de tiers Powah"
 	quest.59D681E3DDE81753.title: "Energizing Orb"
 	quest.5AA2455B8B434FD5.quest_desc: ["O &eNovice Spell Book&r é o começo do Ars Nouveau. O &eWorn Notebook&r é o guia do mod: leia quando tiver dúvida."]
+	quest.5AA2455B8B434FD5.quest_subtitle: "Comece a lançar feitiços"
 	quest.5AA2455B8B434FD5.title: "Livro de feitiços"
 	quest.5BCC4375D259DB8A.quest_desc: ["Reúna os marcos dos principais mods do pack: &eCreate&r, &eMekanism&r, &eAE2&r, &eArs Nouveau&r, &eVoltaic Dynamics&r e &eBubie&r."]
+	quest.5BCC4375D259DB8A.quest_subtitle: "Domínio técnico e mágico"
 	quest.5BCC4375D259DB8A.title: "Os Seis Pilares"
-	quest.5BF42C92DA85DDA8.quest_desc: ["Engrenagens passam rotação; a engrenagem grande muda a velocidade. Os &eóculos do engenheiro&r mostram velocidade e stress."]
+	quest.5BEA60D610991B6B.quest_desc: ["Quase tudo no &eIndustrial Foregoing&r começa com &ePlástico&r.", "Coloque um &eFluid Extractor&r encostado num tronco de acácia (rende mais!), leve o látex para a &eLatex Processing Unit&r com água para fazer borracha e derreta na fornalha!"]
+	quest.5BEA60D610991B6B.quest_subtitle: "Início do mod"
+	quest.5BEA60D610991B6B.title: "Látex \\& Plástico"
+	quest.5BF42C92DA85DDA8.quest_desc: ["Engrenagens passam rotação; a engrenagem grande muda a velocidade. Os &eóculos do engenheiro&r mostram velocidade e stress.", "&aDica:&r segure &bW&r em cima de qualquer peça do Create no inventário ou EMI para abrir o tutorial animado (&ePonder&r)!"]
+	quest.5BF42C92DA85DDA8.quest_subtitle: "Segure W para Ponder!"
 	quest.5BF42C92DA85DDA8.title: "Engrenagens e óculos"
-	quest.5C98CD6FFE91586D.quest_desc: ["Seu Bubie já sabe trabalhar. Junte &e256 troncos&r (deixe o Lenhador fazer isso) e ganhe &eoutro Bubie&r para montar a sua equipe.", "Cada jogador pode ter até 3 Bubies ligados ao mesmo tempo."]
+	quest.5C98CD6FFE91586D.quest_desc: ["Seu Bubie já sabe trabalhar. Junte &e256 troncos&r (deixe o Lenhador fazer isso) e ganhe &eoutro Bubie&r para montar a sua equipe.", "No singleplayer você pode ter até &e12 Bubies&r ligados ao mesmo tempo (em servidor, até &e3 por jogador&r)."]
+	quest.5C98CD6FFE91586D.quest_subtitle: "Ganhe um 2º Bubie!"
 	quest.5C98CD6FFE91586D.title: "Um amigo para o Bubie"
 	quest.5CF42477C806789A.quest_desc: ["Conectores de &epuxar / entregar / desligado&r, sem itens em trânsito (sem lag). Use a &eChave Voltaica&r para configurar cada braço."]
+	quest.5CF42477C806789A.quest_subtitle: "Transporte sem lag"
 	quest.5CF42477C806789A.title: "Cabos de Itens e Fluidos"
 	quest.5E40C8421E074CE5.quest_desc: ["O &eJetpack&r do Mekanism voa com hidrogênio, não com energia. Abasteça num &eChemical Tank&r cheio de hidrogênio.", "Ótimo para o Nether, já que o Flux não carrega jetpacks neste pack."]
+	quest.5E40C8421E074CE5.quest_subtitle: "Voo a hidrogênio"
 	quest.5E40C8421E074CE5.title: "Jetpack a hidrogênio"
 	quest.5E617B062F0E3916.quest_desc: ["Uma &eMechanical Harvester&r numa estrutura que se move colhe plantações sozinha. Uma &eMechanical Drill&r faz o mesmo com pedra."]
+	quest.5E617B062F0E3916.quest_subtitle: "Contrapções móveis"
 	quest.5E617B062F0E3916.title: "Farm automática"
-	quest.5EB379BD7656A1DB.quest_desc: ["O &eInfusion Crystal&r substitui a essência nas receitas de crafting e dura vários usos. O &eMaster Infusion Crystal&r não acaba."]
+	quest.5E693C3ABDE998FC.quest_desc: ["O &eCreate 6&r trouxe um sistema inteiro de logística por &epacotes&r!", "O &ePackager&r encostado num baú ou &eItem Vault&r empacota itens em caixas endereçadas e desempacota na chegada."]
+	quest.5E693C3ABDE998FC.quest_subtitle: "Logística do Create 6"
+	quest.5E693C3ABDE998FC.title: "Create 6: Packager \\& Papelão"
+	quest.5EB379BD7656A1DB.quest_desc: ["O &eInfusion Crystal&r converte essências de nível e dura 1000 usos. Evolua para o &eMaster Infusion Crystal&r (infinito — excelente para colocar no autocrafting do AE2!)."]
+	quest.5EB379BD7656A1DB.quest_subtitle: "Suba de tier facilmente"
 	quest.5EB379BD7656A1DB.title: "Cristal de infusão"
 	quest.5EBF1ED1A3030B91.quest_desc: ["Duas &eCrushing Wheels&r transformam minério bruto em minério triturado, com chance de extra e XP.", "Lave o minério triturado com o ventilador para ganhar pepitas a mais: rende mais do que fundir direto."]
+	quest.5EBF1ED1A3030B91.quest_subtitle: "Trituração avançada"
 	quest.5EBF1ED1A3030B91.title: "Crushing Wheels"
 	quest.5F4B52BA084BE7C1.quest_desc: ["O &eBubie&r é o robozinho ajudante do pack: corta árvores, escava, minera, colhe, leva itens de um baú para outro e até &econstrói a sua base&r.", "Ele é feito com &elingotes voltaicos&r: o caminho é &ePrimeiros Passos&r → &eVoltaic Dynamics&r (o primeiro lingote dá para fazer só com mesa e fornalha) → capítulo &eBubie&r.", "Quanto antes você tiver um, mais cedo ele trabalha por você."]
+	quest.5F4B52BA084BE7C1.quest_subtitle: "Seu robô ajudante"
 	quest.5F4B52BA084BE7C1.title: "&eConheça o Bubie"
 	quest.5FFC4911DC0AB777.quest_desc: ["O gerador de calor do &eMekanism&r queima combustível e também gera um pouco sozinho se tiver lava encostada nele."]
+	quest.5FFC4911DC0AB777.quest_subtitle: "Mekanism inicial"
 	quest.5FFC4911DC0AB777.title: "Heat Generator"
 	quest.600ACA5682720B9D.quest_desc: ["No menu, escolha &eTrabalhar&r e a tarefa:", "&eLenhador&r derruba a árvore inteira e replanta. &eEscavador&r tira areia, cascalho, terra e argila.", "&ePedreira&r escava a área e deixa uma escada; tampa lava e água com pedregulho. &eFazendeiro&r colhe e replanta (Mystical Agriculture também).", "&eMinerador&r pega veios expostos ou abre túneis. &eColetor&r junta os itens do chão.", "Dê a ferramenta certa no slot dele: ele para antes de ela quebrar."]
+	quest.600ACA5682720B9D.quest_subtitle: "8 profissões disponíveis"
 	quest.600ACA5682720B9D.title: "As tarefas"
 	quest.6043210E440C2AC6.quest_desc: ["A &eesteira&r leva itens entre máquinas. O &eDepot&r segura um item para a prensa ou outra máquina trabalhar."]
+	quest.6043210E440C2AC6.quest_subtitle: "Transporte cinético"
 	quest.6043210E440C2AC6.title: "Esteiras e depósitos"
-	quest.62B1BB017A944AB6.quest_desc: ["O &eAlternator&r (Crafts & Additions) transforma rotação do Create em FE.", "Uma fileira de rodas d'água ligada nele dá energia constante sem gastar nada."]
+	quest.62119C79D99A224A.quest_desc: ["O &eQuantum Computer&r (multibloco com &eQuantum Core&r) substitui dezenas de Crafting CPUs rodando infinitos pedidos em paralelo.", "O &eQuantum Crafter&r executa receitas passivas continuamente (ex.: converter essências do Mystical Agriculture sem parar)!"]
+	quest.62119C79D99A224A.quest_subtitle: "Autocrafting endgame"
+	quest.62119C79D99A224A.title: "Quantum Computer \\& Crafter"
+	quest.62B1BB017A944AB6.quest_desc: ["O &eAlternator&r (Crafts \\& Additions) transforma rotação do Create em FE.", "Uma fileira de rodas d'água ligada nele dá energia constante sem gastar nada."]
+	quest.62B1BB017A944AB6.quest_subtitle: "Rotação → FE grátis"
 	quest.62B1BB017A944AB6.title: "&aRecomendado:&r Alternator"
-	quest.63186178CF030461.quest_desc: ["&eSpeed Upgrades&r deixam as máquinas mais rápidas; &eEnergy Upgrades&r reduzem o gasto. Coloque no slot de upgrade da máquina."]
+	quest.62EAB0E7AC107746.quest_desc: ["&eComforts&r: o &eSleeping Bag&r pula a noite sem mudar seu spawn; a &eHammock&r pula o dia para a noite.", "&eCarry On&r: &bShift + clique direito&r com as mãos vazias carrega baús cheios e até mobs pequenos.", "&eCosmetic Armor&r: use o visual que quiser por cima da armadura real. &eExtreme Sound Muffler&r: silencie máquinas barulhentas no ícone do inventário!"]
+	quest.62EAB0E7AC107746.quest_subtitle: "Sleeping Bag, Carry On e mais"
+	quest.62EAB0E7AC107746.title: "Conforto \\& Qualidade de Vida"
+	quest.63186178CF030461.quest_desc: ["&eSpeed Upgrades&r deixam as máquinas mais rápidas; &eEnergy Upgrades&r reduzem o gasto (e compensam a velocidade). Coloque até 8 de cada no slot de upgrade!"]
+	quest.63186178CF030461.quest_subtitle: "Velocidade e eficiência"
 	quest.63186178CF030461.title: "Upgrades"
 	quest.634F7AC552E29D2A.quest_desc: ["A &eessência de inferium&r vem do minério de inferium e às vezes cai de mobs. É a base de todo o mod."]
+	quest.634F7AC552E29D2A.quest_subtitle: "Base de tudo no mod"
 	quest.634F7AC552E29D2A.title: "Essência de inferium"
-	quest.6436B21E3DA9DEA1.quest_desc: ["Acorde e derrote &eThe Harbinger&r na Ancient Factory (Overworld) para obter o &eWitherite Ingot&r."]
+	quest.63785D41A86D3DB9.quest_desc: ["Com &cSupremium&r você libera o &eMaster Infusion Crystal&r (usos infinitos!), ferramentas com &eAugments&r e sementes de tier 5 (diamante, esmeralda, netherite)!"]
+	quest.63785D41A86D3DB9.quest_subtitle: "Tier 5 + cristal infinito"
+	quest.63785D41A86D3DB9.title: "Supremium \\& Master Crystal"
+	quest.6436B21E3DA9DEA1.quest_desc: ["Use o &eEye of Mech&r no Overworld para achar a &eAncient Factory&r.", "Acorde &eThe Harbinger&r com uma &eNether Star&r e derrote-o para obter o &eWitherite Ingot&r!"]
+	quest.6436B21E3DA9DEA1.quest_subtitle: "Ancient Factory (Overworld)"
 	quest.6436B21E3DA9DEA1.title: "The Harbinger"
+	quest.64C3E5C5AB62164B.quest_desc: ["A &eHydroponic Bed&r cultiva plantas em alta velocidade com água, FE e (opcionalmente) Ether Gas — excelente para acelerar sementes raras do Mystical Agriculture!", "A &eSimulated Hydroponic Bed&r faz simulações ainda mais rápidas sem lag de crescimento no mundo."]
+	quest.64C3E5C5AB62164B.quest_subtitle: "Crescimento turbo de sementes"
+	quest.64C3E5C5AB62164B.title: "Hydroponic Bed"
 	quest.65531BBF4859B271.quest_desc: ["O &eMechanical Arm&r pega itens de um lugar e coloca em outro: ótimo para alimentar máquinas e depósitos."]
+	quest.65531BBF4859B271.quest_subtitle: "Braço robótico"
 	quest.65531BBF4859B271.title: "Braço mecânico"
-	quest.69983086E002634C.quest_desc: ["O &eregador&r acelera as plantas em volta enquanto você segura o clique. Melhore com essências."]
+	quest.66B4350AA4E07F5C.quest_desc: ["Coloque &eStock Links&r nos seus Packagers para conectar todo o estoque numa rede.", "Com um &eStock Ticker&r (e um mob ou Blaze Burner do lado), você pede qualquer item da base e ele chega de Frogport na sua mão!"]
+	quest.66B4350AA4E07F5C.quest_subtitle: "Rede de estoque do Create"
+	quest.66B4350AA4E07F5C.title: "Stock Link \\& Stock Ticker"
+	quest.66C25D5B71D7B8D6.quest_desc: ["&eBlazebloom Goo&r transforma blocos de ouro em &eBlazegold&r — material de ferramentas que fundem minérios automaticamente e suportam mais habilidades!"]
+	quest.66C25D5B71D7B8D6.quest_subtitle: "Tier 2: Blazegold"
+	quest.66C25D5B71D7B8D6.title: "Blazebloom Goo \\& Blazegold"
+	quest.67E7DE6576859E65.quest_desc: ["Extraia recursos e mel dos favos na &eCentrifuge&r manual — e assim que tiver energia, evolua para a &ePowered Centrifuge&r (e depois &eHeated Centrifuge&r para blocos de favo)!"]
+	quest.67E7DE6576859E65.quest_subtitle: "Favos → recursos"
+	quest.67E7DE6576859E65.title: "Centrífuga"
+	quest.68D6530030B18309.quest_desc: ["Não jogue lixo na lava: &eItem Trash Can&r, &eLiquid Trash Can&r e &eEnergy Trash Can&r descartam excessos com filtro.", "E no seu inventário, o &eTrashSlot&r já adiciona um slot de lixeira rápido!"]
+	quest.68D6530030B18309.quest_subtitle: "Descarte com filtro"
+	quest.68D6530030B18309.title: "Lixeiras (Trash Cans)"
+	quest.68FDF1175D6C59F3.quest_desc: ["Evolua o Terminal comum para o &eCrafting Terminal&r: uma grade 3x3 ligada direto ao seu estoque (e integrada ao botão \"+\" do EMI)!"]
+	quest.68FDF1175D6C59F3.quest_subtitle: "Craft direto do estoque"
+	quest.68FDF1175D6C59F3.title: "Crafting Terminal"
+	quest.691B5C0EB134E1B4.quest_desc: ["Converte XP em fluido líquido para encantar em escala industrial!", "Use o &eBlaze Enchanter&r para encantar itens e o &ePrinter&r para duplicar livros encantados gastando XP líquido!"]
+	quest.691B5C0EB134E1B4.quest_subtitle: "XP líquido e cópia de livros"
+	quest.691B5C0EB134E1B4.title: "Create: Enchantment Industry"
+	quest.693A856A33B37562.quest_desc: ["Precisa guardar dezenas de milhões de FE do seu reator? Monte uma &eBateria Multibloco&r!", "Caixa de &eCarcaça da Bateria&r nas arestas, &eTerminal&r, &ePortas de Energia&r (clique direito alterna Entrada / Saída) e &eCélulas de Bateria&r por dentro. O Terminal também carrega itens!"]
+	quest.693A856A33B37562.quest_subtitle: "Banco gigante de FE"
+	quest.693A856A33B37562.title: "Bateria Multibloco"
+	quest.69983086E002634C.quest_desc: ["O &eregador&r acelera as plantas em volta enquanto você segura o clique. Melhore com essências para ampliar a área (até 9x9!)."]
+	quest.69983086E002634C.quest_subtitle: "Crescimento rápido manual"
 	quest.69983086E002634C.title: "Regador"
-	quest.6A1458CF5765B38A.quest_desc: ["O &eImport Bus&r puxa itens de um baú ou máquina para a rede; o &eExport Bus&r empurra para fora.", "O &eStorage Bus&r num Storage Controller do Functional Storage faz a rede enxergar todas as gavetas."]
+	quest.6998CE47A056B92C.quest_desc: ["Gera minérios do vazio usando só energia! Coloque um &eOre Laser Base&r cercado por &eLaser Drills&r (com &eLaser Lenses&r coloridas para focar minérios específicos)."]
+	quest.6998CE47A056B92C.quest_subtitle: "Mineração infinita no vazio"
+	quest.6998CE47A056B92C.title: "Ore Laser Drill"
+	quest.69FB75CA8E0EDA78.quest_desc: ["Tudo o que o Bubie carrega fica gravado no &edisco&r dele: &eHD&r guarda 18 espaços; &eSSD&r dobra para &e36 espaços&r!", "Se você tirar o disco, a carga vai junto — ótimo para trocar ou transportar inventários inteiros."]
+	quest.69FB75CA8E0EDA78.quest_subtitle: "18 ou 36 espaços"
+	quest.69FB75CA8E0EDA78.title: "HD \\& SSD do Bubie"
+	quest.6A1458CF5765B38A.quest_desc: ["O &eImport Bus&r puxa itens de um baú ou máquina para a rede; o &eExport Bus&r empurra para fora.", "O &eStorage Bus&r num Storage Controller do Functional Storage faz a rede enxergar todas as gavetas.", "&aDica:&r aumente a &ePrioridade&r do Storage Bus (botão de engrenagem no topo) para que itens novos vão primeiro para as gavetas antes de ocupar suas células!"]
+	quest.6A1458CF5765B38A.quest_subtitle: "Use Prioridade no Storage Bus!"
 	quest.6A1458CF5765B38A.title: "Import, Export e Storage Bus"
+	quest.6B4E6A40AFA2F002.quest_desc: ["Explore um &bMonumento Oceânico&r (redesenhado pelos YUNG's!) e derrote um &bElder Guardian&r."]
+	quest.6B4E6A40AFA2F002.quest_subtitle: "Monumento Oceânico"
+	quest.6B4E6A40AFA2F002.title: "Guardião Ancião"
+	quest.6BB5EAF1897DA990.quest_desc: ["Botas elétricas que eliminam dano de queda e oferecem passo automático (tecla &bB&r alterna Regular / Safety / Disabled)."]
+	quest.6BB5EAF1897DA990.quest_subtitle: "Sem dano de queda"
+	quest.6BB5EAF1897DA990.title: "Free Runners"
+	quest.6CCE40CA7DC53ACC.quest_desc: ["Com &eIntegrated Tunnels&r (Interface + Importer/Exporter + um Variable Card em branco) você move itens, fluidos e energia a velocidades absurdas — ótimo para esvaziar farms ou reatores!", "O &eStorage Terminal&r vira até uma rede de baús inicial barata sem energia!"]
+	quest.6CCE40CA7DC53ACC.quest_subtitle: "Transferência ultrarrápida"
+	quest.6CCE40CA7DC53ACC.title: "Integrated Tunnels \\& Terminals"
+	quest.6CFD181C632FD874.quest_desc: ["Chega de empurrar aldeões em barcos! Aperte &bShift + clique direito&r em qualquer aldeão para colocá-lo no inventário.", "Use os blocos do mod (&eTrader&r, &eBreeder&r, &eIron Farm&r, &eAuto Trader&r) para trocar e farmar sem lag!"]
+	quest.6CFD181C632FD874.quest_subtitle: "Aldeões em um bloco"
+	quest.6CFD181C632FD874.title: "Easy Villagers"
+	quest.6D4F72AA398F32D0.quest_desc: ["Segure a tecla do &eFTB Ultimine&r (padrão &b`&r / apóstrofo) ao quebrar blocos para minerar veios inteiros, derrubar árvores ou abrir túneis de uma vez.", "Segure &bShift + scroll&r com a tecla apertada para trocar o formato (sem formato, túnel 1x2, escada, 3x3).", "", "&7Consome fome proporcional aos blocos quebrados e respeita a ferramenta usada."]
+	quest.6D4F72AA398F32D0.quest_subtitle: "Tecla ` + Shift+Scroll"
+	quest.6D4F72AA398F32D0.title: "Mineração em área: FTB Ultimine"
+	quest.6DC71734014BB0E7.quest_desc: ["O truque clássico do &eMob Grinding Utils&r para conseguir qualquer Spawn Egg:", "1. Clique direito num mob com o &eMob Swab&r.", "2. Combine o swab usado + sementes + balde de XP líquido para fazer &eGM Chicken Feed&r.", "3. Alimente uma galinha com ele — ela vira o Spawn Egg daquele mob (ótimo para &eApothic Spawners&r)!"]
+	quest.6DC71734014BB0E7.quest_subtitle: "Crie Spawn Eggs"
+	quest.6DC71734014BB0E7.title: "Spawn Eggs: Mob Swab"
+	quest.6DD274BE09F27D35.quest_desc: ["Use o &eEye of Abyss&r no oceano para achar a &9Sunken City&r. Coloque um &eAbyssal Sacrifice&r no Altar of Abyss (leve poção ou elmo de respiração aquática!).", "Derrote &9The Leviathan&r e consiga as &eTidal Claws&r!"]
+	quest.6DD274BE09F27D35.quest_subtitle: "Sunken City (Oceano)"
+	quest.6DD274BE09F27D35.title: "The Leviathan"
+	quest.6E4631F948748B70.quest_desc: ["&eConstruction Sticks&r estendem paredes e pisos rapidamente no começo do jogo.", "&eBuilding Gadgets&r oferece copiar/colar, trocar blocos em área (&eExchanging&r) e limpar terreno (&eDestruction&r). Pode vincular direto na rede AE2!"]
+	quest.6E4631F948748B70.quest_subtitle: "Construa em grande escala"
+	quest.6E4631F948748B70.title: "Building Gadgets \\& Sticks"
+	quest.6EBBFB1C4F54A7BC.quest_desc: ["Cultive &eMagebloom&r para tecer &eMagebloom Fiber&r e criar armaduras mágicas (&eArcanist&r, &eSorcerer&r ou &eBattlemage&r) que aumentam muito sua mana máxima e regeneração!"]
+	quest.6EBBFB1C4F54A7BC.quest_subtitle: "Mais mana e regeneração"
+	quest.6EBBFB1C4F54A7BC.title: "Magebloom \\& Armadura de Mago"
 	quest.6F3939A9B8698E7C.quest_desc: ["O &emecanismo de precisão&r é feito numa linha de montagem com deployers. Ele libera as peças de latão do Create."]
+	quest.6F3939A9B8698E7C.quest_subtitle: "Montagem sequencial"
 	quest.6F3939A9B8698E7C.title: "Mecanismo de precisão"
 	quest.7041EDECA7C22314.quest_desc: ["Liga reforçada (liga infundida + diamante no Infuser) leva aos &ecircuitos avançados&r e às máquinas melhores."]
+	quest.7041EDECA7C22314.quest_subtitle: "Tier 2 de circuitos"
 	quest.7041EDECA7C22314.title: "Circuito avançado"
-	quest.70424936C6A0FA5E.quest_desc: ["A &ePurification Chamber&r usa oxigênio para tirar &e3 lingotes&r por minério. É o próximo passo."]
+	quest.70424936C6A0FA5E.quest_desc: ["A &ePurification Chamber&r usa oxigênio para tirar &e3 lingotes&r por minério (ligada a um Crusher → Enrichment → Smelter)."]
+	quest.70424936C6A0FA5E.quest_subtitle: "Processamento 3x"
 	quest.70424936C6A0FA5E.title: "Triplicando"
+	quest.70BF90A1AFF57C24.quest_desc: ["Coloque &eHastes de Combustível&r em colunas verticais dentro do reator e uma &eHaste de Controle&r no teto acima de cada coluna.", "O &eControlador de Reator&r vai em uma das paredes e mostra geração, temperatura e eficiência.", "&aDica:&r preencher o espaço entre as hastes com moderadores (água, blocos de grafite, diamante ou esmeralda) resfria e melhora o rendimento!"]
+	quest.70BF90A1AFF57C24.quest_subtitle: "Controlador + Hastes"
+	quest.70BF90A1AFF57C24.title: "&aRecomendado:&r Coração do Reator"
 	quest.71F3144E071A8DF4.quest_desc: ["Quase tudo do &ePowah&r começa com pasta dielétrica (carvão + argila + lava)."]
+	quest.71F3144E071A8DF4.quest_subtitle: "Base do Powah"
 	quest.71F3144E071A8DF4.title: "Pasta dielétrica"
-	quest.73A2C67DCD5363F2.quest_desc: ["&eShift + clique&r num baú e depois clique no Bubie: ele guarda tudo ali e trabalha &eem volta do baú&r (o raio se ajusta com − e + na aba Área do menu). A Pedreira e o Escavador cavam na frente do baú, nunca embaixo da base.", "Quer uma área exata? Clique antes em &e2 blocos&r (os cantos). Qualquer bloco com inventário serve: baús, Sophisticated Storage, gavetas, cofres do Create. Para o AE2, ponha um Storage Bus no baú."]
+	quest.72A6DFF5071B4018.quest_desc: ["Um reator vai de &e3x3x3&r até &e32x32x32&r. As arestas e cantos precisam ser de &eCarcaça de Reator&r; as paredes podem usar &eVidro de Reator&r para ver o interior."]
+	quest.72A6DFF5071B4018.quest_subtitle: "Estrutura 3x3x3 até 32x32x32"
+	quest.72A6DFF5071B4018.title: "Carcaça \\& Vidro do Reator"
+	quest.72D09E856410273F.quest_desc: ["A &ePressurized Reaction Chamber&r combina &eBio Fuel + Água + Hidrogênio&r para produzir gás &eEtileno&r (combustível excelente) e &eSubstrate&r.", "Passando Substrate + Etileno + Oxigênio de volta no PRC você fabrica &eHDPE Pellets&r, usados em itens avançados do Mekanism!"]
+	quest.72D09E856410273F.quest_subtitle: "Gera etileno e plástico HDPE"
+	quest.72D09E856410273F.title: "PRC: Etileno \\& HDPE"
+	quest.73A2C67DCD5363F2.quest_desc: ["&bShift + clique&r num baú e depois clique no Bubie: ele guarda tudo ali e trabalha &eem volta do baú&r (o raio se ajusta com − e + na aba Área do menu). A Pedreira e o Escavador cavam na frente do baú, nunca embaixo da base.", "Quer uma área exata? Clique antes em &e2 blocos&r (os cantos). Qualquer bloco com inventário serve: baús, Sophisticated Storage, gavetas, cofres do Create. Para o AE2, ponha um Storage Bus no baú."]
+	quest.73A2C67DCD5363F2.quest_subtitle: "Define baú e área"
 	quest.73A2C67DCD5363F2.title: "Prancheta do Bubie"
-	quest.73B62EE1080C58E6.quest_desc: ["A &ePlanta de Base&r (mesa de trabalho + 3 papéis) constrói a base de uma vez: piso redondo, quadrado, octogonal ou hexagonal,", "com paredes, porta, teto ou cúpula. Clique direito no ar (ou &eN&r) para o menu; segure e mire para ver o contorno; clique num bloco para construir.", "Os blocos vêm do inventário, da mochila e dos baús por perto. &eShift + clique direito no ar&r desfaz e devolve tudo.", "Cada planta faz &e8 bases&r; conserte na bigorna com papel."]
+	quest.73B15C7BCFD3045B.quest_desc: ["O &eEnergy Meter&r mede exatamente quantos &eFE/t&r passam por um cabo — ótimo para diagnosticar gargalos em fábricas e reatores!"]
+	quest.73B15C7BCFD3045B.quest_subtitle: "Diagnóstico de FE/t"
+	quest.73B15C7BCFD3045B.title: "Medidor de Energia"
+	quest.73B62EE1080C58E6.quest_desc: ["A &ePlanta de Base&r (mesa de trabalho + 3 papéis) constrói a base de uma vez: piso redondo, quadrado, octogonal ou hexagonal, com paredes, porta, teto ou cúpula.", "Clique direito no ar (ou &bN&r) para o menu; segure e mire para ver o contorno; clique num bloco para construir.", "{@pagebreak}", "Os blocos vêm do inventário, da mochila e dos baús por perto. &bShift + clique direito no ar&r desfaz e devolve tudo.", "Cada planta faz &e8 bases&r; conserte na bigorna com papel. Também pode ser entregue a um &eBubie Construtor&r!"]
+	quest.73B62EE1080C58E6.quest_subtitle: "Construa sua base em 1 clique"
 	quest.73B62EE1080C58E6.title: "Planta de Base"
+	quest.73D8D9124E5CB11D.quest_desc: ["Chega de baús lotados de livros encantados! A &eEnchantment Library&r (e depois a &eEnder Library&r) armazena todos os seus encantamentos em pontos e deixa você extrair o livro exato que quiser no nível máximo guardado!"]
+	quest.73D8D9124E5CB11D.quest_subtitle: "Banco digital de encantamentos"
+	quest.73D8D9124E5CB11D.title: "Biblioteca de Encantamentos"
+	quest.7439D753B74A6AE5.quest_desc: ["&eGeneralized End Predictions&r rendem Ender Pearls, Chorus Fruit e bastante XP — perfeito para treinar modelos de Enderman, Shulker e Wither!"]
+	quest.7439D753B74A6AE5.quest_subtitle: "Subproduto do End"
+	quest.7439D753B74A6AE5.title: "End Prediction"
 	quest.744A53A16AA14F47.quest_desc: ["Minério de ferro, cobre ou ouro vira &e2 pós&r; minério bruto rende 1 pó e chance de outro. Derreta os pós na Fornalha Elétrica."]
+	quest.744A53A16AA14F47.quest_subtitle: "Duplicação compacta"
 	quest.744A53A16AA14F47.title: "Pulverizador"
-	quest.747A87616A37CDE3.quest_desc: ["O &eFarmer's Delight&r tem refeições que alimentam muito mais. Comece pela panela."]
+	quest.747A87616A37CDE3.quest_desc: ["O &eFarmer's Delight&r tem refeições que alimentam muito mais e dão buffs de conforto. Comece pela panela."]
+	quest.747A87616A37CDE3.quest_subtitle: "Farmer's Delight"
 	quest.747A87616A37CDE3.title: "Comida de verdade"
+	quest.754BD0399A95F716.quest_desc: ["O &eCrusher&r tritura clumps em dirty dusts (parte do processo 3x+) e transforma plantas, sementes e comida em &eBio Fuel&r — base para o gerador de &eEtileno&r!"]
+	quest.754BD0399A95F716.quest_subtitle: "Tritura clumps e gera Bio Fuel"
+	quest.754BD0399A95F716.title: "Crusher \\& Bio Fuel"
 	quest.75A2F4E2F3508394.quest_desc: ["Coloque a roda na água corrente: ela gira para sempre. Mais rodas = mais força (stress)."]
+	quest.75A2F4E2F3508394.quest_subtitle: "Rotação infinita"
 	quest.75A2F4E2F3508394.title: "Roda d'água"
+	quest.763365C4EEFB9A67.quest_desc: ["Dentro da turbina: coloque o &eMancal de Rotor&r numa parede, estenda o &eEixo de Rotor&r até o lado oposto e encaixe &ePás de Rotor&r nele.", "Envolva a ponta do eixo com anéis de blocos condutores (ferro, ouro, diamante, esmeralda ou platina) como &ebobinas&r para gerar FE — e veja o rotor girar animado pelo vidro!"]
+	quest.763365C4EEFB9A67.quest_subtitle: "Pás + blocos de bobina"
+	quest.763365C4EEFB9A67.title: "Rotor \\& Bobinas da Turbina"
+	quest.76906889721BDDC0.quest_desc: ["Por padrão, uma rede ME sem Controller só guarda &e800 AE&r de reserva — redes maiores podem piscar e desligar ao puxar itens!", "Coloque uma &eME Energy Cell&r em qualquer ponto do cabo para adicionar &e200k AE&r de reserva (não ocupa canal!)."]
+	quest.76906889721BDDC0.quest_subtitle: "Evita quedas da rede"
+	quest.76906889721BDDC0.title: "ME Energy Cell (Buffer)"
 	quest.76F6D99A51ABF4C8.quest_desc: ["A &eSource&r é a energia da magia. Guarde num &eSource Jar&r.", "Os &eSourcelinks&r geram source: o Agronomic com plantas crescendo, o Volcanic queimando combustível, o Vitalic com mobs."]
+	quest.76F6D99A51ABF4C8.quest_subtitle: "Energia mágica"
 	quest.76F6D99A51ABF4C8.title: "Gerando source"
+	quest.76FB3C19ECC20A3F.quest_desc: ["Versões muito mais rápidas e espaçosas das máquinas do AE2:", "&eExtended Inscriber&r (4 receitas paralelas), &eExtended Pattern Provider&r (36 padrões!) e &eExtended Molecular Assembler&r (8x mais rápido!)."]
+	quest.76FB3C19ECC20A3F.quest_subtitle: "4x slots e 8x velocidade"
+	quest.76FB3C19ECC20A3F.title: "ExtendedAE: Máquinas Estendidas"
 	quest.78382D3A00A7E088.quest_desc: ["Queima qualquer combustível de fornalha a &e40 FE/t&r: um carvão dá 32.000 FE. Para quando enche, sem desperdiçar."]
+	quest.78382D3A00A7E088.quest_subtitle: "40 FE/t sem desperdício"
 	quest.78382D3A00A7E088.title: "Gerador a Combustão"
-	quest.7994335CB2E15C30.quest_desc: ["Feita só na &eFundidora de Ligas&r: Lingote Voltaico + ouro + redstone. É uma liga, como as do Mekanism: não tem pó nem sai da fornalha.", "É o material do nível avançado (Fornalha Elétrica, Acumulador Avançado, melhorias)."]
+	quest.7896CDDDDD696464.quest_desc: ["Desmonte equipamentos com afixos na &eSalvaging Table&r para ganhar materiais de raridade (Comum até Mítico).", "Para fazer &eGem Dust&r: jogue gemas no chão e derrube uma &ebigorna&r em cima delas!"]
+	quest.7896CDDDDD696464.quest_subtitle: "Recicle loot e triture gemas"
+	quest.7896CDDDDD696464.title: "Salvaging Table \\& Gem Dust"
+	quest.78F0066B1D8D14EA.quest_desc: ["&eDimensional Chest&r e &eDimensional Tank&r compartilham o mesmo inventário em qualquer lugar e dimensão conforme a combinação de 3 cores no topo!"]
+	quest.78F0066B1D8D14EA.quest_subtitle: "Baús e tanques interdimensionais"
+	quest.78F0066B1D8D14EA.title: "DimStorage"
+	quest.7994335CB2E15C30.quest_desc: ["Feita só na &eFundidora de Ligas&r: Lingote Voltaico + ouro + redstone. É uma liga, como as do Mekanism: não tem pó nem sai da fornalha.", "É o material do nível avançado (Fornalha Elétrica, Acumulador Avançado, melhorias e chips do Bubie)."]
+	quest.7994335CB2E15C30.quest_subtitle: "Tier avançado Voltaic"
 	quest.7994335CB2E15C30.title: "Liga Galvânica"
-	quest.79F7FBA630F2189E.quest_desc: ["Derrote &eMaledictus&r na Frosted Prison (Overworld) para conquistar o &eCursium Ingot&r."]
+	quest.79F7FBA630F2189E.quest_desc: ["Use o &eEye of Curse&r em biomas nevados para achar a &eFrosted Prison&r.", "Derrote &eMaledictus&r e conquiste o &eCursium Ingot&r!"]
+	quest.79F7FBA630F2189E.quest_subtitle: "Frosted Prison (Overworld)"
 	quest.79F7FBA630F2189E.title: "Maledictus"
+	quest.7AF167831EBAE254.quest_desc: ["O mod tem blocos super precisos para automatizar qualquer mod: &eBlock Breaker&r, &eBlock Placer&r, &eClicker&r (simula clique com ferramentas!) e &eItem Collector&r.", "Perfeitos para automatizar as próprias Goos!"]
+	quest.7AF167831EBAE254.quest_subtitle: "Breaker, Placer, Clicker e Coletor"
+	quest.7AF167831EBAE254.title: "Máquinas de Automação Dire"
+	quest.7B1726F57CDA8690.quest_desc: ["O topo do Powah: &eEsmeraldas&r viram &eSpirited Crystal&r; &eNether Star + Redstone Blocks + Blazing Crystal&r fazem &eNitro Crystal&r!", "No tier Nitro, até um Thermo Generator ou Energizing Rod entrega números absurdos."]
+	quest.7B1726F57CDA8690.quest_subtitle: "Topo do Powah"
+	quest.7B1726F57CDA8690.title: "Spirited \\& Nitro"
+	quest.7B9F2F6D7882CAB7.quest_desc: ["Os &eRings of Discount&r (Lesser / Greater) reduzem o custo de mana de todo feitiço e aumentam a mana máxima. Use dois nos slots de anel!"]
+	quest.7B9F2F6D7882CAB7.quest_subtitle: "Feitiços mais baratos"
+	quest.7B9F2F6D7882CAB7.title: "Anéis de Desconto"
 	quest.7BE658401325C6B3.quest_desc: ["Um &eFluid Tank&r com Blaze Burners embaixo vira caldeira; o &eSteam Engine&r em cima dá muita força. É a energia forte do Create."]
+	quest.7BE658401325C6B3.quest_subtitle: "Energia máxima do Create"
 	quest.7BE658401325C6B3.title: "Motor a vapor"
-	quest.7DF066788A2A1F25.quest_desc: ["As fornalhas do &eIron Furnaces&r são mais rápidas e gastam menos combustível. Dá para melhorar depois sem quebrar."]
+	quest.7CCCA1A4E47E284B.quest_desc: ["O pack inclui &eCreeper Overhaul&r e &eEnderman Overhaul&r, com variantes únicas em cada bioma.", "Derrote &e15 Creepers&r e &e15 Endermen&r (os vanilla contam; fique de olho nas variantes especiais também!)."]
+	quest.7CCCA1A4E47E284B.quest_subtitle: "15 Creepers + 15 Endermen"
+	quest.7CCCA1A4E47E284B.title: "Creepers \\& Endermen"
+	quest.7CDC48DF2B49EC15.quest_desc: ["Cuidado ao abrir baús solitários em acampamentos subterrâneos: alguns são &eMimics&r do mod &eArtifacts&r!", "Derrote um Mimic para garantir um Artifact!"]
+	quest.7CDC48DF2B49EC15.quest_subtitle: "Drop garantido de Artifact"
+	quest.7CDC48DF2B49EC15.title: "Armadilha: Mímico!"
+	quest.7DF066788A2A1F25.quest_desc: ["As fornalhas do &eIron Furnaces&r são mais rápidas e gastam menos combustível. Dá para melhorar depois sem quebrar usando kits de upgrade."]
+	quest.7DF066788A2A1F25.quest_subtitle: "Iron Furnaces"
 	quest.7DF066788A2A1F25.title: "Fornalha melhor"
-	quest.7F5413F8EFFC43E8.quest_desc: ["O &eEntregador&r esvazia os baús, funis e saídas de fornalha da área dele e leva tudo para o baú dele.", "Use para trazer a madeira do Lenhador até a base, ou para alimentar o &eConstrutor&r: se o baú de destino é de um Construtor, ele leva só o que a planta ainda precisa."]
+	quest.7F5413F8EFFC43E8.quest_desc: ["O &eEntregador&r esvazia os baús, funis e saídas de fornalha da área dele e leva tudo para o baú dele (ou organiza baús marcados com Item Frames).", "Use para trazer a madeira do Lenhador até a base, ou para alimentar o &eConstrutor&r: se o baú de destino é de um Construtor, ele leva só o que a planta ainda precisa."]
+	quest.7F5413F8EFFC43E8.quest_subtitle: "Coleta e organização"
 	quest.7F5413F8EFFC43E8.title: "Bubie Entregador"
+	quest.7F6090048A688AE5.quest_desc: ["O &ePlant Sower&r planta e o &ePlant Gatherer&r colhe automaticamente (árvores, trigo e até sementes do Mystical Agriculture) gerando também &eSludge&r!"]
+	quest.7F6090048A688AE5.quest_subtitle: "Colheita automática"
+	quest.7F6090048A688AE5.title: "Plant Sower \\& Gatherer"
 	reward_table.227AC615E7F235E4.title: "Sorteio: Básico"
+	reward_table.30797294C7A9DEA4.title: "Sorteio: Automação \\& Logística"
 	reward_table.3762B6C16AF14BB1.title: "Sorteio: Mekanism"
+	reward_table.3F82A003092DF540.title: "Sorteio: Just Reactors"
+	reward_table.41D5DC0CBEECA093.title: "Sorteio: AE2 Avançado"
 	reward_table.51C9C34D6D66E89A.title: "Sorteio: Energia"
+	reward_table.5D2DF36DFC907394.title: "Sorteio: Exploração \\& Caçadas"
 	reward_table.5D5D4FF3EDE6B45D.title: "Sorteio: Voltaic Dynamics"
 	reward_table.617213E1FA0BDFC7.title: "Sorteio: Ars Nouveau"
+	reward_table.634D945775D72D5A.title: "Sorteio: Apotheosis"
+	reward_table.666CD2E3B27AB7C5.title: "Sorteio: Energia Avançada"
 	reward_table.66F46B4A4DF21765.title: "Sorteio: Applied Energistics"
 	reward_table.738CF89FCB721C3C.title: "Sorteio: Create"
 	reward_table.754B6DD54D86EF33.title: "Sorteio: Mystical Agriculture"
+	task.18009FA89B1AC0DF.title: "Visitar The Bumblezone"
+	task.1B1FB7E01C4EACFA.title: "Entrar no The End"
+	task.24194F36A82B8546.title: "Encontrar Monumento Oceânico"
+	task.3BAEF225A1F4921D.title: "Entrar no Nether"
+	task.6B75CA9F27BAB59D.title: "Encontrar Fortaleza do Nether"
 }

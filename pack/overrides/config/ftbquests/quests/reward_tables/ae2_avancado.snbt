@@ -1,0 +1,19 @@
+{
+	icon: { id: "ftbquests:lootcrate" }
+	id: "41D5DC0CBEECA093"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ id: "62DF06E6FA21C148", item: { count: 8, id: "ae2:fluix_smart_dense_cable" }, weight: 3.0f }
+		{ id: "295E6E4722B4AD03", item: { count: 16, id: "ae2:blank_pattern" }, weight: 3.0f }
+		{ id: "5F4FEF8450CC5AA1", item: { count: 4, id: "ae2:speed_card" }, weight: 2.0f }
+		{ id: "124D0C100B95E27A", item: { count: 4, id: "ae2:capacity_card" }, weight: 2.0f }
+		{ id: "66A052E5C9C31B0D", item: { count: 2, id: "ae2:cell_component_4k" }, weight: 2.0f }
+		{ id: "79CF4FA739A3315A", item: { count: 1, id: "ae2:cell_component_16k" }, weight: 1.0f }
+		{ id: "1FC5BA6050ACEAA7", item: { count: 4, id: "extendedae:entro_crystal" }, weight: 2.0f }
+		{ id: "2FACE00F60C28F57", item: { count: 8, id: "ae2:engineering_processor" }, weight: 2.0f }
+		{ id: "2E39C4BF82DD5E74", item: { count: 8, id: "ae2:calculation_processor" }, weight: 2.0f }
+		{ id: "162CCB8D4A7F3E0D", item: { count: 2, id: "ae2:pattern_provider" }, weight: 1.0f }
+		{ id: "4A91B5E11AD5B5A4", item: { count: 2, id: "ae2:molecular_assembler" }, weight: 1.0f }
+	]
+}

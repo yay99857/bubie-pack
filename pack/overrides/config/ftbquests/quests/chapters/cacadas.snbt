@@ -1,0 +1,110 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cacadas"
+	group: "16351D13CC8CFAD4"
+	icon: { id: "minecraft:netherite_sword" }
+	id: "198A992ECC0B633B"
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			id: "208B69A97D366FCC"
+			rewards: [{ id: "471AC64EDED5EF76", type: "xp", xp: 30 }]
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{ id: "2D6B5BE4BB48CE89", type: "checkmark" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["208B69A97D366FCC"]
+			id: "231CBFAA38A7B955"
+			rewards: [{ id: "360EFF53F9CA3E81", type: "xp", xp: 60 }, { id: "55AB7FB89B2E03A1", table_id: 6714290273193587604L, type: "random" }]
+			tasks: [{ entity: "minecraft:zombie", id: "1F2922567AAF754D", type: "kill", value: 25L }, { entity: "minecraft:skeleton", id: "697C0F0D2A83AA7D", type: "kill", value: 25L }]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["208B69A97D366FCC"]
+			id: "7CCCA1A4E47E284B"
+			rewards: [{ id: "397624E1A6E181CF", type: "xp", xp: 120 }, { id: "6A64229EAD8D4E1E", table_id: 6714290273193587604L, type: "random" }]
+			tasks: [{ entity: "minecraft:creeper", id: "12357337158A5966", type: "kill", value: 15L }, { entity: "minecraft:enderman", id: "2B30E788D19BEDFA", type: "kill", value: 15L }]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["231CBFAA38A7B955"]
+			id: "7CDC48DF2B49EC15"
+			optional: true
+			rewards: [{ id: "328A8C82600121F2", type: "xp", xp: 120 }, { id: "74893AED972EEB67", table_id: 6714290273193587604L, type: "random" }]
+			tasks: [{ entity: "artifacts:mimic", id: "46355E989ADBA589", type: "kill", value: 1L }]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["208B69A97D366FCC"]
+			id: "180DCE924296BB4C"
+			rewards: [{ id: "500C50471D5A90BA", type: "xp", xp: 120 }, { id: "6BC20BE69F412100", table_id: 6714290273193587604L, type: "random" }]
+			tasks: [{ dimension: "minecraft:the_nether", id: "3BAEF225A1F4921D", type: "dimension" }, { entity: "minecraft:blaze", id: "6C0EFDFBB82DA324", type: "kill", value: 12L }]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["180DCE924296BB4C"]
+			id: "3B06DF23195FB190"
+			rewards: [{ id: "26634DEA7CD687C8", type: "xp", xp: 120 }, { id: "79FD742A46B64077", table_id: 6714290273193587604L, type: "random" }]
+			tasks: [{ id: "6B75CA9F27BAB59D", structure: "betterfortresses:fortress", type: "structure" }, { entity: "minecraft:wither_skeleton", id: "5503650CDA642340", type: "kill", value: 15L }]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3B06DF23195FB190"]
+			id: "5695809D980C9476"
+			rewards: [{ id: "5AC865EBB52ED5E2", type: "xp_levels", xp_levels: 5 }, { id: "4D721CB2DBA42D66", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ entity: "minecraft:wither", id: "28CD671D49AE0232", type: "kill", value: 1L }]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["208B69A97D366FCC"]
+			id: "2F9AAD561E2EB48B"
+			rewards: [{ id: "23703B310B21AAB0", type: "xp_levels", xp_levels: 5 }, { id: "1297326F9E98939A", table_id: 6714290273193587604L, type: "random" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ dimension: "minecraft:the_end", id: "1B1FB7E01C4EACFA", type: "dimension" }, { entity: "minecraft:ender_dragon", id: "36F0CDF9160C109A", type: "kill", value: 1L }]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["208B69A97D366FCC"]
+			id: "367B5B991BD9E50A"
+			rewards: [{ id: "663D35C2E885AFCF", type: "xp_levels", xp_levels: 5 }, { id: "1D4D6E865C62B723", item: { count: 8, id: "minecraft:echo_shard" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ entity: "minecraft:warden", id: "2238592E17EF66E0", type: "kill", value: 1L }]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["208B69A97D366FCC"]
+			id: "6B4E6A40AFA2F002"
+			rewards: [{ id: "1A10D4B9AC7D74D4", type: "xp", xp: 250 }, { id: "3C9629AD1068E554", table_id: 6714290273193587604L, type: "random" }]
+			tasks: [{ id: "24194F36A82B8546", structure: "betteroceanmonuments:ocean_monument", type: "structure" }, { entity: "minecraft:elder_guardian", id: "1F8855A2CA078AFB", type: "kill", value: 1L }]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5695809D980C9476", "2F9AAD561E2EB48B", "367B5B991BD9E50A", "6B4E6A40AFA2F002"]
+			id: "126A8F1A8DDF47C3"
+			rewards: [{ id: "6C535BA9E8091B02", type: "xp_levels", xp_levels: 15 }, { id: "58F477ABDCA3C5A1", item: { count: 2, id: "minecraft:totem_of_undying" }, type: "item" }, { id: "58A67D9F1EC03793", item: { count: 2, id: "minecraft:enchanted_golden_apple" }, type: "item" }]
+			shape: "gear"
+			size: 1.6d
+			tasks: [{ id: "50E9AD4AD515C5DF", type: "checkmark" }]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

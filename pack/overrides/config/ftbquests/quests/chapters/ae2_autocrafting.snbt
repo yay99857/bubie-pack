@@ -2,11 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ae2_autocrafting"
-	group: ""
+	group: "63B4340B36F22245"
 	icon: { id: "ae2:pattern_provider" }
 	id: "3D3DA9CC07FFAF31"
-	order_index: 5
-	quest_links: [ ]
+	order_index: 13
+	quest_links: [
+		{ id: "25E52D73589248A2", linked_quest: "3A31F520128A4250", x: -2.5d, y: 0.0d }
+	]
 	quests: [
 		{
 			dependencies: ["3A31F520128A4250"]
@@ -21,7 +23,7 @@
 		{
 			dependencies: ["4D95D207050A26CE"]
 			id: "1B2B1B42332B19F0"
-			rewards: [{ id: "1BAA4D8637431765", type: "xp", xp: 30 }, { id: "5A561C2A2B4A23DE", table_id: 7418672453065512805L, type: "random" }]
+			rewards: [{ id: "1BAA4D8637431765", type: "xp", xp: 30 }, { id: "5A561C2A2B4A23DE", table_id: 4743939729805582483L, type: "random" }]
 			tasks: [{ count: 16L, id: "7E6B0624B0A31058", item: { count: 1, id: "ae2:fluix_smart_cable" }, type: "item" }, { count: 2L, id: "6E4A30EC6B03B728", item: { count: 1, id: "ae2:fluix_smart_dense_cable" }, type: "item" }]
 			x: 2.5d
 			y: -1.5d
@@ -29,7 +31,7 @@
 		{
 			dependencies: ["4D95D207050A26CE"]
 			id: "36057E15D36413C6"
-			rewards: [{ id: "2C336F6FDAFCC8D0", type: "xp", xp: 30 }, { id: "26AA7B3D5727AFBC", table_id: 7418672453065512805L, type: "random" }]
+			rewards: [{ id: "2C336F6FDAFCC8D0", type: "xp", xp: 30 }, { id: "26AA7B3D5727AFBC", table_id: 4743939729805582483L, type: "random" }]
 			tasks: [{ id: "188DDD38638CDC40", item: { count: 1, id: "ae2:item_storage_cell_4k" }, type: "item" }]
 			x: 2.5d
 			y: 1.5d
@@ -62,7 +64,7 @@
 		{
 			dependencies: ["11037745952DD9D7"]
 			id: "3D8AC49B4698398D"
-			rewards: [{ id: "61B049AE21E40F23", type: "xp", xp: 60 }, { id: "149A2A2FAB6B94C5", table_id: 7418672453065512805L, type: "random" }]
+			rewards: [{ id: "61B049AE21E40F23", type: "xp", xp: 60 }, { id: "149A2A2FAB6B94C5", table_id: 4743939729805582483L, type: "random" }]
 			tasks: [{ id: "1B003C3D9CCA701B", item: { count: 1, id: "ae2:interface" }, type: "item" }]
 			x: 10.0d
 			y: 1.5d
@@ -70,7 +72,7 @@
 		{
 			dependencies: ["3457838A848F2CC7"]
 			id: "6A1458CF5765B38A"
-			rewards: [{ id: "2CB4356337B3F221", type: "xp", xp: 30 }, { id: "35625AA4E4C44C95", table_id: 7418672453065512805L, type: "random" }]
+			rewards: [{ id: "2CB4356337B3F221", type: "xp", xp: 30 }, { id: "35625AA4E4C44C95", table_id: 4743939729805582483L, type: "random" }]
 			tasks: [{ id: "1F5B24B183CD279B", item: { count: 1, id: "ae2:import_bus" }, type: "item" }, { id: "767526461CFD3826", item: { count: 1, id: "ae2:export_bus" }, type: "item" }, { id: "6A11321DD4209DFF", item: { count: 1, id: "ae2:storage_bus" }, type: "item" }]
 			x: 10.0d
 			y: -1.5d
@@ -82,6 +84,66 @@
 			tasks: [{ id: "650BEF01BF9C7A53", item: { count: 1, id: "ae2:wireless_access_point" }, type: "item" }, { id: "792D95758878E9D3", item: { count: 1, id: "ae2:wireless_terminal" }, type: "item" }]
 			x: 12.5d
 			y: 0.0d
+		}
+		{
+			dependencies: ["4B7B69D8021B7C8E"]
+			id: "3FA4977BC7641D04"
+			rewards: [{ id: "693AB4F13D73E1C8", type: "xp", xp: 250 }, { id: "5C91E3F5CBCA84D4", table_id: 4743939729805582483L, type: "random" }]
+			tasks: [{ id: "7D6A674C5A566BE1", item: { count: 1, id: "aeinfinitybooster:infinity_card" }, type: "item" }, { id: "1A2AEC05A3EEEFB3", item: { count: 1, id: "aeinfinitybooster:dimension_card" }, type: "item" }]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A1458CF5765B38A"]
+			id: "308B91702AD440E9"
+			optional: true
+			rewards: [{ id: "2E2E5D3775C85FF1", type: "xp", xp: 120 }, { id: "73B3953EB2220E96", table_id: 4743939729805582483L, type: "random" }]
+			tasks: [{ id: "1DF618D6E8FB5078", item: { count: 1, id: "merequester:requester" }, type: "item" }]
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["11037745952DD9D7"]
+			id: "76FB3C19ECC20A3F"
+			rewards: [{ id: "139C4A697EA63BC5", type: "xp", xp: 120 }, { id: "117D687053B2DCAC", table_id: 4743939729805582483L, type: "random" }]
+			tasks: [{ id: "114D55785332CFE2", item: { count: 1, id: "extendedae:ex_inscriber" }, type: "item" }, { id: "4955BD4326589DEC", item: { count: 1, id: "extendedae:ex_pattern_provider" }, type: "item" }, { id: "310374BF32CCB6D2", item: { count: 1, id: "extendedae:ex_molecular_assembler" }, type: "item" }]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["76FB3C19ECC20A3F"]
+			id: "15B1C3D5CAF134C5"
+			rewards: [{ id: "3B41083A9B5BF2A1", type: "xp", xp: 120 }, { id: "17AD18C2389494BF", table_id: 4743939729805582483L, type: "random" }]
+			tasks: [{ count: 2L, id: "16E2AD6A5E5BC617", item: { count: 1, id: "extendedae:wireless_connect" }, type: "item" }, { id: "5ACE5F7DE38AF8E2", item: { count: 1, id: "extendedae:crystal_assembler" }, type: "item" }]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["15B1C3D5CAF134C5"]
+			id: "398BC9D80E302E37"
+			rewards: [{ id: "116FB3A571D01FD0", type: "xp", xp: 120 }, { id: "60D74785C76ED6D9", table_id: 4743939729805582483L, type: "random" }]
+			tasks: [{ id: "1CB89DBC6FD73DC5", item: { count: 1, id: "advanced_ae:reaction_chamber" }, type: "item" }, { count: 4L, id: "1A61EF17FB32A2FB", item: { count: 1, id: "advanced_ae:quantum_alloy" }, type: "item" }]
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["398BC9D80E302E37"]
+			id: "62119C79D99A224A"
+			rewards: [{ id: "7B51E87B3FBBCFF9", type: "xp_levels", xp_levels: 5 }, { id: "18B1B18892C7BAF2", table_id: 4743939729805582483L, type: "random" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ id: "1789DA6733E43E54", item: { count: 1, id: "advanced_ae:quantum_core" }, type: "item" }, { id: "2501A13045059761", item: { count: 1, id: "advanced_ae:quantum_crafter" }, type: "item" }]
+			x: 15.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["36057E15D36413C6"]
+			id: "4D0AA5B0FCBBAB88"
+			optional: true
+			rewards: [{ id: "700E09AFA101B46A", type: "xp", xp: 120 }, { id: "360E9883062A61C8", table_id: 4743939729805582483L, type: "random" }]
+			tasks: [{ id: "6B0308B5F62F9087", item: { count: 1, id: "megacells:bulk_item_cell" }, type: "item" }, { id: "1AB3A724963DA2A3", item: { count: 1, id: "megacells:item_storage_cell_1m" }, type: "item" }]
+			x: 5.0d
+			y: 4.0d
 		}
 	]
 }

@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "endgame"
-	group: ""
+	group: "16351D13CC8CFAD4"
 	icon: { id: "cataclysm:ignitium_ingot" }
 	id: "5A93EDE765A7D586"
-	order_index: 12
+	order_index: 21
 	quest_links: [ ]
 	quests: [
 		{
@@ -20,7 +20,7 @@
 		{
 			dependencies: ["2F461FA2B097AF7A"]
 			id: "1180BD99A9BD2DC7"
-			rewards: [{ id: "611132F8CDDDC86A", type: "xp", xp: 60 }]
+			rewards: [{ id: "611132F8CDDDC86A", type: "xp", xp: 60 }, { id: "763A88A8A2104A7B", table_id: 6714290273193587604L, type: "random" }]
 			tasks: [{ id: "76FE7629BE45B741", item: { count: 1, id: "cataclysm:flame_eye" }, type: "item" }]
 			x: -2.5d
 			y: 0.0d
@@ -28,39 +28,91 @@
 		{
 			dependencies: ["1180BD99A9BD2DC7"]
 			id: "1EAD54CDB628DDD9"
-			rewards: [{ id: "21E3B821A8702470", type: "xp", xp: 250 }, { id: "1DAF8C1E940E614D", item: { count: 4, id: "minecraft:netherite_scrap" }, type: "item" }]
-			tasks: [{ id: "6DF5A1B4D6434483", item: { count: 1, id: "cataclysm:monstrous_horn" }, type: "item" }]
+			rewards: [{ id: "53D249D797C7DBEB", type: "xp_levels", xp_levels: 5 }, { id: "1DAF8C1E940E614D", item: { count: 4, id: "minecraft:netherite_scrap" }, type: "item" }]
+			tasks: [{ entity: "cataclysm:netherite_monstrosity", id: "6DF5A1B4D6434483", type: "kill", value: 1L }, { id: "5E193681162D699F", item: { count: 1, id: "cataclysm:monstrous_horn" }, type: "item" }]
 			x: -5.0d
-			y: -2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1180BD99A9BD2DC7"]
 			id: "2C7301DAEEFA4125"
-			rewards: [{ id: "1412395D40C96F44", type: "xp", xp: 250 }, { id: "6A18032FDDAB9D58", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }]
-			tasks: [{ id: "13BA6432B71E2ED5", item: { count: 1, id: "cataclysm:ignitium_ingot" }, type: "item" }]
+			rewards: [{ id: "1CEAF5EAEE12F3C1", type: "xp_levels", xp_levels: 5 }, { id: "6A18032FDDAB9D58", item: { count: 1, id: "minecraft:netherite_ingot" }, type: "item" }]
+			tasks: [{ entity: "cataclysm:ignis", id: "13BA6432B71E2ED5", type: "kill", value: 1L }, { id: "6CCC108FD1A26414", item: { count: 1, id: "cataclysm:ignitium_ingot" }, type: "item" }]
 			x: -5.0d
-			y: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["1180BD99A9BD2DC7"]
 			id: "6436B21E3DA9DEA1"
-			rewards: [{ id: "6956C5FFF80FDF2E", type: "xp", xp: 250 }, { id: "7E533B15E4FB9B8A", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }]
-			tasks: [{ id: "733C48FFC6A2E39C", item: { count: 1, id: "cataclysm:witherite_ingot" }, type: "item" }]
+			rewards: [{ id: "6B38AF3429E99A3A", type: "xp_levels", xp_levels: 5 }, { id: "7E533B15E4FB9B8A", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }]
+			tasks: [{ entity: "cataclysm:the_harbinger", id: "733C48FFC6A2E39C", type: "kill", value: 1L }, { id: "1319CD983456C0C7", item: { count: 1, id: "cataclysm:witherite_ingot" }, type: "item" }]
 			x: -5.0d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1180BD99A9BD2DC7"]
 			id: "79F7FBA630F2189E"
-			rewards: [{ id: "1E91FD2A29D3A92E", type: "xp", xp: 250 }, { id: "160C71AF496712B4", item: { count: 2, id: "minecraft:diamond_block" }, type: "item" }]
-			tasks: [{ id: "171B4CB18C950C82", item: { count: 1, id: "cataclysm:cursium_ingot" }, type: "item" }]
+			rewards: [{ id: "37F340417A28B6C8", type: "xp_levels", xp_levels: 5 }, { id: "160C71AF496712B4", item: { count: 2, id: "minecraft:diamond_block" }, type: "item" }]
+			tasks: [{ entity: "cataclysm:maledictus", id: "171B4CB18C950C82", type: "kill", value: 1L }, { id: "33B39A39C12630DE", item: { count: 1, id: "cataclysm:cursium_ingot" }, type: "item" }]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1180BD99A9BD2DC7"]
+			id: "1602FE7CB2792A73"
+			rewards: [{ id: "382FAAB9D66A9651", type: "xp_levels", xp_levels: 5 }, { id: "7BC4C1DE4FABD912", item: { count: 4, id: "minecraft:shulker_shell" }, type: "item" }]
+			tasks: [{ entity: "cataclysm:ender_guardian", id: "6820CB2FCCFD346B", type: "kill", value: 1L }, { id: "13DA805A61CE72BC", item: { count: 1, id: "cataclysm:gauntlet_of_guard" }, type: "item" }]
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1180BD99A9BD2DC7"]
+			id: "6DD274BE09F27D35"
+			rewards: [{ id: "18FB6B156DBBD085", type: "xp_levels", xp_levels: 5 }, { id: "34380411E6648734", item: { count: 2, id: "minecraft:heart_of_the_sea" }, type: "item" }]
+			tasks: [{ entity: "cataclysm:the_leviathan", id: "13398979C173E6C0", type: "kill", value: 1L }, { id: "1F8EC826D4CB3DCE", item: { count: 1, id: "cataclysm:tidal_claws" }, type: "item" }]
+			x: -7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1180BD99A9BD2DC7"]
+			id: "1AA3AA47CE5138B1"
+			rewards: [{ id: "19C483A683A539C1", type: "xp_levels", xp_levels: 5 }, { id: "117832DFAE58A2F8", item: { count: 4, id: "minecraft:gold_block" }, type: "item" }]
+			tasks: [{ entity: "cataclysm:ancient_remnant", id: "6623E7181D7F1B16", type: "kill", value: 1L }, { id: "1015C8D206133D53", item: { count: 1, id: "cataclysm:remnant_skull" }, type: "item" }]
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1180BD99A9BD2DC7"]
+			id: "234AA65D169E0C1B"
+			rewards: [{ id: "5957C484BB6992C6", type: "xp_levels", xp_levels: 5 }, { id: "5E4F6F262B89B952", item: { count: 4, id: "minecraft:emerald_block" }, type: "item" }]
+			tasks: [{ entity: "cataclysm:scylla", id: "155D3574DE5510DD", type: "kill", value: 1L }, { id: "110AAA6C6B26F3BF", item: { count: 1, id: "cataclysm:essence_of_the_storm" }, type: "item" }]
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1180BD99A9BD2DC7"]
+			id: "528919E421293ABD"
+			optional: true
+			rewards: [{ id: "41786373769770BC", type: "xp", xp: 120 }, { id: "5E2A5EAD70002911", table_id: 6714290273193587604L, type: "random" }]
+			tasks: [{ id: "11CF5F21A31FBE65", item: { count: 1, id: "cataclysm:mechanical_fusion_anvil" }, type: "item" }]
 			x: -2.5d
-			y: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1EAD54CDB628DDD9", "2C7301DAEEFA4125", "6436B21E3DA9DEA1", "79F7FBA630F2189E", "1602FE7CB2792A73", "6DD274BE09F27D35", "1AA3AA47CE5138B1", "234AA65D169E0C1B"]
+			id: "1D6F538D593C14F7"
+			optional: true
+			rewards: [{ id: "18319048660FB1A9", type: "xp_levels", xp_levels: 25 }, { id: "497C7F0A08B5F5ED", item: { count: 2, id: "minecraft:netherite_block" }, type: "item" }, { id: "4748D9E4B5C3FF40", item: { count: 2, id: "cataclysm:ignitium_ingot" }, type: "item" }]
+			shape: "gear"
+			size: 1.8d
+			tasks: [{ id: "3B16F5521D036C6A", type: "checkmark" }]
+			x: -10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2F461FA2B097AF7A"]
 			id: "5BCC4375D259DB8A"
-			rewards: [{ id: "705EB610C664F8A1", type: "xp", xp: 500 }, { id: "44B5727518EDF030", item: { count: 2, id: "minecraft:nether_star" }, type: "item" }]
+			rewards: [{ id: "171440D255C4D393", type: "xp_levels", xp_levels: 10 }, { id: "44B5727518EDF030", item: { count: 2, id: "minecraft:nether_star" }, type: "item" }]
 			size: 1.3d
 			tasks: [{ count: 4L, id: "1101AF60112A2809", item: { count: 1, id: "create:precision_mechanism" }, type: "item" }, { id: "6AC3BAC49A660039", item: { count: 1, id: "mekanism:digital_miner" }, type: "item" }, { id: "2A19C08B62169AD9", item: { count: 1, id: "ae2:controller" }, type: "item" }, { id: "5EAA73FB1992CF45", item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }, type: "item" }, { id: "7177DFDEF1776B90", item: { count: 1, id: "voltaicdynamics:advanced_accumulator" }, type: "item" }, { id: "43078441F4C5748D", item: { count: 1, id: "bubie:bubie_station" }, type: "item" }]
 			x: 2.5d
@@ -69,7 +121,7 @@
 		{
 			dependencies: ["5BCC4375D259DB8A", "1EAD54CDB628DDD9", "2C7301DAEEFA4125", "6436B21E3DA9DEA1", "79F7FBA630F2189E"]
 			id: "5602B457C5ED18E2"
-			rewards: [{ id: "4348219E842D396A", type: "xp", xp: 1000 }, { id: "76E37A87E80956A9", item: { count: 1, id: "bubie:bubie" }, type: "item" }, { id: "3ABFCA1727143BDD", item: { count: 4, id: "minecraft:nether_star" }, type: "item" }]
+			rewards: [{ id: "77547718CF11EB86", type: "xp_levels", xp_levels: 30 }, { id: "76E37A87E80956A9", item: { count: 1, id: "bubie:bubie" }, type: "item" }, { id: "3ABFCA1727143BDD", item: { count: 4, id: "minecraft:nether_star" }, type: "item" }]
 			shape: "gear"
 			size: 2.0d
 			tasks: [{ id: "6CB56C774D26362B", item: { count: 1, id: "cataclysm:ignitium_ingot" }, type: "item" }, { id: "104C9B1DDFE9DC9F", item: { count: 1, id: "cataclysm:witherite_ingot" }, type: "item" }, { id: "445F9E3DDCFE1337", item: { count: 1, id: "cataclysm:cursium_ingot" }, type: "item" }, { id: "37799ABA373E616D", item: { count: 1, id: "cataclysm:monstrous_horn" }, type: "item" }, { count: 2L, id: "4367366E13006B7A", item: { count: 1, id: "minecraft:nether_star" }, type: "item" }, { id: "292ED5EF3AC5471E", item: { count: 1, id: "bubie:bubie" }, type: "item" }]

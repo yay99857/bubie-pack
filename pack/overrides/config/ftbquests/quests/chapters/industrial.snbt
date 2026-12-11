@@ -1,0 +1,88 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "industrial"
+	group: "15855BC8570BDC78"
+	icon: { id: "industrialforegoing:machine_frame_pity" }
+	id: "4F243FCC83A58DE5"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5BEA60D610991B6B"
+			rewards: [{ id: "15A5CA165DF716B7", type: "xp", xp: 60 }, { id: "3685776C91CEC1BD", item: { count: 8, id: "industrialforegoing:plastic" }, type: "item" }]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{ id: "1D2C2601D51699F1", item: { count: 1, id: "industrialforegoing:fluid_extractor" }, type: "item" }, { id: "76D3B31B94B90D2B", item: { count: 1, id: "industrialforegoing:latex_processing_unit" }, type: "item" }, { count: 8L, id: "5C5BE1D59FFFBC2D", item: { count: 1, id: "industrialforegoing:plastic" }, type: "item" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BEA60D610991B6B"]
+			id: "5559F536AC9D699E"
+			rewards: [{ id: "1D25988315C9385D", type: "xp", xp: 120 }, { id: "3308C86D6472B681", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "124B64E434ECCF58", item: { count: 1, id: "industrialforegoing:machine_frame_pity" }, type: "item" }, { id: "3F9A5E6A2B27635C", item: { count: 1, id: "industrialforegoing:dissolution_chamber" }, type: "item" }, { id: "62DD0C2E092048BE", item: { count: 1, id: "industrialforegoing:machine_frame_simple" }, type: "item" }]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BEA60D610991B6B"]
+			id: "7F6090048A688AE5"
+			rewards: [{ id: "4EADF78B3394AA87", type: "xp", xp: 60 }, { id: "28E05027C688BAC9", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "46D5573F0D42C2A0", item: { count: 1, id: "industrialforegoing:plant_sower" }, type: "item" }, { id: "39ED96AA65DAF042", item: { count: 1, id: "industrialforegoing:plant_gatherer" }, type: "item" }]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7F6090048A688AE5", "5559F536AC9D699E"]
+			id: "64C3E5C5AB62164B"
+			rewards: [{ id: "32343831CFB5F6CD", type: "xp", xp: 120 }, { id: "69E9C95D9F9C07B5", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "46E0DC1349C3462B", item: { count: 1, id: "industrialforegoing:hydroponic_bed" }, type: "item" }]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5559F536AC9D699E"]
+			id: "1D01D8D31A38A609"
+			rewards: [{ id: "5BC7B660203C8050", type: "xp", xp: 120 }, { id: "6F5B0D662313C6F6", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "21914556672DEBE3", item: { count: 1, id: "industrialforegoing:mob_slaughter_factory" }, type: "item" }, { id: "1E9A88D657B7718D", item: { count: 1, id: "industrialforegoing:pink_slime_ingot" }, type: "item" }]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5559F536AC9D699E"]
+			id: "2ADB63BEFC6A62AA"
+			rewards: [{ id: "625C107927E7CABD", type: "xp", xp: 120 }, { id: "7ACCF16E5E132AAC", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "5BAD4A415E6F02D6", item: { count: 1, id: "industrialforegoing:mob_crusher" }, type: "item" }, { id: "16A77DF052D1CB9C", item: { count: 1, id: "industrialforegoing:mob_duplicator" }, type: "item" }]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5559F536AC9D699E"]
+			id: "16A8A42F22675EAE"
+			optional: true
+			rewards: [{ id: "7FBC4D4120C20F15", type: "xp", xp: 60 }, { id: "41EB82394EDB33A1", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "4F5B01BF47E13830", item: { count: 1, id: "industrialforegoing:enchantment_extractor" }, type: "item" }]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1D01D8D31A38A609"]
+			id: "6998CE47A056B92C"
+			rewards: [{ id: "4051BB3D4AA9566F", type: "xp", xp: 120 }, { id: "18651B9D0EADC7D9", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "3A704F7D7E2244D3", item: { count: 1, id: "industrialforegoing:ore_laser_base" }, type: "item" }, { count: 2L, id: "5149AE64795B3991", item: { count: 1, id: "industrialforegoing:laser_drill" }, type: "item" }]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1D01D8D31A38A609"]
+			id: "1BD6D8D07618A893"
+			rewards: [{ id: "34DD866F77557BA9", type: "xp", xp: 250 }, { id: "51B7D4F287F069B0", table_id: 3492948969333055140L, type: "random" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ id: "15D9BC7C17F2825F", item: { count: 1, id: "industrialforegoing:stasis_chamber" }, type: "item" }, { id: "64A0B17EDFBD30A4", item: { count: 1, id: "industrialforegoing:fluid_laser_base" }, type: "item" }, { id: "5DA6DDA6CF820802", item: { count: 1, id: "industrialforegoing:machine_frame_supreme" }, type: "item" }]
+			x: 7.5d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	icon: { id: "ftbquests:lootcrate" }
+	id: "634D945775D72D5A"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{ id: "172920017FB53383", item: { count: 8, id: "apotheosis:gem_dust" }, weight: 3.0f }
+		{ id: "510DC30180E5A64D", item: { count: 32, id: "minecraft:lapis_lazuli" }, weight: 3.0f }
+		{ id: "74BC464976FFC034", item: { count: 16, id: "minecraft:experience_bottle" }, weight: 3.0f }
+		{ id: "3E6AE1AB6CB08177", item: { count: 16, id: "minecraft:amethyst_shard" }, weight: 2.0f }
+		{ id: "1F00019628C97C82", item: { count: 16, id: "minecraft:blaze_powder" }, weight: 2.0f }
+		{ id: "665469DDC97DDC7F", item: { count: 1, id: "apotheosis:sigil_of_socketing" }, weight: 2.0f }
+		{ id: "405CA67E1DC15FC6", item: { count: 2, id: "apotheosis:sigil_of_rebirth" }, weight: 2.0f }
+		{ id: "42EF01216511475D", item: { count: 2, id: "apothic_enchanting:scrap_tome" }, weight: 2.0f }
+		{ id: "717B30DEEACC6A3D", item: { count: 1, id: "apotheosis:sigil_of_enhancement" }, weight: 1.0f }
+		{ id: "47A8180468099DE2", item: { count: 1, id: "apothic_enchanting:extraction_tome" }, weight: 1.0f }
+	]
+}

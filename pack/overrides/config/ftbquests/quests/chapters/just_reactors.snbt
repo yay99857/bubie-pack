@@ -1,0 +1,106 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "just_reactors"
+	group: "3EFCC700C367A5F5"
+	icon: { id: "justreactors:reactor_controller" }
+	id: "2A1928FF061C76BA"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1E0EB2DD18C1452D"
+			rewards: [{ id: "3612BBF11CBE3E7B", type: "xp", xp: 60 }, { id: "13B09063A1306351", item: { count: 16, id: "justreactors:graphite_ingot" }, type: "item" }]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{ count: 8L, icon: { id: "justreactors:uranium_ingot" }, id: "2DF597330C6E894B", item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/uranium)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }, { count: 16L, icon: { id: "justreactors:graphite_ingot" }, id: "4674DBCEDD17864F", item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/graphite)" }, count: 1, id: "ftbfiltersystem:smart_filter" }, type: "item" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E0EB2DD18C1452D"]
+			id: "72A6DFF5071B4018"
+			rewards: [{ id: "37485C4E1C6E40D9", type: "xp", xp: 60 }, { id: "17323799EE8DCE08", table_id: 4576396106261198144L, type: "random" }]
+			tasks: [{ count: 24L, id: "1DC2364B04E508F1", item: { count: 1, id: "justreactors:reactor_casing" }, type: "item" }, { count: 8L, id: "14A8AB1364F25EBB", item: { count: 1, id: "justreactors:reactor_glass" }, type: "item" }]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72A6DFF5071B4018"]
+			id: "70BF90A1AFF57C24"
+			rewards: [{ id: "16EB2FEDA713D5EB", type: "xp", xp: 120 }, { id: "7ACFB76A3B2E1C47", item: { count: 2, id: "justreactors:reactor_fuel_rod" }, type: "item" }]
+			size: 1.3d
+			tasks: [{ id: "6DE15CCD3D196E70", item: { count: 1, id: "justreactors:reactor_controller" }, type: "item" }, { count: 2L, id: "1B1A18C007FB98D2", item: { count: 1, id: "justreactors:reactor_fuel_rod" }, type: "item" }, { id: "63650863CA806F9B", item: { count: 1, id: "justreactors:reactor_control_rod" }, type: "item" }]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70BF90A1AFF57C24"]
+			id: "1DADB7E619ED182F"
+			rewards: [{ id: "7315E84441C611F9", type: "xp", xp: 120 }, { id: "7E6B5DC33FDADDBA", table_id: 4576396106261198144L, type: "random" }]
+			tasks: [{ id: "5040225CA9753D48", item: { count: 1, id: "justreactors:reactor_power_tap" }, type: "item" }, { count: 2L, id: "4CDA4CEA4691B495", item: { count: 1, id: "justreactors:reactor_access_port" }, type: "item" }]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1DADB7E619ED182F"]
+			id: "3BF0FA032A76597D"
+			rewards: [{ id: "4DF60B4AD2485B77", type: "xp", xp: 120 }, { id: "4487EFC92945A332", item: { count: 8, id: "justreactors:cyanite_ingot" }, type: "item" }]
+			tasks: [{ id: "3315D3191EDD2C49", item: { count: 1, id: "justreactors:cyanite_reprocessor" }, type: "item" }, { id: "1F654D195EE08415", item: { count: 1, id: "justreactors:blutonium_ingot" }, type: "item" }]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["70BF90A1AFF57C24"]
+			id: "148AD006659F3C0B"
+			rewards: [{ id: "687D8F2FF899914D", type: "xp", xp: 120 }, { id: "4B0A4A0A7F1B7216", table_id: 4576396106261198144L, type: "random" }]
+			tasks: [{ count: 2L, id: "31BFB5D2D2C30DEC", item: { count: 1, id: "justreactors:reactor_coolant_port" }, type: "item" }]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["148AD006659F3C0B"]
+			id: "179F0B1405C08315"
+			optional: true
+			rewards: [{ id: "45C78923B0E5C732", type: "xp", xp: 120 }, { id: "61D71E9FDD3CA8E4", table_id: 4576396106261198144L, type: "random" }]
+			tasks: [{ id: "651D7CE2AB9A0DDA", item: { count: 1, id: "justreactors:heat_exchanger_controller" }, type: "item" }, { count: 16L, id: "4EF7D4229CBDFBDA", item: { count: 1, id: "justreactors:heat_exchanger_casing" }, type: "item" }, { count: 4L, id: "5BB9AFBBB85C08F0", item: { count: 1, id: "justreactors:heat_exchanger_tube" }, type: "item" }, { count: 2L, id: "1DA3575A909F0F43", item: { count: 1, id: "justreactors:heat_exchanger_fluid_port" }, type: "item" }]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["148AD006659F3C0B"]
+			id: "5902BAAEDACCD6F5"
+			rewards: [{ id: "280B697FC4E2BEC6", type: "xp", xp: 250 }, { id: "209126B1E1D3FF82", table_id: 4576396106261198144L, type: "random" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ id: "2F7033368C89F792", item: { count: 1, id: "justreactors:turbine_controller" }, type: "item" }, { count: 24L, id: "53AF83C97CAC1105", item: { count: 1, id: "justreactors:turbine_casing" }, type: "item" }, { count: 2L, id: "379D751D44BE1FEA", item: { count: 1, id: "justreactors:turbine_fluid_port" }, type: "item" }, { id: "3D5E4940E69C7D39", item: { count: 1, id: "justreactors:turbine_power_tap" }, type: "item" }]
+			x: 10.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5902BAAEDACCD6F5"]
+			id: "763365C4EEFB9A67"
+			rewards: [{ id: "5EAA335DBCED3DC2", type: "xp_levels", xp_levels: 5 }, { id: "14F10C72A384D302", item: { count: 16, id: "justreactors:turbine_glass" }, type: "item" }, { id: "63F6E585163F81AA", item: { count: 8, id: "minecraft:gold_block" }, type: "item" }]
+			tasks: [{ id: "11358B06F834162A", item: { count: 1, id: "justreactors:turbine_rotor_bearing" }, type: "item" }, { count: 4L, id: "2CE0D00CEE0524DC", item: { count: 1, id: "justreactors:turbine_rotor_shaft" }, type: "item" }, { count: 8L, id: "435FDF4C28D22A35", item: { count: 1, id: "justreactors:turbine_rotor_blade" }, type: "item" }]
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["70BF90A1AFF57C24"]
+			id: "693A856A33B37562"
+			rewards: [{ id: "1C2415DF3533EF3C", type: "xp", xp: 120 }, { id: "3DADE88B3E5A5ADF", table_id: 4576396106261198144L, type: "random" }]
+			tasks: [{ id: "4F67E405F0E6D011", item: { count: 1, id: "justreactors:battery_controller" }, type: "item" }, { count: 16L, id: "3776C3C7F510E545", item: { count: 1, id: "justreactors:battery_casing" }, type: "item" }, { count: 2L, id: "35FCCD3E1E3E0F58", item: { count: 1, id: "justreactors:battery_cell" }, type: "item" }, { count: 2L, id: "19E6487F41334B1B", item: { count: 1, id: "justreactors:battery_power_port" }, type: "item" }]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["693A856A33B37562"]
+			id: "42E8E3332A7B106F"
+			optional: true
+			rewards: [{ id: "7D87C10EA4C6FE1F", type: "xp", xp: 30 }, { id: "2878814559BB31EB", table_id: 4576396106261198144L, type: "random" }]
+			tasks: [{ id: "12C9CB60D1863F8A", item: { count: 1, id: "justreactors:reactor_redstone_port" }, type: "item" }, { id: "64FCDC9FB5ACA6A2", item: { count: 1, id: "justreactors:battery_redstone_sensor" }, type: "item" }]
+			x: 7.5d
+			y: 2.5d
+		}
+	]
+}

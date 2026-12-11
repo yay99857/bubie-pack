@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mystical"
-	group: ""
+	group: "3704938C816645D2"
 	icon: { id: "mysticalagriculture:inferium_essence" }
 	id: "6CF3D48FE0991369"
-	order_index: 8
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{
@@ -80,6 +80,41 @@
 			rewards: [{ id: "7E5E74151F0986EE", type: "xp", xp: 30 }]
 			tasks: [{ id: "27E6A461482FDF6B", type: "checkmark" }]
 			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["69983086E002634C", "19E85018FA057E39"]
+			id: "553E8F4B85161AC6"
+			rewards: [{ id: "7C6DF87BAE0AD124", type: "xp", xp: 60 }, { id: "1439DBC958E54896", table_id: 8451969888587018035L, type: "random" }]
+			tasks: [{ count: 4L, id: "273DDB49E5ACF127", item: { count: 1, id: "mysticalagriculture:inferium_growth_accelerator" }, type: "item" }]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5EB379BD7656A1DB", "1A26A55C666787FB"]
+			id: "63785D41A86D3DB9"
+			rewards: [{ id: "3D34AA0C02E477E7", type: "xp", xp: 120 }, { id: "14BA16D8635A554A", table_id: 8451969888587018035L, type: "random" }]
+			tasks: [{ count: 4L, id: "7F157C8198E28339", item: { count: 1, id: "mysticalagriculture:supremium_essence" }, type: "item" }, { id: "5FF81E46206D06BB", item: { count: 1, id: "mysticalagriculture:master_infusion_crystal" }, type: "item" }]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["63785D41A86D3DB9"]
+			id: "2152A7C7E4E43E27"
+			rewards: [{ id: "4EFFD02C36A5D395", type: "xp", xp: 250 }, { id: "539DC9D9E1A93AC1", table_id: 8451969888587018035L, type: "random" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ id: "109D0F85FD7119AB", item: { count: 1, id: "mysticalagriculture:awakening_altar" }, type: "item" }, { count: 4L, id: "50486D99C9BA99F6", item: { count: 1, id: "mysticalagriculture:awakening_pedestal" }, type: "item" }, { count: 4L, id: "103C6241C88A5FCD", item: { count: 1, id: "mysticalagriculture:essence_vessel" }, type: "item" }, { id: "58EC932D77AB0DB8", item: { count: 1, id: "mysticalagriculture:awakened_supremium_essence" }, type: "item" }]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2152A7C7E4E43E27"]
+			id: "27B0DDC16D889999"
+			optional: true
+			rewards: [{ id: "6D42ADFA5F46FF41", type: "xp", xp: 120 }, { id: "3F386DF432EDF7FD", table_id: 8451969888587018035L, type: "random" }]
+			tasks: [{ id: "5F24F0D74A50FAB5", item: { count: 1, id: "mysticalagradditions:insanium_essence" }, type: "item" }, { count: 8L, id: "10FCB7EF3FB71976", item: { count: 1, id: "mysticalagriculture:witherproof_block" }, type: "item" }]
+			x: 15.0d
 			y: 2.5d
 		}
 	]

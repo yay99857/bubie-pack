@@ -1,0 +1,80 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "abelhas"
+	group: "3704938C816645D2"
+	icon: { id: "productivebees:advanced_oak_beehive" }
+	id: "122A8601699CC963"
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			id: "23A8B7758CFC0F76"
+			rewards: [{ id: "31F1EE41FBB48DD9", type: "xp", xp: 60 }, { id: "11C74A147BA289C6", item: { count: 8, id: "productivebees:honey_treat" }, type: "item" }]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{ id: "184D68077BD39B0E", item: { count: 1, id: "productivebees:oak_wood_nest" }, type: "item" }, { count: 2L, id: "3EF34E1A397D74BE", item: { count: 1, id: "productivebees:bee_cage" }, type: "item" }, { count: 4L, id: "3BE40D48A5EF848C", item: { count: 1, id: "productivebees:honey_treat" }, type: "item" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23A8B7758CFC0F76"]
+			id: "3E2DE4A19B241F2F"
+			rewards: [{ id: "3258C3F5E90F3DA8", type: "xp", xp: 120 }, { id: "1FBF255B1B2FCF84", table_id: 3492948969333055140L, type: "random" }]
+			size: 1.3d
+			tasks: [{ id: "1F25F24696E47572", item: { count: 1, id: "productivebees:advanced_oak_beehive" }, type: "item" }, { id: "3AFC02A7F89475A2", item: { count: 1, id: "productivebees:expansion_box_oak" }, type: "item" }]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E2DE4A19B241F2F"]
+			id: "67E7DE6576859E65"
+			rewards: [{ id: "5A046939E8A75589", type: "xp", xp: 60 }, { id: "2B26E9D31A51FDCD", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "44C76A251F440BCE", item: { count: 1, id: "productivebees:centrifuge" }, type: "item" }, { id: "496349120F7DC13D", item: { count: 1, id: "productivebees:powered_centrifuge" }, type: "item" }]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3E2DE4A19B241F2F"]
+			id: "436F791B813652B2"
+			rewards: [{ id: "22CA72885EFADBF0", type: "xp", xp: 120 }, { id: "35724928D061CFFA", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "290A7CA473738872", item: { count: 1, id: "productivelib:upgrade_simulator" }, type: "item" }, { id: "507DE0CEDC9FE444", item: { count: 1, id: "productivelib:upgrade_productivity" }, type: "item" }, { id: "2C0819D363CC1E92", item: { count: 1, id: "productivelib:upgrade_time" }, type: "item" }]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["67E7DE6576859E65", "436F791B813652B2"]
+			id: "4925D0B7C1D5EF05"
+			rewards: [{ id: "2BEFE828406C45FD", type: "xp", xp: 120 }, { id: "1E12366A2343DA05", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "225A133594EFE240", item: { count: 1, id: "productivebees:incubator" }, type: "item" }, { id: "3C5B9D91DF496224", item: { count: 1, id: "productivebees:breeding_chamber" }, type: "item" }, { id: "75B566064AD2F46E", item: { count: 1, id: "productivebees:gene_indexer" }, type: "item" }]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23A8B7758CFC0F76"]
+			id: "14E73404B65FEA14"
+			rewards: [{ id: "600D9656ADFF662F", type: "xp", xp: 120 }, { id: "1BD936FD3560633E", table_id: 3492948969333055140L, type: "random" }]
+			shape: "hexagon"
+			tasks: [{ dimension: "the_bumblezone:the_bumblezone", id: "18009FA89B1AC0DF", type: "dimension" }]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["14E73404B65FEA14"]
+			id: "23A9B875E7742DA8"
+			rewards: [{ id: "4890BC68F6B52E03", type: "xp", xp: 120 }, { id: "6B57BDA3095D3974", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "2F6432A14CBC0225", item: { count: 1, id: "the_bumblezone:honey_compass" }, type: "item" }, { id: "7BAC70286D3BAC82", item: { count: 1, id: "the_bumblezone:crystalline_flower" }, type: "item" }]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["23A9B875E7742DA8"]
+			id: "35F77F4EF8B5A36F"
+			optional: true
+			rewards: [{ id: "56A46A397C9B027D", type: "xp", xp: 120 }, { id: "432B0C07B4E12FA6", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "373C558910E67E5F", item: { count: 1, id: "the_bumblezone:royal_jelly_bottle" }, type: "item" }, { id: "7217399F77BEA553", item: { count: 1, id: "the_bumblezone:stinger_spear" }, type: "item" }]
+			x: 7.5d
+			y: 3.5d
+		}
+	]
+}

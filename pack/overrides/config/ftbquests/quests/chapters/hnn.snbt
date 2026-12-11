@@ -1,0 +1,72 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hnn"
+	group: "3704938C816645D2"
+	icon: { id: "hostilenetworks:sim_chamber" }
+	id: "1B92C97A50B195DB"
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			id: "221F0E67B5477920"
+			rewards: [{ id: "7E6CBC419A9EF8CF", type: "xp", xp: 60 }, { id: "1FD230D050E7A92D", item: { count: 2, id: "hostilenetworks:blank_data_model" }, type: "item" }]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{ id: "5956356D2DB1D326", item: { count: 1, id: "hostilenetworks:deep_learner" }, type: "item" }, { id: "7F7C1852B70D6C11", item: { count: 1, id: "hostilenetworks:blank_data_model" }, type: "item" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["221F0E67B5477920"]
+			id: "14FBEF090106E0E9"
+			rewards: [{ id: "4AA745528493BC6D", type: "xp", xp: 30 }, { id: "7A57ED4849735265", item: { count: 16, id: "hostilenetworks:prediction_matrix" }, type: "item" }]
+			tasks: [{ count: 16L, id: "1286C416A4E4F546", item: { count: 1, id: "hostilenetworks:prediction_matrix" }, type: "item" }]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["221F0E67B5477920"]
+			id: "31BE34121ED7967D"
+			rewards: [{ id: "1DA84D80D94C49D1", type: "xp", xp: 120 }, { id: "6D3D45E1E34ED96F", table_id: 3492948969333055140L, type: "random" }]
+			size: 1.3d
+			tasks: [{ id: "2438227AF74721CE", item: { count: 1, id: "hostilenetworks:sim_chamber" }, type: "item" }]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["14FBEF090106E0E9", "31BE34121ED7967D"]
+			id: "4C2CBBBF01FA6D34"
+			rewards: [{ id: "3ACD3091E3CFF9E9", type: "xp", xp: 120 }, { id: "2F0C65B2B3A00008", table_id: 3492948969333055140L, type: "random" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ id: "167C601404747444", item: { count: 1, id: "hostilenetworks:loot_fabricator" }, type: "item" }]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C2CBBBF01FA6D34"]
+			id: "58554220BD793071"
+			rewards: [{ id: "15D690A2E1384A82", type: "xp", xp: 30 }, { id: "1B90FB616F955A92", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ count: 8L, id: "7F688FDD388BE908", item: { count: 1, id: "hostilenetworks:overworld_prediction" }, type: "item" }]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4C2CBBBF01FA6D34"]
+			id: "2C18150A981E7034"
+			rewards: [{ id: "4641F210B0B6EF45", type: "xp", xp: 30 }, { id: "164868C32CC85AFD", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ count: 8L, id: "69EDBBE36A1DDBE5", item: { count: 1, id: "hostilenetworks:nether_prediction" }, type: "item" }]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C2CBBBF01FA6D34"]
+			id: "7439D753B74A6AE5"
+			rewards: [{ id: "504DF5F918A61DB2", type: "xp", xp: 120 }, { id: "7E65F3D209F4A783", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ count: 8L, id: "64D03F68D3113DCD", item: { count: 1, id: "hostilenetworks:end_prediction" }, type: "item" }]
+			x: 7.5d
+			y: 2.0d
+		}
+	]
+}

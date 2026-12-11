@@ -7,8 +7,8 @@ A tech and magic kitchen-sink modpack for **Minecraft 1.21.1 / NeoForge 21.1.265
 - Create, Mekanism, Applied Energistics 2, Ars Nouveau, Mystical Agriculture, Apotheosis and more than 200 mods.
 - All the Ores ores in smaller veins, with no Mekanism duplicates.
 - Bigger and more frequent villages (ChoiceTheorem's Overhauled Village), **Terralith** biomes, vanilla structures redesigned by YUNG's, and bosses from **L_Ender's Cataclysm**.
-- 133 quests in Portuguese and English.
-- Four mods made for the pack: Voltaic Dynamics (FE-based tech), Base Blueprint (builds your base in one go), Bubie (a little helper robot) and Just Reactors (multiblock reactors and turbines).
+- 276 quests across 22 chapters (6 groups), in English and Portuguese.
+- Mods made for the pack: Voltaic Dynamics (FE-based tech), Base Blueprint (builds your base in one go), Bubie (a little helper robot), Just Reactors (multiblock reactors and turbines) and Skuld (CS2-style console).
 - Flux Networks without wireless jetpack charging.
 
 The change history is in [CHANGELOG.md](CHANGELOG.md).

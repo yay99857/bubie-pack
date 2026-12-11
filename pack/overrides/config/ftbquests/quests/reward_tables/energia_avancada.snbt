@@ -1,0 +1,18 @@
+{
+	icon: { id: "ftbquests:lootcrate" }
+	id: "666CD2E3B27AB7C5"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{ id: "1D53951D62C44243", item: { count: 8, id: "powah:steel_energized" }, weight: 3.0f }
+		{ id: "780BBC79BF2EE186", item: { count: 4, id: "powah:crystal_blazing" }, weight: 3.0f }
+		{ id: "69627C7663546F3C", item: { count: 2, id: "powah:crystal_niotic" }, weight: 2.0f }
+		{ id: "65FBA0E00AAAE1E1", item: { count: 2, id: "powah:crystal_spirited" }, weight: 1.0f }
+		{ id: "2C5C476939C32F9F", item: { count: 2, id: "powah:capacitor_blazing" }, weight: 2.0f }
+		{ id: "78E0A4E644A80714", item: { count: 8, id: "powah:energy_cable_hardened" }, weight: 2.0f }
+		{ id: "6D087C3795C69EE8", item: { count: 16, id: "fluxnetworks:flux_dust" }, weight: 3.0f }
+		{ id: "4F1359BC6DE778D7", item: { count: 8, id: "minecraft:blaze_rod" }, weight: 2.0f }
+		{ id: "40CB466D63426CC3", item: { count: 4, id: "minecraft:diamond" }, weight: 2.0f }
+		{ id: "45554348766EA2C6", item: { count: 1, id: "powah:crystal_nitro" }, weight: 1.0f }
+	]
+}

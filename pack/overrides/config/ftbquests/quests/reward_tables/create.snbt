@@ -2,7 +2,7 @@
 	icon: { id: "ftbquests:lootcrate" }
 	id: "738CF89FCB721C3C"
 	loot_size: 1
-	order_index: 4
+	order_index: 6
 	rewards: [
 		{ id: "7DE2BF6317E4F034", item: { count: 16, id: "create:andesite_alloy" }, weight: 3.0f }
 		{ id: "2675262560974B53", item: { count: 16, id: "create:shaft" }, weight: 3.0f }

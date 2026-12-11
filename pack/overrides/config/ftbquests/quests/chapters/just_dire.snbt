@@ -1,0 +1,81 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "just_dire"
+	group: "15855BC8570BDC78"
+	icon: { id: "justdirethings:gooblock_tier1" }
+	id: "461ABAB45C81746F"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2BA0B8630F77A614"
+			rewards: [{ id: "15EA3B79DC63CBD1", type: "xp", xp: 60 }, { id: "1FCB86F61BFE8C8D", table_id: 3492948969333055140L, type: "random" }]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{ id: "15574484DAF0077E", item: { count: 1, id: "justdirethings:gooblock_tier1" }, type: "item" }, { count: 4L, id: "27634A76DB8C11A3", item: { count: 1, id: "justdirethings:ferricore_ingot" }, type: "item" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2BA0B8630F77A614"]
+			id: "66C25D5B71D7B8D6"
+			rewards: [{ id: "72D20C801AAA5331", type: "xp", xp: 60 }, { id: "1E68114524BDA12C", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "785C07F971BA74B5", item: { count: 1, id: "justdirethings:gooblock_tier2" }, type: "item" }, { count: 4L, id: "6B62B33B5DE71FFA", item: { count: 1, id: "justdirethings:blazegold_ingot" }, type: "item" }]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66C25D5B71D7B8D6"]
+			id: "543BA408AD27A209"
+			rewards: [{ id: "6886AFE85EAA927F", type: "xp", xp: 120 }, { id: "6AEDD7C0BB4AD944", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "7CB34D782ECF7A5D", item: { count: 1, id: "justdirethings:gooblock_tier3" }, type: "item" }, { count: 4L, id: "7EA64128BF2ECE0C", item: { count: 1, id: "justdirethings:celestigem" }, type: "item" }]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["543BA408AD27A209"]
+			id: "4A5C990CC19C1708"
+			rewards: [{ id: "3E26E7CE79DF8EE0", type: "xp", xp: 250 }, { id: "2B632471AD761935", table_id: 3492948969333055140L, type: "random" }]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{ id: "1450CCE7A32BD834", item: { count: 1, id: "justdirethings:gooblock_tier4" }, type: "item" }, { count: 2L, id: "43FE381D4B21B0B4", item: { count: 1, id: "justdirethings:eclipsealloy_ingot" }, type: "item" }]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A5C990CC19C1708"]
+			id: "30580CEED6017AAC"
+			rewards: [{ id: "1AF5AF9721C631B3", type: "xp_levels", xp_levels: 5 }, { id: "56D6FF2F1D20C6F8", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ count: 4L, id: "7E8AFB23859AEF8C", item: { count: 1, id: "justdirethings:time_crystal" }, type: "item" }, { id: "793F63740A10269F", item: { count: 1, id: "justdirethings:time_wand" }, type: "item" }]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2BA0B8630F77A614"]
+			id: "7AF167831EBAE254"
+			rewards: [{ id: "1CA7CE54F4AA20D7", type: "xp", xp: 60 }, { id: "57DEF4BF2846FC19", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "1FB40D9B832FB044", item: { count: 1, id: "justdirethings:blockbreakert1" }, type: "item" }, { id: "308AF4EB9F8E3BA6", item: { count: 1, id: "justdirethings:blockplacert1" }, type: "item" }, { id: "13039319DBD4D490", item: { count: 1, id: "justdirethings:clickert1" }, type: "item" }, { id: "26A9D0E3AE7D3C1D", item: { count: 1, id: "justdirethings:itemcollector" }, type: "item" }]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2BA0B8630F77A614"]
+			id: "198EEA011BF8EC6B"
+			optional: true
+			rewards: [{ id: "2C68971C51760CB2", type: "xp", xp: 30 }, { id: "243D4BBAA67E753C", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "405B921D0E2F4EFB", item: { count: 1, id: "justdirethings:generatort1" }, type: "item" }, { id: "61EDFAA5CA49D069", item: { count: 1, id: "justdirethings:fuel_canister" }, type: "item" }]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["543BA408AD27A209"]
+			id: "549797A0B0EF95CF"
+			optional: true
+			rewards: [{ id: "26D77630B7959268", type: "xp", xp: 120 }, { id: "17FA5C1FEC6F1B4C", table_id: 3492948969333055140L, type: "random" }]
+			tasks: [{ id: "777201A3FAD9E10D", item: { count: 1, id: "justdirethings:portalgun" }, type: "item" }]
+			x: 7.5d
+			y: -2.5d
+		}
+	]
+}

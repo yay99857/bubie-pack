@@ -1,0 +1,20 @@
+{
+	icon: { id: "ftbquests:lootcrate" }
+	id: "30797294C7A9DEA4"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ id: "3D2C973A0B35003A", item: { count: 16, id: "pipez:item_pipe" }, weight: 3.0f }
+		{ id: "410E5DBF4F889741", item: { count: 16, id: "pipez:fluid_pipe" }, weight: 3.0f }
+		{ id: "652116E7A6DBBC5B", item: { count: 4, id: "pipez:basic_upgrade" }, weight: 2.0f }
+		{ id: "14ECD08B3ACFB720", item: { count: 2, id: "laserio:laser_node" }, weight: 2.0f }
+		{ id: "3487DC0B3EF1F3C1", item: { count: 4, id: "laserio:card_item" }, weight: 2.0f }
+		{ id: "12EDD4BD1D810252", item: { count: 4, id: "modularrouters:blank_module" }, weight: 2.0f }
+		{ id: "44EE4C0BA2991A20", item: { count: 8, id: "industrialforegoing:plastic" }, weight: 2.0f }
+		{ id: "6667AF84A7475264", item: { count: 16, id: "hostilenetworks:prediction_matrix" }, weight: 2.0f }
+		{ id: "12373099A6E98840", item: { count: 4, id: "justdirethings:ferricore_ingot" }, weight: 2.0f }
+		{ id: "20392FB37651DBA3", item: { count: 8, id: "productivebees:honey_treat" }, weight: 2.0f }
+		{ id: "6FEC7867E455F324", item: { count: 2, id: "laserio:overclocker_card" }, weight: 1.0f }
+		{ id: "1B05B1D57192CE78", item: { count: 1, id: "industrialforegoing:machine_frame_pity" }, weight: 1.0f }
+	]
+}
