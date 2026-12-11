@@ -59,6 +59,7 @@ if [ -z "${CI:-}" ]; then
 fi
 
 mkdir -p dist
+$PY tools/verify_pack.py
 [ -n "${SKIP_FILE_CHECK:-}" ] || $PY tools/check_files.py
 $PY tools/release_notes.py "$VER" > dist/notes.md
 # O server pack (~350 MB) às vezes leva 524 no CurseForge; o do GitHub Release sempre fica, e o link vai nas notas.
