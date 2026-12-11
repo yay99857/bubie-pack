@@ -2,63 +2,62 @@
 
 # Bubie Pack - Tech, Magic & Robot Helpers
 
-Modpack kitchen-sink de tecnologia e magia para **Minecraft 1.21.1 / NeoForge 21.1.265**, feito para jogar com os amigos.
-*A tech and magic kitchen-sink modpack for Minecraft 1.21.1 / NeoForge, made to play with friends.*
+A tech and magic kitchen-sink modpack for **Minecraft 1.21.1 / NeoForge 21.1.265**, made to play with friends.
 
-- Create, Mekanism, Applied Energistics 2, Ars Nouveau, Mystical Agriculture, Apotheosis e mais de 200 mods.
-- Minérios do All the Ores em veias menores, sem duplicatas do Mekanism.
-- Vilas maiores e mais frequentes (ChoiceTheorem's Overhauled Village), biomas do **Terralith**, estruturas vanilla redesenhadas pelos YUNG's e chefes do **L_Ender's Cataclysm**.
-- 133 quests em português e inglês.
-- Quatro mods feitos para o pack: Voltaic Dynamics (tecnologia com FE), Base Blueprint (constrói a base de uma vez), Bubie (um robozinho ajudante) e Just Reactors (reatores e turbinas multibloco).
-- Flux Networks sem carregar jetpacks à distância.
+- Create, Mekanism, Applied Energistics 2, Ars Nouveau, Mystical Agriculture, Apotheosis and more than 200 mods.
+- All the Ores ores in smaller veins, with no Mekanism duplicates.
+- Bigger and more frequent villages (ChoiceTheorem's Overhauled Village), **Terralith** biomes, vanilla structures redesigned by YUNG's, and bosses from **L_Ender's Cataclysm**.
+- 133 quests in Portuguese and English.
+- Four mods made for the pack: Voltaic Dynamics (FE-based tech), Base Blueprint (builds your base in one go), Bubie (a little helper robot) and Just Reactors (multiblock reactors and turbines).
+- Flux Networks without wireless jetpack charging.
 
-O histórico de mudanças está no [CHANGELOG.md](CHANGELOG.md).
+The change history is in [CHANGELOG.md](CHANGELOG.md).
 
-## Instalar
+## Install
 
-Baixe o pack pelo **CurseForge App**. Para servidor, use o **Server Pack** da aba Files do projeto (veja `server/LEIA-ME_README.txt`).
+Download the pack through the **CurseForge App**. For a server, use the **Server Pack** from the project's Files tab (see `server/LEIA-ME_README.txt`).
 
-## Estrutura
+## Layout
 
-| Pasta | O que tem |
+| Folder | What's in it |
 |---|---|
-| `pack/` | `manifest.json` (lista de mods do CurseForge), `overrides/` (configs, KubeJS, quests) e o ícone |
-| `server/` | Scripts de inicialização do servidor e a lista de mods só de cliente |
-| `tools/gen_quests.py` | Gera as quests do FTB Quests e os textos em pt_br e en_us |
-| `tools/build.sh` | Gera os zips em `dist/` |
-| `.github/workflows/release.yml` | Publica no CurseForge e no GitHub quando a versão muda |
+| `pack/` | `manifest.json` (CurseForge mod list), `overrides/` (configs, KubeJS, quests) and the icon |
+| `server/` | Server start scripts and the list of client-only mods |
+| `tools/gen_quests.py` | Generates the FTB Quests quests and their pt_br and en_us text |
+| `tools/build.sh` | Builds the zips in `dist/` |
+| `.github/workflows/release.yml` | Publishes to CurseForge and GitHub when the version changes |
 
-## Gerar os zips
+## Building the zips
 
-Precisa de bash e Python 3.8+. No Windows, use o Git Bash e instale o Python com `winget install Python.Python.3.12`.
-Os scripts acham sozinhos `python3`, `python` ou `py`. Para publicar pelo PC também precisa de `jq` e `gh`.
+Needs bash and Python 3.8+. On Windows, use Git Bash and install Python with `winget install Python.Python.3.12`.
+The scripts find `python3`, `python` or `py` on their own. Publishing from your PC also needs `jq` and `gh`.
 
 ```bash
-# Quests (depois de editar tools/gen_quests.py)
+# Quests (after editing tools/gen_quests.py)
 rm -rf pack/overrides/config/ftbquests
 python tools/gen_quests.py pack/overrides/config/ftbquests
 
-# Pack para o CurseForge App
+# Pack for the CurseForge App
 tools/build.sh
 
-# Pack + server pack (baixa os mods do CurseForge)
+# Pack + server pack (downloads the mods from CurseForge)
 tools/build.sh --server
 ```
 
-## Publicar uma versão
+## Publishing a version
 
-O workflow `.github/workflows/release.yml` publica sozinho quando a versão do `pack/manifest.json` muda:
+The `.github/workflows/release.yml` workflow publishes on its own when the version in `pack/manifest.json` changes:
 
-1. Escreva a seção `## <versão>` no `CHANGELOG.md`. Para o CurseForge em inglês, crie `release-notes/<versão>.md`.
-2. Mude `"version"` no `pack/manifest.json`.
+1. Write the `## <version>` section in `CHANGELOG.md`. For English CurseForge notes, create `release-notes/<version>.md`.
+2. Change `"version"` in `pack/manifest.json`.
 3. `git push`.
 
-Ele gera os dois zips, envia o pack ao CurseForge (com o server pack como arquivo adicional) e cria a tag e o GitHub Release.
-Precisa do secret `CURSEFORGE_TOKEN`. A variável `CF_RELEASE_TYPE` (`alpha`, `beta` ou `release`) define o tipo; o padrão é `beta`.
+It builds both zips, uploads the pack to CurseForge (with the server pack as an additional file) and creates the tag and the GitHub Release.
+It needs the `CURSEFORGE_TOKEN` secret. The `CF_RELEASE_TYPE` variable (`alpha`, `beta` or `release`) sets the release type; the default is `beta`.
 
-Ao adicionar um mod, `tools/build.sh --server` atualiza `pack/mod-files.json` (nome de cada arquivo). Faça commit desse arquivo junto.
+When you add a mod, `tools/build.sh --server` updates `pack/mod-files.json` (each file's name). Commit that file along with it.
 
-## Licença
+## License
 
-[MIT](LICENSE) para o conteúdo deste repositório: quests, scripts, configs e ferramentas.
-Os mods pertencem aos seus autores e seguem as licenças deles. O repositório só guarda a lista de mods, e nenhum jar de mod é versionado.
+[MIT](LICENSE) for the contents of this repository: quests, scripts, configs and tools.
+The mods belong to their authors and follow their own licenses. The repository only keeps the mod list, and no mod jar is committed.
